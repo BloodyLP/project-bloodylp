@@ -39,32 +39,32 @@ export const liveData = {
 
     events: [  
 
-                  {
-        day: "SA",
-        date: "28. NOV",
-        time: "19:30 Uhr",
-        title: "The Legeend of Zelda: Ocarina of Time",
-      },
-
-                        {
-        day: "SO",
-        date: "29. NOV",
-        time: "19:30 Uhr",
-        title: "NHL 27 - BloodyArmy - Der Start",
-      },
-
-                        {
+      {
         day: "MO",
         date: "30. NOV",
+        time: "19:30 Uhr",
+        title: "NHL 27 - DEL Saison",
+      },
+
+      {
+        day: "MI",
+        date: "02. DEZ",
+        time: "19:30 Uhr",
+        title: "NHL 27 - Start der BloodyArmy",
+      },
+
+      {
+        day: "FR",
+        date: "04. DEZ",
         time: "19:30 Uhr",
         title: "NHL 27 - Be A Pro",
       },
 
-                              {
-        day: "MI",
-        date: "01. DEZ",
+      {
+        day: "SO",
+        date: "06. DEZ",
         time: "19:30 Uhr",
-        title: "EA FC 27 - Spielerkarriere",
+        title: "Nikolausstream",
       },
       
       
