@@ -204,6 +204,10 @@ import { harrygersack } from "./members/harrygersack";
 
 import { phrasenschwein } from "./members/phrasenschwein";
 
+import { westernstylechips } from "./members/westernstylechips";
+
+import { nightbot } from "./members/nightbot";
+
 
 export const MEMBERS: ServiceRecordMember[] = [
 
@@ -326,4 +330,8 @@ export const MEMBERS: ServiceRecordMember[] = [
     harrygersack,
 
     phrasenschwein,
+
+    westernstylechips,
+
+    nightbot,
 ];

@@ -262,7 +262,7 @@ defense: {
 
     pair2: {
 
-        ld: "",
+        ld: "BA-061",
 
         rd: "BA-055",
 
@@ -332,6 +332,11 @@ reserves: [
                                 {
         memberId: "BA-026",
         position: "C",
+    },
+
+                                {
+        memberId: "BA-060",
+        position: "RW",
     },
 
   
