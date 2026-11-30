@@ -1,3 +1,4 @@
+
 /**
  * ============================================
  * BloodyArmy
@@ -18,444 +19,352 @@
 import type { ServiceRecordMember } from "@/types/service-record";
 
 export const ZentralratDerSchneemänner: ServiceRecordMember = {
-
     /**
      * Interne UUID
      */
-    id:"BA-041",
+    id: "BA-041",
 
     /**
      * URL
      */
-    slug:"ZentralratDerSchneemänner",
+    slug: "ZentralratDerSchneemänner",
 
     /**
      * Service Record Nummer
      */
-    recordNumber:"BA-041",
+    recordNumber: "BA-041",
 
     /**
      * Anzeigename
      */
-    name:"ZentralratDerSchneemänner",
+    name: "ZentralratDerSchneemänner",
 
     /**
      * Avatar
      */
-    avatar:"/members/ZentralratDerSchneemänner/avatar.png",
+    avatar: "/members/ZentralratDerSchneemänner/avatar.png",
 
     /**
      * Dienstgrad
      */
-    rank:"bundeswehr-oberfeldwebel",
+    rank: "bundeswehr-oberfeldwebel",
 
     /**
-     * Organisation
+     * Aktuelle Organisation
      */
-    organization:"youngArmy",
+    organization: "bloodyArmy",
 
     /**
      * Position
      */
-    position:"center",
+    position: "center",
 
     /**
      * Spielertyp
      */
-    playerType:"skater",
+    playerType: "skater",
 
     /**
      * Trikotnummer
      */
-    playerNumber:"66",
+    playerNumber: "66",
 
     /**
      * Reihe
      */
-    line:1,
+    line: 1,
 
     /**
      * Eintrittsjahr
      */
-    enlisted:"25. November 2018",
+    enlisted: "25. November 2018",
 
     /**
      * Prestige
      */
-    prestige:0,
+    prestige: 0,
 
     /**
      * Patreon
      */
-    patreon:0,
+    patreon: 0,
 
     /**
      * Aktiv
      */
-    active:true,
+    active: true,
 
     /**
      * Sichtbar
      */
-    visible:true,
+    visible: true,
 
     /**
      * Decorations
      */
     decorations: [
-
         "stanley-cup",
     ],
 
     /**
      * Ribbon Rack
      */
-    ribbons:[],
+    ribbons: [],
 
     /**
      * Medaillen
      */
-    medals:[],
+    medals: [],
 
     /**
      * Abzeichen
      */
-    badges:[],
+    badges: [],
 
     /**
      * Achievements
      */
-    achievements:[],
+    achievements: [],
 
-          /**
+    /**
      * Calder Cup
      */
-           /**
-     * Calder Cup
-     */
-    calderCup:{
-
-        years:[
-
+    calderCup: {
+        years: [
             2026,
-
         ],
-
     },
 
-        stanleyCup:{
-
-        years:[
-
+    /**
+     * Stanley Cup
+     */
+    stanleyCup: {
+        years: [
             2019,
             2020,
             2022,
             2025,
-
         ],
-
     },
 
-        presidentsTrophy:{
-
-        years:[
-
+    /**
+     * Presidents Trophy
+     */
+    presidentsTrophy: {
+        years: [
             2023,
             2025,
-
         ],
-
     },
 
-        clarenceSCampbellTrophy:{
-
-        years:[
-
+    /**
+     * Clarence S. Campbell Trophy
+     */
+    clarenceSCampbellTrophy: {
+        years: [
             2020,
             2022,
             2025,
-
         ],
-
     },
 
-        princeOfWalesTrophy:{
-
-        years:[
-
+    /**
+     * Prince of Wales Trophy
+     */
+    princeOfWalesTrophy: {
+        years: [
             2019,
-
         ],
-
     },
 
-            robertWClarkeTrophy: {
-
-        years: [2026],
-
+    /**
+     * Robert W. Clarke Trophy
+     */
+    robertWClarkeTrophy: {
+        years: [
+            2026,
+        ],
     },
 
+    /**
+     * AHL Meiste Tore
+     */
     ahlMeisteTore: {
-
-    years: [
-        2026,
-
-    ],
-
-},
+        years: [
+            2026,
+        ],
+    },
 
     /**
      * Karriere Statistiken
      */
-    stats:{
-
-        seasons:[
-
+    stats: {
+        seasons: [
             {
+                year: "19/20",
+                team: "BloodyArmy",
 
-                year:"19/20",
+                games: 82,
+                goals: 18,
+                assists: 15,
+                points: 33,
+                plusMinus: 23,
+                penaltyMinutes: 9,
 
-                team:"BloodyArmy",
+                playoffGames: 21,
+                playoffGoals: 3,
+                playoffAssists: 4,
+                playoffPoints: 7,
+                playoffPlusMinus: 4,
+                playoffPenaltyMinutes: 0,
 
-                games:82,
-
-                goals:18,
-
-                assists:15,
-
-                points:33,
-
-                plusMinus:23,
-
-                penaltyMinutes:9,
-
-                playoffGames:21,
-
-                playoffGoals:3,
-
-                playoffAssists:4,
-
-                playoffPoints:7,
-
-                playoffPlusMinus:4,
-
-                playoffPenaltyMinutes:0,
-
-                titles:[]
-
+                titles: [],
             },
-
-                        {
-
-                year:"20/21",
-
-                team:"BloodyArmy",
-
-                games:82,
-
-                goals:10,
-
-                assists:6,
-
-                points:16,
-
-                plusMinus:4,
-
-                penaltyMinutes:14,
-
-                playoffGames:12,
-
-                playoffGoals:3,
-
-                playoffAssists:1,
-
-                playoffPoints:4,
-
-                playoffPlusMinus:5,
-
-                playoffPenaltyMinutes:4,
-
-                titles:[]
-
-            },
-
             {
+                year: "20/21",
+                team: "BloodyArmy",
 
-                year:"21/22",
+                games: 82,
+                goals: 10,
+                assists: 6,
+                points: 16,
+                plusMinus: 4,
+                penaltyMinutes: 14,
 
-                team:"BloodyArmy",
+                playoffGames: 12,
+                playoffGoals: 3,
+                playoffAssists: 1,
+                playoffPoints: 4,
+                playoffPlusMinus: 5,
+                playoffPenaltyMinutes: 4,
 
-                games:0,
-
-                goals:0,
-
-                assists:0,
-
-                points:0,
-
-                plusMinus:0,
-
-                penaltyMinutes:0,
-
-                playoffGames:0,
-
-                playoffGoals:0,
-
-                playoffAssists:0,
-
-                playoffPoints:0,
-
-                playoffPlusMinus:0,
-
-                playoffPenaltyMinutes:0,
-
-                titles:[]
-
+                titles: [],
             },
+            {
+                year: "21/22",
+                team: "BloodyArmy",
 
-                        {
+                games: 0,
+                goals: 0,
+                assists: 0,
+                points: 0,
+                plusMinus: 0,
+                penaltyMinutes: 0,
 
-                year:"22/23",
+                playoffGames: 0,
+                playoffGoals: 0,
+                playoffAssists: 0,
+                playoffPoints: 0,
+                playoffPlusMinus: 0,
+                playoffPenaltyMinutes: 0,
 
-                team:"BloodyArmy",
-
-                games:82,
-
-                goals:8,
-
-                assists:6,
-
-                points:14,
-
-                plusMinus:16,
-
-                penaltyMinutes:6,
-
-                playoffGames:13,
-
-                playoffGoals:2,
-
-                playoffAssists:0,
-
-                playoffPoints:2,
-
-                playoffPlusMinus:2,
-
-                playoffPenaltyMinutes:2,
-
-                titles:[]
-
+                titles: [],
             },
+            {
+                year: "22/23",
+                team: "BloodyArmy",
 
-                                    {
+                games: 82,
+                goals: 8,
+                assists: 6,
+                points: 14,
+                plusMinus: 16,
+                penaltyMinutes: 6,
 
-                year:"23/24",
+                playoffGames: 13,
+                playoffGoals: 2,
+                playoffAssists: 0,
+                playoffPoints: 2,
+                playoffPlusMinus: 2,
+                playoffPenaltyMinutes: 2,
 
-                team:"BloodyArmy",
-
-                games:82,
-
-                goals:1,
-
-                assists:3,
-
-                points:4,
-
-                plusMinus:2,
-
-                penaltyMinutes:0,
-
-                playoffGames:19,
-
-                playoffGoals:1,
-
-                playoffAssists:2,
-
-                playoffPoints:3,
-
-                playoffPlusMinus:3,
-
-                playoffPenaltyMinutes:2,
-
-                titles:[]
-
+                titles: [],
             },
+            {
+                year: "23/24",
+                team: "BloodyArmy",
 
-                                                {
+                games: 82,
+                goals: 1,
+                assists: 3,
+                points: 4,
+                plusMinus: 2,
+                penaltyMinutes: 0,
 
-                year:"24/25",
+                playoffGames: 19,
+                playoffGoals: 1,
+                playoffAssists: 2,
+                playoffPoints: 3,
+                playoffPlusMinus: 3,
+                playoffPenaltyMinutes: 2,
 
-                team:"BloodyArmy",
-
-                games:82,
-
-                goals:7,
-
-                assists:4,
-
-                points:11,
-
-                plusMinus:9,
-
-                penaltyMinutes:2,
-
-                playoffGames:18,
-
-                playoffGoals:0,
-
-                playoffAssists:1,
-
-                playoffPoints:1,
-
-                playoffPlusMinus:1,
-
-                playoffPenaltyMinutes:0,
-
-                titles:[]
-
+                titles: [],
             },
+            {
+                year: "24/25",
+                team: "BloodyArmy",
 
-                                                            {
+                games: 82,
+                goals: 7,
+                assists: 4,
+                points: 11,
+                plusMinus: 9,
+                penaltyMinutes: 2,
 
-                year:"25/26",
+                playoffGames: 18,
+                playoffGoals: 0,
+                playoffAssists: 1,
+                playoffPoints: 1,
+                playoffPlusMinus: 1,
+                playoffPenaltyMinutes: 0,
 
-                team:"Young Army",
-
-                games:82,
-
-                goals:22,
-
-                assists:23,
-
-                points:45,
-
-                plusMinus:22,
-
-                penaltyMinutes:5,
-
-                playoffGames:19,
-
-                playoffGoals:7,
-
-                playoffAssists:4,
-
-                playoffPoints:11,
-
-                playoffPlusMinus:15,
-
-                playoffPenaltyMinutes:2,
-
-                titles:[]
-
+                titles: [],
             },
+            {
+                year: "25/26",
+                team: "Young Army",
 
-        ]
+                games: 82,
+                goals: 22,
+                assists: 23,
+                points: 45,
+                plusMinus: 22,
+                penaltyMinutes: 5,
 
+                playoffGames: 19,
+                playoffGoals: 7,
+                playoffAssists: 4,
+                playoffPoints: 11,
+                playoffPlusMinus: 15,
+                playoffPenaltyMinutes: 2,
+
+                titles: [],
+            },
+            {
+                year: "26/27",
+                team: "BloodyArmy",
+
+                games: 0,
+                goals: 0,
+                assists: 0,
+                points: 0,
+                plusMinus: 0,
+                penaltyMinutes: 0,
+
+                playoffGames: 0,
+                playoffGoals: 0,
+                playoffAssists: 0,
+                playoffPoints: 0,
+                playoffPlusMinus: 0,
+                playoffPenaltyMinutes: 0,
+
+                titles: [],
+            },
+        ],
     },
 
     /**
      * Bemerkung
      */
-    remarks:"",
-
+    remarks: "",
 };

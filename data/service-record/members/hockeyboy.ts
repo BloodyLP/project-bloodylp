@@ -1,3 +1,4 @@
+
 /**
  * ============================================
  * BloodyArmy
@@ -18,321 +19,315 @@
 import type { ServiceRecordMember } from "@/types/service-record";
 
 export const hockeyboyaustria: ServiceRecordMember = {
-
     /**
      * Interne UUID
      */
-    id:"BA-051",
+    id: "BA-051",
 
     /**
      * URL
      */
-    slug:"hockeyboyaustria",
+    slug: "hockeyboyaustria",
 
     /**
      * Service Record Nummer
      */
-    recordNumber:"BA-051",
+    recordNumber: "BA-051",
 
     /**
      * Anzeigename
      */
-    name:"Hockeyboyaustria20",
+    name: "Hockeyboyaustria20",
 
     /**
      * Avatar
      */
-    avatar:"/members/hockeyboyaustria/avatar.png",
+    avatar: "/members/hockeyboyaustria/avatar.png",
 
     /**
      * Dienstgrad
      */
-    rank:"bundeswehr-feldwebel",
+    rank: "bundeswehr-feldwebel",
 
     /**
-     * Organisation
+     * Aktuelle Organisation
      */
-    organization:"youngArmy",
+    organization: "bloodyArmy",
 
     /**
      * Position
      */
-    position:"rightDefense",
+    position: "rightDefense",
 
     /**
      * Spielertyp
      */
-    playerType:"skater",
+    playerType: "skater",
 
     /**
      * Trikotnummer
      */
-    playerNumber:"20",
+    playerNumber: "20",
 
     /**
      * Reihe
      */
-    line:2,
+    line: 2,
 
     /**
      * Eintrittsjahr
      */
-    enlisted:"21. Juni 2020",
+    enlisted: "21. Juni 2020",
 
     /**
      * Prestige
      */
-    prestige:0,
+    prestige: 0,
 
     /**
      * Patreon
      */
-    patreon:0,
+    patreon: 0,
 
     /**
      * Aktiv
      */
-    active:true,
+    active: true,
 
     /**
      * Sichtbar
      */
-    visible:true,
+    visible: true,
 
     /**
      * Decorations
      */
-    decorations:[],
+    decorations: [],
 
-           /**
+    /**
      * Calder Cup
      */
-           /**
-     * Calder Cup
-     */
-    calderCup:{
-
-        years:[
-
+    calderCup: {
+        years: [
             2025,
-
             2026,
-
         ],
-
     },
 
-            robertWClarkeTrophy: {
-
-        years: [2025,2026],
-
+    /**
+     * Robert W. Clarke Trophy
+     */
+    robertWClarkeTrophy: {
+        years: [
+            2025,
+            2026,
+        ],
     },
 
-    /* ========================================= */
-/* AHL – REGULAR SEASON                      */
-/* ========================================= */
+    /**
+     * AHL – REGULAR SEASON
+     */
 
+    /**
+     * AHL – MEISTE ASSISTS
+     */
+    ahlMeisteAssists: {
+        years: [
+            2023,
+        ],
+    },
 
-/* AHL – MEISTE ASSISTS */
+    /**
+     * AHL – BESTE +/- BILANZ
+     */
+    ahlBestePlusMinus: {
+        years: [
+            2023,
+        ],
+    },
 
-ahlMeisteAssists: {
-    years: [
-        2023,
-    ],
-},
+    /**
+     * AHL – PLAYOFFS
+     */
 
-/* AHL – BESTE +/- BILANZ */
+    /**
+     * AHL PLAYOFFS – TOPSCORER
+     */
+    ahlPoTopscorer: {
+        years: [
+            2024,
+        ],
+    },
 
-ahlBestePlusMinus: {
-    years: [
-        2023,
-    ],
-},
+    /**
+     * AHL PLAYOFFS – MEISTE ASSISTS
+     */
+    ahlPoMeisteAssists: {
+        years: [
+            2024,
+        ],
+    },
 
-
-/* ========================================= */
-/* AHL – PLAYOFFS                            */
-/* ========================================= */
-
-
-/* AHL PLAYOFFS – TOPSCORER */
-
-ahlPoTopscorer: {
-    years: [
-        2024,
-    ],
-},
-
-/* AHL PLAYOFFS – MEISTE ASSISTS */
-
-ahlPoMeisteAssists: {
-    years: [
-        2024,
-    ],
-},
-
-/* AHL PLAYOFFS – BESTE +/- BILANZ */
-
-ahlPoBestePlusMinus: {
-    years: [
-        2024, 2026,
-    ],
-},
+    /**
+     * AHL PLAYOFFS – BESTE +/- BILANZ
+     */
+    ahlPoBestePlusMinus: {
+        years: [
+            2024,
+            2026,
+        ],
+    },
 
     /**
      * Ribbon Rack
      */
-    ribbons:[],
+    ribbons: [],
 
     /**
      * Medaillen
      */
-    medals:[],
+    medals: [],
 
     /**
      * Abzeichen
      */
-    badges:[],
+    badges: [],
 
     /**
      * Achievements
      */
-    achievements:[],
+    achievements: [],
 
     /**
      * Karriere Statistiken
      */
-    stats:{
+    stats: {
+        seasons: [
+            {
+                year: "21/22",
+                team: "Young Army",
 
-        seasons:[
+                games: 82,
+                goals: 10,
+                assists: 23,
+                points: 33,
+                plusMinus: 14,
+                penaltyMinutes: 22,
 
-                        {
+                playoffGames: 0,
+                playoffGoals: 0,
+                playoffAssists: 0,
+                playoffPoints: 0,
+                playoffPlusMinus: 0,
+                playoffPenaltyMinutes: 0,
 
-                year:"21/22",
-
-                team:"Young Army",
-
-                games:82,
-                goals:10,
-                assists:23,
-                points:33,
-                plusMinus:14,
-                penaltyMinutes:22,
-
-                playoffGames:0,
-                playoffGoals:0,
-                playoffAssists:0,
-                playoffPoints:0,
-                playoffPlusMinus:0,
-                playoffPenaltyMinutes:0,
-
-                titles:[]
-
+                titles: [],
             },
+            {
+                year: "22/23",
+                team: "Young Army",
 
-                                    {
+                games: 82,
+                goals: 2,
+                assists: 38,
+                points: 40,
+                plusMinus: 17,
+                penaltyMinutes: 9,
 
-                year:"22/23",
+                playoffGames: 20,
+                playoffGoals: 6,
+                playoffAssists: 9,
+                playoffPoints: 15,
+                playoffPlusMinus: 9,
+                playoffPenaltyMinutes: 0,
 
-                team:"Young Army",
-
-                games:82,
-                goals:2,
-                assists:38,
-                points:40,
-                plusMinus:17,
-                penaltyMinutes:9,
-
-                playoffGames:20,
-                playoffGoals:6,
-                playoffAssists:9,
-                playoffPoints:15,
-                playoffPlusMinus:9,
-                playoffPenaltyMinutes:0,
-
-                titles:[]
-
+                titles: [],
             },
+            {
+                year: "23/24",
+                team: "Young Army",
 
-                                    {
+                games: 72,
+                goals: 7,
+                assists: 29,
+                points: 36,
+                plusMinus: 12,
+                penaltyMinutes: 14,
 
-                year:"23/24",
+                playoffGames: 8,
+                playoffGoals: 2,
+                playoffAssists: 8,
+                playoffPoints: 10,
+                playoffPlusMinus: 11,
+                playoffPenaltyMinutes: 0,
 
-                team:"Young Army",
-
-                games:72,
-                goals:7,
-                assists:29,
-                points:36,
-                plusMinus:12,
-                penaltyMinutes:14,
-
-                playoffGames:8,
-                playoffGoals:2,
-                playoffAssists:8,
-                playoffPoints:10,
-                playoffPlusMinus:11,
-                playoffPenaltyMinutes:0,
-
-                titles:[]
-
+                titles: [],
             },
+            {
+                year: "24/25",
+                team: "Young Army",
 
-                                    {
+                games: 82,
+                goals: 9,
+                assists: 25,
+                points: 34,
+                plusMinus: 7,
+                penaltyMinutes: 10,
 
-                year:"24/25",
+                playoffGames: 22,
+                playoffGoals: 6,
+                playoffAssists: 8,
+                playoffPoints: 14,
+                playoffPlusMinus: 4,
+                playoffPenaltyMinutes: 0,
 
-                team:"Young Army",
-
-                games:82,
-                goals:9,
-                assists:25,
-                points:34,
-                plusMinus:7,
-                penaltyMinutes:10,
-
-                playoffGames:22,
-                playoffGoals:6,
-                playoffAssists:8,
-                playoffPoints:14,
-                playoffPlusMinus:4,
-                playoffPenaltyMinutes:0,
-
-                titles:[]
-
+                titles: [],
             },
+            {
+                year: "25/26",
+                team: "Young Army",
 
-                                    {
+                games: 82,
+                goals: 17,
+                assists: 19,
+                points: 36,
+                plusMinus: 23,
+                penaltyMinutes: 0,
 
-                year:"25/26",
+                playoffGames: 19,
+                playoffGoals: 2,
+                playoffAssists: 9,
+                playoffPoints: 11,
+                playoffPlusMinus: 15,
+                playoffPenaltyMinutes: 0,
 
-                team:"Young Army",
-
-                games:82,
-                goals:17,
-                assists:19,
-                points:36,
-                plusMinus:23,
-                penaltyMinutes:0,
-
-                playoffGames:19,
-                playoffGoals:2,
-                playoffAssists:9,
-                playoffPoints:11,
-                playoffPlusMinus:15,
-                playoffPenaltyMinutes:0,
-
-                titles:[]
-
+                titles: [],
             },
+            {
+                year: "26/27",
+                team: "BloodyArmy",
 
-        ]
+                games: 0,
+                goals: 0,
+                assists: 0,
+                points: 0,
+                plusMinus: 0,
+                penaltyMinutes: 0,
 
+                playoffGames: 0,
+                playoffGoals: 0,
+                playoffAssists: 0,
+                playoffPoints: 0,
+                playoffPlusMinus: 0,
+                playoffPenaltyMinutes: 0,
+
+                titles: [],
+            },
+        ],
     },
 
     /**
      * Bemerkung
      */
-    remarks:"",
-
+    remarks: "",
 };
