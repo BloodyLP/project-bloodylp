@@ -306,7 +306,7 @@ reserves: [
 
     {
         memberId: "BA-038",
-        position: "LV",
+        position: "RV",
     },
 
     {
@@ -326,7 +326,7 @@ reserves: [
 
                             {
         memberId: "BA-049",
-        position: "RW",
+        position: "LD",
     },
 
                                 {

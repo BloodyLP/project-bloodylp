@@ -72,7 +72,7 @@ export const david211197: ServiceRecordMember = {
     /**
      * Reihe
      */
-    line:3,
+    line:1,
 
     /**
      * Eintrittsjahr

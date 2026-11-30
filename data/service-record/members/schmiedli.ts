@@ -61,7 +61,7 @@ export const schmiedli: ServiceRecordMember = {
     /**
      * Organisation
      */
-    organization:"youngArmy",
+    organization:"bloodyArmy",
 
 
     /**

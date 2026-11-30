@@ -57,7 +57,7 @@ export const adriangross0602: ServiceRecordMember = {
     /**
      * Position
      */
-    position:"center",
+    position:"rightDefense",
 
     /**
      * Spielertyp
@@ -67,7 +67,7 @@ export const adriangross0602: ServiceRecordMember = {
     /**
      * Trikotnummer
      */
-    playerNumber:"17",
+    playerNumber:"9",
 
     /**
      * Reihe
