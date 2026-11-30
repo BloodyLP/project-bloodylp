@@ -54,17 +54,17 @@ export const liveData = {
       },
 
       {
-        day: "FR",
-        date: "04. DEZ",
+        day: "DO",
+        date: "03. DEZ",
         time: "19:30 Uhr",
-        title: "NHL 27 - Be A Pro",
+        title: "EA FC 27 - Spielerkarriere",
       },
 
       {
-        day: "SO",
-        date: "06. DEZ",
+        day: "SA",
+        date: "05. DEZ",
         time: "19:30 Uhr",
-        title: "Nikolausstream",
+        title: "NHL 27 - Be A Pro",
       },
       
       
