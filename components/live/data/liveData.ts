@@ -40,13 +40,6 @@ export const liveData = {
     events: [  
 
       {
-        day: "MO",
-        date: "30. NOV",
-        time: "19:30 Uhr",
-        title: "NHL 27 - DEL Saison",
-      },
-
-      {
         day: "MI",
         date: "02. DEZ",
         time: "19:30 Uhr",
@@ -65,6 +58,13 @@ export const liveData = {
         date: "05. DEZ",
         time: "19:30 Uhr",
         title: "NHL 27 - Be A Pro",
+      },
+
+            {
+        day: "SO",
+        date: "06. DEZ",
+        time: "19:30 Uhr",
+        title: "Nikolausstream",
       },
       
       

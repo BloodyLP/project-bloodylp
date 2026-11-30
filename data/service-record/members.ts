@@ -208,6 +208,8 @@ import { westernstylechips } from "./members/westernstylechips";
 
 import { nightbot } from "./members/nightbot";
 
+import { dacosjiro } from "./members/dacosjiro";
+
 
 export const MEMBERS: ServiceRecordMember[] = [
 
@@ -334,4 +336,6 @@ export const MEMBERS: ServiceRecordMember[] = [
     westernstylechips,
 
     nightbot,
+
+    dacosjiro,
 ];
