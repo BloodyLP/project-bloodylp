@@ -38,22 +38,8 @@ export const liveData = {
     title: "Als Nächstes",
 
     events: [  
-
-      {
-        day: "MI",
-        date: "02. DEZ",
-        time: "19:30 Uhr",
-        title: "NHL 27 - Start der BloodyArmy",
-      },
-
-      {
-        day: "DO",
-        date: "03. DEZ",
-        time: "19:30 Uhr",
-        title: "EA FC 27 - Spielerkarriere",
-      },
-
-      {
+      
+            {
         day: "SA",
         date: "05. DEZ",
         time: "19:30 Uhr",
@@ -65,6 +51,20 @@ export const liveData = {
         date: "06. DEZ",
         time: "19:30 Uhr",
         title: "Nikolausstream",
+      },
+
+            {
+        day: "DI",
+        date: "08. DEZ",
+        time: "19:30 Uhr",
+        title: "EA FC 27 - Spielerkarriere",
+      },
+
+                  {
+        day: "DO",
+        date: "10. DEZ",
+        time: "19:30 Uhr",
+        title: "NHL 27 - DEL Saison",
       },
       
       
