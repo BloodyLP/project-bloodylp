@@ -39,12 +39,6 @@ export const liveData = {
 
     events: [  
       
-            {
-        day: "SA",
-        date: "05. DEZ",
-        time: "19:30 Uhr",
-        title: "NHL 27 - Be A Pro",
-      },
 
             {
         day: "SO",
@@ -60,11 +54,18 @@ export const liveData = {
         title: "EA FC 27 - Spielerkarriere",
       },
 
-                  {
+      {
         day: "DO",
         date: "10. DEZ",
         time: "19:30 Uhr",
-        title: "NHL 27 - DEL Saison",
+        title: "NHL 27 - Be A Pro",
+      },
+
+      {
+        day: "SA",
+        date: "12. DEZ",
+        time: "12:00 Uhr",
+        title: "10 JAHRE TWITCH - Special",
       },
       
       
