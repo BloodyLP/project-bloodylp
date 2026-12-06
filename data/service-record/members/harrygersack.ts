@@ -73,7 +73,7 @@ export const harrygersack: ServiceRecordMember = {
     /**
      * Reihe
      */
-    line:5,
+    line:6,
 
     /**
      * Eintrittsjahr

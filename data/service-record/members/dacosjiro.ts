@@ -72,7 +72,7 @@ export const dacosjiro: ServiceRecordMember = {
     /**
      * Reihe
      */
-    line:7,
+    line:3,
 
     /**
      * Eintrittsjahr

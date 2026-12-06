@@ -72,7 +72,7 @@ export const donpaco: ServiceRecordMember = {
     /**
      * Reihe
      */
-    line:5,
+    line:6,
 
     /**
      * Eintrittsjahr

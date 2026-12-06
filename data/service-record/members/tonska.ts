@@ -96,7 +96,7 @@ export const tonska: ServiceRecordMember = {
     /**
      * Reihe
      */
-    line: 3,
+    line: 1,
 
 
     /**

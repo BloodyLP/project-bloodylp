@@ -71,7 +71,7 @@ export const bobbele: ServiceRecordMember = {
     /**
      * Reihe
      */
-    line: 3,
+    line: 2,
 
     /**
      * Eintrittsjahr

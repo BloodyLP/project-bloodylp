@@ -73,7 +73,7 @@ export const jaquetraktiv: ServiceRecordMember = {
     /**
      * Reihe
      */
-    line:5,
+    line:4,
 
     /**
      * Eintrittsjahr

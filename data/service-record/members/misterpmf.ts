@@ -47,7 +47,7 @@ export const misterpmf: ServiceRecordMember = {
     /**
      * Dienstgrad
      */
-    rank:"bundeswehr-soldat",
+    rank:"bundeswehr-gefreiter",
 
     /**
      * Organisation
@@ -67,12 +67,12 @@ export const misterpmf: ServiceRecordMember = {
     /**
      * Trikotnummer
      */
-    playerNumber:"16",
+    playerNumber:"19",
 
     /**
      * Reihe
      */
-    line:5,
+    line:2,
 
     /**
      * Eintrittsjahr

@@ -72,7 +72,7 @@ export const Hannsscheinwerfer: ServiceRecordMember = {
     /**
      * Reihe
      */
-    line:2,
+    line:1,
 
     /**
      * Eintrittsjahr

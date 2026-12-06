@@ -210,6 +210,8 @@ import { nightbot } from "./members/nightbot";
 
 import { dacosjiro } from "./members/dacosjiro";
 
+import { sprayer } from "./members/sprayer";
+
 
 export const MEMBERS: ServiceRecordMember[] = [
 
@@ -338,4 +340,6 @@ export const MEMBERS: ServiceRecordMember[] = [
     nightbot,
 
     dacosjiro,
+
+    sprayer,
 ];

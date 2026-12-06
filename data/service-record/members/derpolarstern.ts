@@ -115,7 +115,7 @@ playerNumber:"18",
     /**
      * Reihe
      */
-    line:2,
+    line:1,
 
 
 

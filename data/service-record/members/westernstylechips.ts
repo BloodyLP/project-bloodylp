@@ -48,7 +48,7 @@ export const westernstylechips: ServiceRecordMember = {
     /**
      * Dienstgrad
      */
-    rank:"bundeswehr-soldat",
+    rank:"bundeswehr-gefreiter",
 
     /**
      * Organisation
@@ -73,7 +73,7 @@ export const westernstylechips: ServiceRecordMember = {
     /**
      * Reihe
      */
-    line:6,
+    line:3,
 
     /**
      * Eintrittsjahr

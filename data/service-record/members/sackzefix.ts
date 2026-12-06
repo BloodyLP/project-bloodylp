@@ -72,7 +72,7 @@ export const sackzefix: ServiceRecordMember = {
     /**
      * Reihe
      */
-    line: 1,
+    line: 3,
 
     /**
      * Eintrittsjahr

@@ -98,11 +98,11 @@ export const BLOODY_ARMY_LINEUP: TeamLineup = {
 
 leadership: {
 
-    captain: "",
+    captain: "BA-009",
 
-    assistantLeft: "",
+    assistantLeft: "BA-007",
 
-    assistantRight: "",
+    assistantRight: "BA-015",
 
 },
 
@@ -198,11 +198,11 @@ export const YOUNG_ARMY_LINEUP: TeamLineup = {
 
 leadership: {
 
-    captain: "",
+    captain: "BA-008",
 
-    assistantLeft: "",
+    assistantLeft: "BA-017",
 
-    assistantRight: "",
+    assistantRight: "BA-045",
 
 },
 
@@ -234,7 +234,7 @@ forwards: {
 
         c: "BA-040",
 
-        rw: "BA-016",
+        rw: "BA-060",
 
     },
 
@@ -244,7 +244,7 @@ forwards: {
 
         c: "BA-057",
 
-        rw: "BA-048",
+        rw: "BA-016",
 
     },
 
@@ -254,7 +254,7 @@ defense: {
 
     pair1: {
 
-        ld: "BA-059",
+        ld: "BA-008",
 
         rd: "BA-050",
 
@@ -262,7 +262,7 @@ defense: {
 
     pair2: {
 
-        ld: "BA-061",
+        ld: "BA-049",
 
         rd: "BA-055",
 
@@ -270,7 +270,7 @@ defense: {
 
     pair3: {
 
-        ld: "BA-008",
+        ld: "BA-063",
 
         rd: "BA-056",
 
@@ -314,29 +314,24 @@ reserves: [
         position: "C",
     },
 
-        {
+    {
         memberId: "BA-004",
         position: "LW",
     },
 
-                        {
+    {
         memberId: "BA-058",
         position: "RW",
     },
 
-                            {
-        memberId: "BA-049",
-        position: "LD",
-    },
-
-                                {
+    {
         memberId: "BA-026",
         position: "C",
     },
 
-                                {
-        memberId: "BA-060",
-        position: "RW",
+    {
+        memberId: "BA-048",
+        position: "RF",
     },
 
   

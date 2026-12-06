@@ -72,7 +72,7 @@ export const Klopapiere: ServiceRecordMember = {
     /**
      * Reihe
      */
-    line:5,
+    line:3,
 
     /**
      * Eintrittsjahr
