@@ -181,6 +181,11 @@ export const eishockeylive: ServiceRecordMember = {
 
     },
 
+ /**
+     * 75 Monate SUB
+     */
+    sub75Monate: true,
+
     /**
      * Ribbon Rack
      */

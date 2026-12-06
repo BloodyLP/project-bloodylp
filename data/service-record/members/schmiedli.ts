@@ -196,6 +196,7 @@ ahlPoBestePlusMinus: {
      */
     ribbons:[],
 
+    
 
     /**
      * Medaillen

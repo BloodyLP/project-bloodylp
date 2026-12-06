@@ -144,6 +144,11 @@ ahlPoTopscorer: {
     ],
 },
 
+ /**
+     * 50 Monate SUB
+     */
+    sub50Monate: true,
+
     /**
      * Ribbon Rack
      */

@@ -312,7 +312,10 @@ nhlMeisteStrafminuten: {
     },
 
 
-
+ /**
+     * 75 Monate SUB
+     */
+    sub75Monate: true,
 
 
     /**
