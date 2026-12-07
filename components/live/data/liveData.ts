@@ -38,14 +38,6 @@ export const liveData = {
     title: "Als Nächstes",
 
     events: [  
-      
-
-            {
-        day: "SO",
-        date: "06. DEZ",
-        time: "19:30 Uhr",
-        title: "Nikolausstream",
-      },
 
             {
         day: "DI",
