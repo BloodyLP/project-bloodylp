@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -67,10 +68,9 @@ export default function DegPlayerStats() {
                 </div>
             </div>
 
-            {/* FELDSPIELER – nur die auf der Homepage vorhandenen Statistiken */}
+            {/* SKATERS */}
             <div className={styles.category}>
                 <div className={styles.categoryHeader}>
-                    <span className={styles.categoryNumber}>01</span>
                     <h3>SKATERS</h3>
                 </div>
 
@@ -101,7 +101,7 @@ export default function DegPlayerStats() {
                                     <td>{index + 1}.</td>
                                     <td className={styles.playerCell}>
                                         <div className={styles.playerIdentity}>
-                                            <strong>{player.gamerTag}, DEG</strong>
+                                            <strong>{player.gamerTag}</strong>
                                             <span>{player.name}</span>
                                         </div>
                                     </td>
@@ -125,17 +125,20 @@ export default function DegPlayerStats() {
                                 </tr>
                             ))}
                             {skaters.length === 0 && (
-                                <tr><td colSpan={15}>Für diesen Wettbewerb liegen keine Feldspielerstatistiken vor.</td></tr>
+                                <tr>
+                                    <td colSpan={15}>
+                                        Für diesen Wettbewerb liegen keine Feldspielerstatistiken vor.
+                                    </td>
+                                </tr>
                             )}
                         </tbody>
                     </table>
                 </div>
             </div>
 
-            {/* GOALIES – nur die auf der Homepage vorhandenen Statistiken */}
+            {/* GOALIES */}
             <div className={styles.category}>
                 <div className={styles.categoryHeader}>
-                    <span className={styles.categoryNumber}>02</span>
                     <h3>GOALIES</h3>
                 </div>
 
@@ -162,7 +165,7 @@ export default function DegPlayerStats() {
                                     <td>{index + 1}.</td>
                                     <td className={styles.playerCell}>
                                         <div className={styles.playerIdentity}>
-                                            <strong>{player.gamerTag}, DEG</strong>
+                                            <strong>{player.gamerTag}</strong>
                                             <span>{player.name}</span>
                                         </div>
                                     </td>
@@ -178,7 +181,11 @@ export default function DegPlayerStats() {
                                 </tr>
                             ))}
                             {goalies.length === 0 && (
-                                <tr><td colSpan={11}>Für diesen Wettbewerb liegen keine Goaliedaten vor.</td></tr>
+                                <tr>
+                                    <td colSpan={11}>
+                                        Für diesen Wettbewerb liegen keine Goaliedaten vor.
+                                    </td>
+                                </tr>
                             )}
                         </tbody>
                     </table>

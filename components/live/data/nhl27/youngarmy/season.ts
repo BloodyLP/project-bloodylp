@@ -2,9 +2,8 @@
  * NHL 27 • Ontario YoungArmy
  * AHL Pacific Division
  *
- * Alle Statistiken starten bei 0.
- * Die Termine basieren auf dem 2026/27-Spielplan der Ontario Reign.
- * Ontario Reign wurde durch Ontario YoungArmy ersetzt.
+ * Tabellenstand und Spielerstatistiken nach den Screenshots vom 10.10.2026.
+ * Spielplan und bereits eingetragene Ergebnisse bleiben erhalten.
  */
 
 export interface DivisionStanding {
@@ -16,6 +15,8 @@ export interface DivisionStanding {
     losses: number;
     overtimeWins: number;
     overtimeLosses: number;
+    regulationWins: number;
+    regulationAndOvertimeWins: number;
     goalsFor: number;
     goalsAgainst: number;
 }
@@ -98,194 +99,225 @@ const zeroGoalie = {
 };
 
 /* ========================================================= */
-/* AHL PACIFIC DIVISION                                      */
-/* Ontario Reign wird durch Ontario YoungArmy ersetzt.       */
-/* Alle Werte starten bei 0.                                 */
+/* AHL PACIFIC DIVISION – STAND 10.10.2026                   */
+/* Werte aus der aktuellen Ingame-Tabelle                    */
 /* ========================================================= */
 
-const divisionTeams = [
-    "Abbotsford Canucks",
-    "Bakersfield Condors",
-    "Calgary Wranglers",
-    "Coachella Valley Firebirds",
-    "Colorado Eagles",
-    "Henderson Silver Knights",
-    TEAM_NAME,
-    "San Diego Gulls",
-    "San Jose Barracuda",
-    "Tucson Roadrunners",
+const standingsRows: DivisionStanding[] = [
+    { rank: 1, team: "Grand Rapids Griffins", games: 4, points: 8, wins: 4, losses: 0, overtimeWins: 0, overtimeLosses: 0, regulationWins: 3, regulationAndOvertimeWins: 4, goalsFor: 16, goalsAgainst: 10 },
+    { rank: 2, team: "Providence Bruins", games: 3, points: 6, wins: 3, losses: 0, overtimeWins: 0, overtimeLosses: 0, regulationWins: 2, regulationAndOvertimeWins: 3, goalsFor: 8, goalsAgainst: 3 },
+    { rank: 3, team: "Texas Stars", games: 3, points: 6, wins: 3, losses: 0, overtimeWins: 0, overtimeLosses: 0, regulationWins: 2, regulationAndOvertimeWins: 2, goalsFor: 9, goalsAgainst: 4 },
+    { rank: 4, team: TEAM_NAME, games: 3, points: 4, wins: 2, losses: 1, overtimeWins: 0, overtimeLosses: 0, regulationWins: 2, regulationAndOvertimeWins: 2, goalsFor: 7, goalsAgainst: 7 },
+    { rank: 5, team: "Toronto Marlies", games: 4, points: 4, wins: 2, losses: 2, overtimeWins: 0, overtimeLosses: 0, regulationWins: 2, regulationAndOvertimeWins: 2, goalsFor: 11, goalsAgainst: 11 },
+    { rank: 6, team: "Rockford IceHogs", games: 4, points: 4, wins: 2, losses: 2, overtimeWins: 0, overtimeLosses: 0, regulationWins: 0, regulationAndOvertimeWins: 1, goalsFor: 11, goalsAgainst: 13 },
+    { rank: 7, team: "Laval Rocket", games: 1, points: 0, wins: 0, losses: 1, overtimeWins: 0, overtimeLosses: 0, regulationWins: 0, regulationAndOvertimeWins: 0, goalsFor: 2, goalsAgainst: 3 },
+    { rank: 8, team: "Hartford Wolf Pack", games: 3, points: 0, wins: 0, losses: 3, overtimeWins: 0, overtimeLosses: 0, regulationWins: 0, regulationAndOvertimeWins: 0, goalsFor: 4, goalsAgainst: 13 },
 ];
 
-export const divisionStandings: DivisionStanding[] =
-    divisionTeams.map((team, index) => ({
-        rank: index + 1,
-        team,
-        games: 0,
-        points: 0,
-        wins: 0,
-        losses: 0,
-        overtimeWins: 0,
-        overtimeLosses: 0,
-        goalsFor: 0,
-        goalsAgainst: 0,
-    }));
+export const divisionStandings: DivisionStanding[] = standingsRows;
 
 /* ========================================================= */
-/* FELDSPIELER                                               */
-/* 35 Feldspieler aus deinem Screenshot                      */
+/* FELDSPIELER – AKTUELLE KADER- UND SPIELERWERTE             */
+/* Werte aus den Spielerstatistik-Screenshots                */
 /* ========================================================= */
 
 const roster: [string, number | null, PlayerPosition][] = [
     ["Tonska98", 2, "LA"],
-    ["Mausefinger", 70, "LA"],
-    ["FlorianH1999", 65, "RA"],
-    ["katzenpfote_1", 25, "RA"],
-    ["Hanns Scheinwerfer", 40, "C"],
     ["Lost_Edyvil", 11, "C"],
-    ["Kklopapierre_", 77, "C"],
+    ["FlorianH1999", 65, "RA"],
+    ["Mister_Rioes", 66, "RV"],
+    ["Hanns Scheinwerfer", 40, "C"],
+    ["Thellmfurter", 91, "LA"],
+    ["katzenpfote_1", 25, "RA"],
     ["JaQueTraktiv", 62, "C"],
-    ["Mayla the Bloodylinchen", 8, "RA"],
+    ["Mayla the Bloodylinchen", 8, "C"],
+    ["Harry Gersack", 13, "RA"],
+    ["Reiner G. Znich", 81, "RA"],
+    ["adriangross0602", 9, "RV"],
+    ["WandaLismus", 55, "LA"],
+    ["Don R. Wetter", 77, "RV"],
     ["adlermannheimfan95", 95, "LV"],
     ["hitzi_canada57", 57, "RV"],
-    ["Mister_Rioes", 66, "RV"],
-    ["Don R. Wetter", 77, "RV"],
-    ["Reiner G. Znich", 81, "RA"],
-    ["Harry Gersack", 13, "RA"],
-    ["WandaLismus", 55, "LA"],
-    ["Misterpmf1980", 19, "LV"],
-    ["xREAL121x", 16, "LA"],
-    ["BradyDerEchte", 12, "RV"],
-    ["Adripey169", 26, "LV"],
-    ["adriangross0602", 9, "LV"],
-    ["d0n_pac0o", 7, "C"],
-    ["Thellmfurter", 91, "LA"],
-    ["Fortnitelover", 80, "RV"],
-    ["Nightbot", 30, "LV"],
-    ["EurasischerWolf", 35, "LA"],
+    ["DaCosjiro", null, "LA"],
+    ["Kklopapierre_", 77, "C"],
+    ["WesternStyle", 22, "RA"],
 ];
+
+const playerStatsByGamertag: Record<string, Omit<PlayerStat, "gamertag" | "jerseyNumber" | "position">> = {
+    "Tonska98": { games: 3, goals: 2, assists: 1, points: 3, plusMinus: 2, penaltyMinutes: 0, shots: 5, shootingPercentage: 40.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Lost_Edyvil": { games: 3, goals: 2, assists: 0, points: 2, plusMinus: -2, penaltyMinutes: 0, shots: 4, shootingPercentage: 50.0, hits: 2, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "FlorianH1999": { games: 3, goals: 1, assists: 1, points: 2, plusMinus: 1, penaltyMinutes: 0, shots: 4, shootingPercentage: 25.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Mister_Rioes": { games: 3, goals: 1, assists: 1, points: 2, plusMinus: -1, penaltyMinutes: 0, shots: 1, shootingPercentage: 100.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Hanns Scheinwerfer": { games: 3, goals: 0, assists: 2, points: 2, plusMinus: 2, penaltyMinutes: 0, shots: 5, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Thellmfurter": { games: 2, goals: 1, assists: 0, points: 1, plusMinus: 0, penaltyMinutes: 0, shots: 1, shootingPercentage: 100.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "katzenpfote_1": { games: 3, goals: 0, assists: 1, points: 1, plusMinus: -1, penaltyMinutes: 0, shots: 4, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "JaQueTraktiv": { games: 3, goals: 0, assists: 1, points: 1, plusMinus: 0, penaltyMinutes: 0, shots: 1, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Mayla the Bloodylinchen": { games: 1, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 4, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Harry Gersack": { games: 1, goals: 0, assists: 0, points: 0, plusMinus: 1, penaltyMinutes: 0, shots: 0, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Reiner G. Znich": { games: 1, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 0, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "adriangross0602": { games: 1, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 0, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "WandaLismus": { games: 1, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 1, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Don R. Wetter": { games: 2, goals: 0, assists: 0, points: 0, plusMinus: 1, penaltyMinutes: 0, shots: 1, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "adlermannheimfan95": { games: 3, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 0, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "hitzi_canada57": { games: 3, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 3, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "DaCosjiro": { games: 3, goals: 0, assists: 0, points: 0, plusMinus: -1, penaltyMinutes: 0, shots: 3, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Kklopapierre_": { games: 3, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 1, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "WesternStyle": { games: 3, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 2, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+};
 
 export const teamScorers: PlayerStat[] = roster.map(
     ([gamertag, jerseyNumber, position]) => ({
         gamertag,
         jerseyNumber,
         position,
-        ...zeroSkater,
+        ...playerStatsByGamertag[gamertag],
     })
 );
 
 /* ========================================================= */
-/* GOALIES                                                    */
+/* GOALIES – STAND 10.10.2026                                 */
 /* ========================================================= */
 
-const goalieRoster: [string, number][] = [
-    ["KleinerHans", 5],
-    ["ArschanLadde", 99],
-];
-
-export const teamGoalies: GoalieStat[] = goalieRoster.map(
-    ([gamertag, jerseyNumber]) => ({
-        gamertag,
-        jerseyNumber,
+export const teamGoalies: GoalieStat[] = [
+    {
+        gamertag: "KleinerHans",
+        jerseyNumber: 5,
         position: "TW",
-        ...zeroGoalie,
-    })
-);
+        games: 1,
+        starts: 1,
+        wins: 0,
+        losses: 1,
+        overtimeLosses: 0,
+        shutouts: 0,
+        saves: 7,
+        shotsAgainst: 10,
+        goalsAgainst: 3,
+        savePercentage: 0.700,
+        goalsAgainstAverage: 3.00,
+    },
+    {
+        gamertag: "ArschanLadde",
+        jerseyNumber: 99,
+        position: "TW",
+        games: 2,
+        starts: 2,
+        wins: 2,
+        losses: 0,
+        overtimeLosses: 0,
+        shutouts: 0,
+        saves: 32,
+        shotsAgainst: 36,
+        goalsAgainst: 4,
+        savePercentage: 0.889,
+        goalsAgainstAverage: 2.00,
+    },
+];
 
 /* ========================================================= */
 /* SPIELPLAN 2026/27                                          */
-/* Ontario Reign -> Ontario YoungArmy                          */
-/* Ergebnisse werden nach den Spielen eingetragen.             */
+/* Nach den Franchise-Modus-Kalender-Screenshots aktualisiert */
+/* Ergebnisse aus Sicht von Ontario YoungArmy eingetragen.    */
+/* homeScore / awayScore bleiben immer Heimteam : Auswärtsteam */
 /* ========================================================= */
 
 const schedule: [
     string,
     string,
     string,
-    string,
-    string
+    number | null,
+    number | null,
+    boolean?
 ][] = [
-    ["02.10.2026", "19:00 PT", "Coachella Valley Firebirds", TEAM_NAME, "away"],
-    ["03.10.2026", "18:00 PT", TEAM_NAME, "Coachella Valley Firebirds", "home"],
-    ["11.10.2026", "15:00 PT", "Coachella Valley Firebirds", TEAM_NAME, "away"],
-    ["14.10.2026", "19:00 PT", "San Diego Gulls", TEAM_NAME, "away"],
-    ["17.10.2026", "18:00 PT", TEAM_NAME, "Henderson Silver Knights", "home"],
-    ["20.10.2026", "19:00 PT", TEAM_NAME, "Calgary Wranglers", "home"],
-    ["23.10.2026", "17:00 PT", "Texas Stars", TEAM_NAME, "away"],
-    ["24.10.2026", "17:00 PT", "Texas Stars", TEAM_NAME, "away"],
-    ["28.10.2026", "19:00 PT", "Henderson Silver Knights", TEAM_NAME, "away"],
-    ["30.10.2026", "19:00 PT", TEAM_NAME, "Tucson Roadrunners", "home"],
-    ["31.10.2026", "15:00 PT", TEAM_NAME, "Tucson Roadrunners", "home"],
-    ["04.11.2026", "19:00 PT", TEAM_NAME, "San Jose Barracuda", "home"],
-    ["06.11.2026", "18:00 PT", "Abbotsford Canucks", TEAM_NAME, "away"],
-    ["07.11.2026", "16:00 PT", "Abbotsford Canucks", TEAM_NAME, "away"],
-    ["14.11.2026", "18:00 PT", TEAM_NAME, "Abbotsford Canucks", "home"],
-    ["15.11.2026", "18:00 PT", TEAM_NAME, "Colorado Eagles", "home"],
-    ["18.11.2026", "19:00 PT", TEAM_NAME, "Abbotsford Canucks", "home"],
-    ["21.11.2026", "18:00 PT", TEAM_NAME, "Coachella Valley Firebirds", "home"],
-    ["22.11.2026", "15:00 PT", TEAM_NAME, "Henderson Silver Knights", "home"],
-    ["24.11.2026", "19:00 PT", "San Diego Gulls", TEAM_NAME, "away"],
-    ["28.11.2026", "16:00 PT", "Calgary Wranglers", TEAM_NAME, "away"],
-    ["29.11.2026", "13:00 PT", "Calgary Wranglers", TEAM_NAME, "away"],
-    ["02.12.2026", "19:00 PT", TEAM_NAME, "Calgary Wranglers", "home"],
-    ["05.12.2026", "19:10 PT", "Bakersfield Condors", TEAM_NAME, "away"],
-    ["06.12.2026", "15:00 PT", TEAM_NAME, "Calgary Wranglers", "home"],
-    ["09.12.2026", "19:00 PT", TEAM_NAME, "San Jose Barracuda", "home"],
-    ["12.12.2026", "18:00 PT", TEAM_NAME, "San Diego Gulls", "home"],
-    ["15.12.2026", "17:30 PT", "Tucson Roadrunners", TEAM_NAME, "away"],
-    ["16.12.2026", "17:30 PT", "Tucson Roadrunners", TEAM_NAME, "away"],
-    ["19.12.2026", "18:00 PT", "Henderson Silver Knights", TEAM_NAME, "away"],
-    ["20.12.2026", "17:00 PT", "Henderson Silver Knights", TEAM_NAME, "away"],
-    ["27.12.2026", "15:00 PT", "Coachella Valley Firebirds", TEAM_NAME, "away"],
-    ["31.12.2026", "17:00 PT", TEAM_NAME, "San Jose Barracuda", "home"],
-    ["02.01.2027", "19:10 PT", "Bakersfield Condors", TEAM_NAME, "away"],
-    ["03.01.2027", "15:00 PT", TEAM_NAME, "Coachella Valley Firebirds", "home"],
-    ["06.01.2027", "19:00 PT", "Henderson Silver Knights", TEAM_NAME, "away"],
-    ["08.01.2027", "19:00 PT", TEAM_NAME, "Milwaukee Admirals", "home"],
-    ["09.01.2027", "18:00 PT", TEAM_NAME, "Milwaukee Admirals", "home"],
-    ["13.01.2027", "19:00 PT", TEAM_NAME, "San Jose Barracuda", "home"],
-    ["15.01.2027", "19:00 PT", TEAM_NAME, "Calgary Wranglers", "home"],
-    ["17.01.2027", "15:00 PT", TEAM_NAME, "Bakersfield Condors", "home"],
-    ["20.01.2027", "19:00 PT", TEAM_NAME, "Coachella Valley Firebirds", "home"],
-    ["23.01.2027", "18:00 PT", TEAM_NAME, "San Diego Gulls", "home"],
-    ["29.01.2027", "19:00 PT", "San Jose Barracuda", TEAM_NAME, "away"],
-    ["30.01.2027", "18:00 PT", "San Jose Barracuda", TEAM_NAME, "away"],
-    ["05.02.2027", "19:10 PT", "Bakersfield Condors", TEAM_NAME, "away"],
-    ["06.02.2027", "18:00 PT", TEAM_NAME, "Bakersfield Condors", "home"],
-    ["12.02.2027", "17:00 PT", "Milwaukee Admirals", TEAM_NAME, "away"],
-    ["13.02.2027", "16:00 PT", "Milwaukee Admirals", TEAM_NAME, "away"],
-    ["17.02.2027", "19:00 PT", TEAM_NAME, "Colorado Eagles", "home"],
-    ["19.02.2027", "19:00 PT", TEAM_NAME, "Bakersfield Condors", "home"],
-    ["20.02.2027", "19:10 PT", "Bakersfield Condors", TEAM_NAME, "away"],
-    ["23.02.2027", "17:30 PT", "Tucson Roadrunners", TEAM_NAME, "away"],
-    ["24.02.2027", "17:30 PT", "Tucson Roadrunners", TEAM_NAME, "away"],
-    ["26.02.2027", "16:00 PT", "Calgary Wranglers", TEAM_NAME, "away"],
-    ["28.02.2027", "10:00 PT", "Calgary Wranglers", TEAM_NAME, "away"],
-    ["06.03.2027", "18:00 PT", TEAM_NAME, "San Diego Gulls", "home"],
-    ["07.03.2027", "17:00 PT", "San Diego Gulls", TEAM_NAME, "away"],
-    ["10.03.2027", "19:00 PT", TEAM_NAME, "Texas Stars", "home"],
-    ["12.03.2027", "19:00 PT", TEAM_NAME, "Henderson Silver Knights", "home"],
-    ["14.03.2027", "15:00 PT", TEAM_NAME, "Texas Stars", "home"],
-    ["17.03.2027", "19:00 PT", "San Jose Barracuda", TEAM_NAME, "away"],
-    ["19.03.2027", "18:05 PT", "Colorado Eagles", TEAM_NAME, "away"],
-    ["20.03.2027", "17:05 PT", "Colorado Eagles", TEAM_NAME, "away"],
-    ["24.03.2027", "10:30 PT", "San Jose Barracuda", TEAM_NAME, "away"],
-    ["27.03.2027", "18:00 PT", TEAM_NAME, "Tucson Roadrunners", "home"],
-    ["31.03.2027", "19:00 PT", TEAM_NAME, "Bakersfield Condors", "home"],
-    ["02.04.2027", "19:00 PT", TEAM_NAME, "Tucson Roadrunners", "home"],
-    ["03.04.2027", "18:00 PT", "Coachella Valley Firebirds", TEAM_NAME, "away"],
-    ["07.04.2027", "19:00 PT", TEAM_NAME, "Henderson Silver Knights", "home"],
-    ["09.04.2027", "19:00 PT", TEAM_NAME, "San Diego Gulls", "home"],
-    ["10.04.2027", "18:00 PT", "San Diego Gulls", TEAM_NAME, "away"],
+    // OKTOBER 2026
+    // [Datum, Heimteam, Auswärtsteam, Heimtore, Auswärtstore, Overtime]
+    ["02.10.2026", "Providence Bruins", TEAM_NAME, 3, 0, false],
+    ["04.10.2026", "Hartford Wolf Pack", TEAM_NAME, 1, 3, false],
+    ["08.10.2026", TEAM_NAME, "Belleville Senators", 4, 3, false],
+    ["10.10.2026", TEAM_NAME, "Hershey Bears", null, null, false],
+    ["26.10.2026", TEAM_NAME, "Henderson Silver Knights", null, null, false],
+    ["27.10.2026", TEAM_NAME, "Providence Bruins", null, null, false],
+
+    // NOVEMBER 2026
+    ["01.11.2026", "Providence Bruins", TEAM_NAME, null, null, false],
+    ["03.11.2026", "Grand Rapids Griffins", TEAM_NAME, null, null, false],
+    ["06.11.2026", TEAM_NAME, "Henderson Silver Knights", null, null, false],
+    ["07.11.2026", TEAM_NAME, "Colorado Eagles", null, null, false],
+    ["11.11.2026", "Belleville Senators", TEAM_NAME, null, null, false],
+    ["13.11.2026", "Hershey Bears", TEAM_NAME, null, null, false],
+    ["17.11.2026", TEAM_NAME, "Syracuse Crunch", null, null, false],
+    ["19.11.2026", TEAM_NAME, "Iowa Wild", null, null, false],
+    ["20.11.2026", "Utica Comets", TEAM_NAME, null, null, false],
+    ["23.11.2026", TEAM_NAME, "Milwaukee Admirals", null, null, false],
+    ["27.11.2026", "Springfield Thunderbirds", TEAM_NAME, null, null, false],
+    ["29.11.2026", "Calgary Wranglers", TEAM_NAME, null, null, false],
+
+    // DEZEMBER 2026
+    ["01.12.2026", TEAM_NAME, "Grand Rapids Griffins", null, null, false],
+    ["03.12.2026", TEAM_NAME, "San Jose Barracuda", null, null, false],
+    ["05.12.2026", TEAM_NAME, "Toronto Marlies", null, null, false],
+    ["07.12.2026", "Wilkes-Barre/Scranton Penguins", TEAM_NAME, null, null, false],
+    ["09.12.2026", "Toronto Marlies", TEAM_NAME, null, null, false],
+    ["11.12.2026", TEAM_NAME, "Calgary Wranglers", null, null, false],
+    ["13.12.2026", TEAM_NAME, "Toronto Marlies", null, null, false],
+    ["14.12.2026", TEAM_NAME, "Cleveland Monsters", null, null, false],
+    ["17.12.2026", "Toronto Marlies", TEAM_NAME, null, null, false],
+    ["19.12.2026", "Charlotte Checkers", TEAM_NAME, null, null, false],
+    ["23.12.2026", TEAM_NAME, "Tucson Roadrunners", null, null, false],
+    ["27.12.2026", TEAM_NAME, "Coachella Valley Firebirds", null, null, false],
+    ["30.12.2026", "Henderson Silver Knights", TEAM_NAME, null, null, false],
+
+    // JANUAR 2027
+    ["02.01.2027", "Texas Stars", TEAM_NAME, null, null, false],
+    ["06.01.2027", TEAM_NAME, "Abbotsford Canucks", null, null, false],
+    ["10.01.2027", "Chicago Wolves", TEAM_NAME, null, null, false],
+    ["12.01.2027", "Grand Rapids Griffins", TEAM_NAME, null, null, false],
+    ["16.01.2027", TEAM_NAME, "Rockford IceHogs", null, null, false],
+    ["18.01.2027", TEAM_NAME, "Chicago Wolves", null, null, false],
+    ["20.01.2027", "Hamilton Hammers", TEAM_NAME, null, null, false],
+    ["26.01.2027", TEAM_NAME, "Bakersfield Condors", null, null, false],
+    ["28.01.2027", TEAM_NAME, "Rockford IceHogs", null, null, false],
+
+    // FEBRUAR 2027
+    ["03.02.2027", TEAM_NAME, "Springfield Thunderbirds", null, null, false],
+    ["06.02.2027", "Milwaukee Admirals", TEAM_NAME, null, null, false],
+    ["08.02.2027", "Rockford IceHogs", TEAM_NAME, null, null, false],
+    ["11.02.2027", TEAM_NAME, "Grand Rapids Griffins", null, null, false],
+    ["13.02.2027", TEAM_NAME, "Charlotte Checkers", null, null, false],
+    ["15.02.2027", "Hartford Wolf Pack", TEAM_NAME, null, null, false],
+    ["17.02.2027", "Abbotsford Canucks", TEAM_NAME, null, null, false],
+    ["20.02.2027", TEAM_NAME, "San Diego Gulls", null, null, false],
+    ["25.02.2027", "San Diego Gulls", TEAM_NAME, null, null, false],
+    ["27.02.2027", "Manitoba Moose", TEAM_NAME, null, null, false],
+
+    // MÄRZ 2027
+    ["02.03.2027", TEAM_NAME, "Texas Stars", null, null, false],
+    ["04.03.2027", TEAM_NAME, "Bakersfield Condors", null, null, false],
+    ["08.03.2027", "Iowa Wild", TEAM_NAME, null, null, false],
+    ["10.03.2027", "Colorado Eagles", TEAM_NAME, null, null, false],
+    ["12.03.2027", TEAM_NAME, "Laval Rocket", null, null, false],
+    ["13.03.2027", TEAM_NAME, "Utica Comets", null, null, false],
+    ["20.03.2027", TEAM_NAME, "Texas Stars", null, null, false],
+    ["21.03.2027", TEAM_NAME, "Manitoba Moose", null, null, false],
+    ["23.03.2027", "San Jose Barracuda", TEAM_NAME, null, null, false],
+    ["26.03.2027", "Tucson Roadrunners", TEAM_NAME, null, null, false],
+    ["27.03.2027", TEAM_NAME, "Laval Rocket", null, null, false],
+    ["29.03.2027", TEAM_NAME, "Hamilton Hammers", null, null, false],
+    ["30.03.2027", TEAM_NAME, "Rockford IceHogs", null, null, false],
+
+    // APRIL 2027
+    ["01.04.2027", "Cleveland Monsters", TEAM_NAME, null, null, false],
+    ["05.04.2027", "Hartford Wolf Pack", TEAM_NAME, null, null, false],
+    ["10.04.2027", TEAM_NAME, "Wilkes-Barre/Scranton Penguins", null, null, false],
 ];
 
 export const teamGames: TeamGame[] = schedule.map(
-    ([date, time, home, away], index) => ({
+    ([date, home, away, homeScore, awayScore, overtime], index) => ({
         gameDay: index + 1,
         date,
-        time,
         home,
         away,
-        homeScore: null,
-        awayScore: null,
+        homeScore,
+        awayScore,
+        overtime,
     })
 );

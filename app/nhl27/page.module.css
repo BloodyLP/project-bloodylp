@@ -3118,11 +3118,13 @@
 
 .gameScore {
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 5px;
+    gap: 3px;
     min-width: 112px;
-    padding: 13px 10px;
+    min-height: 66px;
+    padding: 9px 10px;
     border: 1px solid var(--border);
     border-radius: 8px;
     background: rgba(255, 255, 255, 0.025);
@@ -3142,18 +3144,34 @@
 }
 
 .gameScoreWin {
-    border-color: rgba(163, 230, 53, 0.28);
-    background: rgba(163, 230, 53, 0.07);
+    border-color: rgba(34, 197, 94, 0.7);
+    background: rgba(34, 197, 94, 0.16);
+    box-shadow: inset 0 0 0 1px rgba(34, 197, 94, 0.12);
+}
+
+.gameScoreWin strong,
+.gameScoreWin .gameResultLabel {
+    color: #86efac;
 }
 
 .gameScoreLoss {
-    border-color: rgba(239, 68, 68, 0.58);
-    background: rgba(239, 68, 68, 0.18);
-    box-shadow: inset 0 0 0 1px rgba(239, 68, 68, 0.08);
+    border-color: rgba(239, 68, 68, 0.7);
+    background: rgba(239, 68, 68, 0.16);
+    box-shadow: inset 0 0 0 1px rgba(239, 68, 68, 0.12);
 }
 
-.gameScoreLoss strong {
-    color: #fecaca;
+.gameScoreLoss strong,
+.gameScoreLoss .gameResultLabel {
+    color: #fca5a5;
+}
+
+.gameResultLabel {
+    display: block;
+    margin-top: 3px;
+    font-size: 0.56rem;
+    font-weight: 900;
+    letter-spacing: 0.1em;
+    line-height: 1.2;
 }
 
 .gameScoreUpcoming {
@@ -3353,13 +3371,6 @@
 .youngArmySection .youBadge {
     border-color: rgba(200, 16, 46, 0.45);
     color: #e31837;
-}
-
-/* Siege ebenfalls im YoungArmy-Rot */
-
-.youngArmySection .gameScoreWin {
-    border-color: rgba(200, 16, 46, 0.45);
-    background: rgba(200, 16, 46, 0.09);
 }
 
 /* ============================================================= */

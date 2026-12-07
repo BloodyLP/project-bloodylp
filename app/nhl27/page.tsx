@@ -1742,6 +1742,9 @@ className={`${styles.projectTab} ${styles.youngArmyTab} ${activeProject === "you
                                             <div className={`${styles.gameScore} ${won ? styles.gameScoreWin : ""} ${lost ? styles.gameScoreLoss : ""}`}>
                                                 <strong>{game.homeScore} : {game.awayScore}</strong>
                                                 {game.overtime && <span>OT</span>}
+                                                <small className={styles.gameResultLabel}>
+                                                    {won ? "SIEG" : lost ? "NIEDERLAGE" : "UNENTSCHIEDEN"}
+                                                </small>
                                             </div>
                                         ) : (
                                             <div className={styles.gameScoreUpcoming}>
@@ -2073,56 +2076,58 @@ className={`${styles.projectTab} ${styles.youngArmyTab} ${activeProject === "you
 
             <div className={styles.krefeldGameList}>
                 {bloodyArmyGames.map((game) => {
-                    const isHome =
-                        game.home === "Los Angeles BloodyArmy";
-
-                    const opponent = isHome ? game.away : game.home;
-
+                    const isHome = game.home === "Los Angeles BloodyArmy";
                     const hasResult =
-                        game.homeScore !== null &&
-                        game.awayScore !== null;
+                        typeof game.homeScore === "number" &&
+                        Number.isFinite(game.homeScore) &&
+                        typeof game.awayScore === "number" &&
+                        Number.isFinite(game.awayScore);
 
-                    const bloodyScore = isHome
+                    const bloodyArmyScore = isHome
                         ? game.homeScore
                         : game.awayScore;
-
                     const opponentScore = isHome
                         ? game.awayScore
                         : game.homeScore;
 
+                    const won = hasResult && bloodyArmyScore! > opponentScore!;
+                    const lost = hasResult && bloodyArmyScore! < opponentScore!;
+
                     return (
                         <div
                             className={styles.krefeldGameRow}
-                            key={game.gameDay}
+                            key={`${game.gameDay}-${game.date}`}
                         >
                             <div className={styles.gameDayLabel}>
                                 <span>SPIELTAG</span>
-                                <strong>{game.gameDay}</strong>
+                                <strong>{String(game.gameDay).padStart(2, "0")}</strong>
                                 <small>{game.date}</small>
                             </div>
 
                             <div className={styles.gameMatchInfo}>
-                                <strong>
-                                    {isHome
-                                        ? "Los Angeles BloodyArmy"
-                                        : opponent}
-                                </strong>
-
-                                <span className={styles.gameVs}>
-                                    {isHome ? "vs." : "@"}{" "}
-                                    {isHome
-                                        ? opponent
-                                        : "Los Angeles BloodyArmy"}
+                                <span className={styles.gameVenue}>
+                                    {isHome ? "HEIMSPIEL" : "AUSWÄRTS"}
                                 </span>
+                                <strong>{game.home}</strong>
+                                <span className={styles.gameVs}>:</span>
+                                <strong>{game.away}</strong>
                             </div>
 
-                            <div className={styles.gameScoreUpcoming}>
-                                <span>
-                                    {hasResult
-                                        ? `${bloodyScore} : ${opponentScore}`
-                                        : "SPIELPLAN"}
-                                </span>
-                            </div>
+                            {hasResult ? (
+                                <div
+                                    className={`${styles.gameScore} ${won ? styles.gameScoreWin : ""} ${lost ? styles.gameScoreLoss : ""}`}
+                                >
+                                    <strong>{game.homeScore} : {game.awayScore}</strong>
+                                    {game.overtime && <span>OT</span>}
+                                    <small className={styles.gameResultLabel}>
+                                        {won ? "SIEG" : lost ? "NIEDERLAGE" : "UNENTSCHIEDEN"}
+                                    </small>
+                                </div>
+                            ) : (
+                                <div className={styles.gameScoreUpcoming}>
+                                    <span>ANSTEHEND</span>
+                                </div>
+                            )}
                         </div>
                     );
                 })}
@@ -2467,58 +2472,58 @@ className={`${styles.projectTab} ${styles.youngArmyTab} ${activeProject === "you
 
             <div className={styles.krefeldGameList}>
                 {youngArmyGames.map((game) => {
-                    const isHome =
-                        game.home === "Ontario YoungArmy";
-
-                    const opponent = isHome
-                        ? game.away
-                        : game.home;
-
+                    const isHome = game.home === "Ontario YoungArmy";
                     const hasResult =
-                        game.homeScore !== null &&
-                        game.awayScore !== null;
+                        typeof game.homeScore === "number" &&
+                        Number.isFinite(game.homeScore) &&
+                        typeof game.awayScore === "number" &&
+                        Number.isFinite(game.awayScore);
 
                     const youngArmyScore = isHome
                         ? game.homeScore
                         : game.awayScore;
-
                     const opponentScore = isHome
                         ? game.awayScore
                         : game.homeScore;
 
+                    const won = hasResult && youngArmyScore! > opponentScore!;
+                    const lost = hasResult && youngArmyScore! < opponentScore!;
+
                     return (
                         <div
                             className={styles.krefeldGameRow}
-                            key={game.gameDay}
+                            key={`${game.gameDay}-${game.date}`}
                         >
                             <div className={styles.gameDayLabel}>
                                 <span>SPIELTAG</span>
-                                <strong>{game.gameDay}</strong>
+                                <strong>{String(game.gameDay).padStart(2, "0")}</strong>
                                 <small>{game.date}</small>
                             </div>
 
                             <div className={styles.gameMatchInfo}>
-                                <strong>
-                                    {isHome
-                                        ? "Ontario YoungArmy"
-                                        : opponent}
-                                </strong>
-
-                                <span className={styles.gameVs}>
-                                    {isHome ? "vs." : "@"}{" "}
-                                    {isHome
-                                        ? opponent
-                                        : "Ontario YoungArmy"}
+                                <span className={styles.gameVenue}>
+                                    {isHome ? "HEIMSPIEL" : "AUSWÄRTS"}
                                 </span>
+                                <strong>{game.home}</strong>
+                                <span className={styles.gameVs}>:</span>
+                                <strong>{game.away}</strong>
                             </div>
 
-                            <div className={styles.gameScoreUpcoming}>
-                                <span>
-                                    {hasResult
-                                        ? `${youngArmyScore} : ${opponentScore}`
-                                        : "SPIELPLAN"}
-                                </span>
-                            </div>
+                            {hasResult ? (
+                                <div
+                                    className={`${styles.gameScore} ${won ? styles.gameScoreWin : ""} ${lost ? styles.gameScoreLoss : ""}`}
+                                >
+                                    <strong>{game.homeScore} : {game.awayScore}</strong>
+                                    {game.overtime && <span>OT</span>}
+                                    <small className={styles.gameResultLabel}>
+                                        {won ? "SIEG" : lost ? "NIEDERLAGE" : "UNENTSCHIEDEN"}
+                                    </small>
+                                </div>
+                            ) : (
+                                <div className={styles.gameScoreUpcoming}>
+                                    <span>ANSTEHEND</span>
+                                </div>
+                            )}
                         </div>
                     );
                 })}

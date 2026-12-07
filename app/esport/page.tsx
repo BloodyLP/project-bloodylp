@@ -25,7 +25,6 @@ import styles from "./page.module.css";
 import DegMatches from "@/components/UNTERSEITEN/esport/DegMatches";
 import DegRoster from "@/components/UNTERSEITEN/esport/DegRoster";
 import DegStandings from "@/components/UNTERSEITEN/esport/DegStandings";
-import GCL13Cup from "@/components/UNTERSEITEN/esport/gcl13cup";
 import DegSocials from "@/components/UNTERSEITEN/esport/DEGSocials";
 import DegPlayerStats from "@/components/UNTERSEITEN/esport/DegPlayerStats";
 
@@ -146,19 +145,6 @@ export default function EsportPage() {
                             <span>→</span>
                         </Link>
 
-                        
-
-
-                        {/* POKAL */}
-
-                        <Link
-                            href="#pokal"
-                            className={styles.secondaryButton}
-                        >
-                            POKAL
-                            <span>→</span>
-                        </Link>
-
 
                         {/* STATISTIKEN */}
 
@@ -244,7 +230,7 @@ export default function EsportPage() {
                     <article className={styles.statCard}>
 
                         <span className={styles.statValue}>
-                            920
+                            926
                         </span>
 
                         <span className={styles.statLabel}>
@@ -257,7 +243,7 @@ export default function EsportPage() {
                     <article className={styles.statCard}>
 
                         <span className={styles.statValue}>
-                            420
+                            422
                         </span>
 
                         <span className={styles.statLabel}>
@@ -270,7 +256,7 @@ export default function EsportPage() {
                     <article className={styles.statCard}>
 
                         <span className={styles.statValue}>
-                            422
+                            425
                         </span>
 
                         <span className={styles.statLabel}>
@@ -283,7 +269,7 @@ export default function EsportPage() {
                     <article className={styles.statCard}>
 
                         <span className={styles.statValue}>
-                            78
+                            79
                         </span>
 
                         <span className={styles.statLabel}>
@@ -395,19 +381,6 @@ export default function EsportPage() {
 
             </section>
 
-
-            {/* ========================================= */}
-            {/* GCL 13 POKAL                              */}
-            {/* ========================================= */}
-
-            <section
-                id="pokal"
-                className={styles.anchorSection}
-            >
-
-                <GCL13Cup />
-
-            </section>
 
 
             {/* ========================================= */}

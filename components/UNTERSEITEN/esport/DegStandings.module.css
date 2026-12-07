@@ -464,38 +464,70 @@
 }
 
 
-/* ========================================= */
-/* PLAYOFF PLÄTZE 1–8                      */
-/* ========================================= */
-/*
- * Nur die Platznummer wird eingefärbt.
- *
- * 1–8 = Playoff-Plätze
- */
 
+/* ========================================= */
+/* TABELLENPLÄTZE – FARBZONEN                 */
+/* ========================================= */
+
+/* Plätze 1–8: Grün */
 .tableRow:nth-child(-n + 8) .positionCell {
+    color: #9eff43;
+}
 
-    color:
-        #9eff43;
+/* Plätze 9–11: Dunkelgrün */
+.tableRow:nth-child(n + 9):nth-child(-n + 11) .positionCell {
+    color: #397c35;
+}
 
+/* Plätze 12–14: Rot */
+.tableRow:nth-child(n + 12):nth-child(-n + 14) .positionCell {
+    color: #dc143c;
+}
+
+/* Plätze 15–16: Dunkelrot */
+.tableRow:nth-child(n + 15):nth-child(-n + 16) .positionCell {
+    color: #86152c;
 }
 
 
+
 /* ========================================= */
-/* PLÄTZE 9–12                             */
+/* TABELLENBLÖCKE                            */
 /* ========================================= */
+
 /*
- * Nur die Platznummer wird eingefärbt.
+ * Trennung der Tabellenbereiche:
  *
- * 9–12 = weiterer Bereich
+ * Plätze 1–8
+ * Plätze 9–11
+ * Plätze 12–14
+ * Plätze 15–16
  */
 
-.tableRow:nth-child(n + 9):nth-child(-n + 12) .positionCell {
-
-    color:
-        #dc143c;
-
+.tableRow:nth-child(8),
+.tableRow:nth-child(11),
+.tableRow:nth-child(14) {
+    border-bottom: 2px solid #34383f;
 }
+
+
+/* ========================================= */
+/* TABELLENPLÄTZE                            */
+/* ========================================= */
+
+/* Alle Platznummern in einheitlicher Farbe */
+
+.positionCell {
+    color: #182b45;
+}
+
+
+/* DEG bleibt unabhängig von der Position rot */
+
+.degRow .positionCell {
+    color: #dc143c;
+}
+
 
 
 /* ========================================= */

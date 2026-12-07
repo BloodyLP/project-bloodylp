@@ -103,14 +103,16 @@ const standingsRows: [
     number,
     number
 ][] = [
-    [1, "Anaheim Ducks", 0, 0, 0, 0, 0, 0, 0, 0],
-    [2, "Calgary Flames", 0, 0, 0, 0, 0, 0, 0, 0],
-    [3, "Edmonton Oilers", 0, 0, 0, 0, 0, 0, 0, 0],
-    [4, "Los Angeles BloodyArmy", 0, 0, 0, 0, 0, 0, 0, 0],
-    [5, "San Jose Sharks", 0, 0, 0, 0, 0, 0, 0, 0],
-    [6, "Seattle Kraken", 0, 0, 0, 0, 0, 0, 0, 0],
-    [7, "Vancouver Canucks", 0, 0, 0, 0, 0, 0, 0, 0],
-    [8, "Vegas Golden Knights", 0, 0, 0, 0, 0, 0, 0, 0],
+    // Stand Pacific Division – Stand 10.10.2026
+    // [Platz, Team, Spiele, Punkte, Siege, Niederlagen, OT-Siege, OT-Niederlagen, Tore, Gegentore]
+    [1, "Los Angeles BloodyArmy", 4, 8, 4, 0, 0, 0, 15, 6],
+    [2, "San Jose Sharks", 5, 8, 4, 1, 0, 0, 17, 12],
+    [3, "Anaheim Ducks", 3, 4, 2, 1, 0, 0, 14, 7],
+    [4, "Calgary Flames", 3, 4, 2, 1, 0, 0, 11, 9],
+    [5, "Vegas Golden Knights", 3, 2, 1, 2, 0, 0, 8, 11],
+    [6, "Edmonton Oilers", 4, 2, 1, 3, 0, 0, 8, 14],
+    [7, "Seattle Kraken", 5, 2, 1, 4, 0, 0, 13, 17],
+    [8, "Vancouver Canucks", 4, 1, 0, 3, 0, 1, 10, 18],
 ];
 
 export const divisionStandings: DivisionStanding[] =
@@ -162,12 +164,106 @@ const roster: [string, number, PlayerPosition][] = [
 
 ];
 
+const scorerStats: Record<string, Partial<PlayerStat>> = {
+    "David211197": {
+        games: 4, goals: 2, assists: 0, points: 2, plusMinus: 2,
+        penaltyMinutes: 0, shots: 14, shootingPercentage: 14.3,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "stevethebever": {
+        games: 4, goals: 0, assists: 1, points: 1, plusMinus: 2,
+        penaltyMinutes: 0, shots: 8, shootingPercentage: 0,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "Kn3cht82": {
+        games: 4, goals: 1, assists: 2, points: 3, plusMinus: 2,
+        penaltyMinutes: 0, shots: 15, shootingPercentage: 6.7,
+        hits: 1, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "HightowerSL": {
+        games: 4, goals: 1, assists: 1, points: 2, plusMinus: 1,
+        penaltyMinutes: 0, shots: 7, shootingPercentage: 14.3,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "Surstroemingtyp124": {
+        games: 4, goals: 0, assists: 1, points: 1, plusMinus: 0,
+        penaltyMinutes: 0, shots: 3, shootingPercentage: 0,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "dungeon_02": {
+        games: 4, goals: 1, assists: 1, points: 2, plusMinus: 1,
+        penaltyMinutes: 0, shots: 8, shootingPercentage: 12.5,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "derPolarstern": {
+        games: 4, goals: 0, assists: 3, points: 3, plusMinus: 4,
+        penaltyMinutes: 0, shots: 2, shootingPercentage: 0,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "BloodyLP": {
+        games: 4, goals: 2, assists: 2, points: 4, plusMinus: 6,
+        penaltyMinutes: 0, shots: 12, shootingPercentage: 16.7,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "LOLFury37": {
+        games: 4, goals: 4, assists: 1, points: 5, plusMinus: 7,
+        penaltyMinutes: 0, shots: 10, shootingPercentage: 40,
+        hits: 2, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "condor1986": {
+        games: 4, goals: 1, assists: 3, points: 4, plusMinus: 6,
+        penaltyMinutes: 0, shots: 3, shootingPercentage: 33.3,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "annihilatorLP97": {
+        games: 4, goals: 0, assists: 2, points: 2, plusMinus: 0,
+        penaltyMinutes: 0, shots: 1, shootingPercentage: 0,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "B0bbe1e": {
+        games: 4, goals: 0, assists: 0, points: 0, plusMinus: -4,
+        penaltyMinutes: 0, shots: 2, shootingPercentage: 0,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "NurSoEinDoggie": {
+        games: 4, goals: 0, assists: 3, points: 3, plusMinus: 4,
+        penaltyMinutes: 0, shots: 4, shootingPercentage: 0,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "SBC Schmiedli68": {
+        games: 4, goals: 0, assists: 1, points: 1, plusMinus: 6,
+        penaltyMinutes: 0, shots: 1, shootingPercentage: 0,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "ZentralratderSchneemänner": {
+        games: 4, goals: 1, assists: 1, points: 2, plusMinus: 0,
+        penaltyMinutes: 0, shots: 4, shootingPercentage: 25,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "hockeyboyaustria20": {
+        games: 4, goals: 0, assists: 1, points: 1, plusMinus: 0,
+        penaltyMinutes: 0, shots: 1, shootingPercentage: 0,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "sackzefix": {
+        games: 4, goals: 1, assists: 0, points: 1, plusMinus: 0,
+        penaltyMinutes: 0, shots: 1, shootingPercentage: 100,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+    "Maddog291201": {
+        games: 4, goals: 1, assists: 1, points: 2, plusMinus: 0,
+        penaltyMinutes: 0, shots: 3, shootingPercentage: 33.3,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+    },
+};
+
 export const teamScorers: PlayerStat[] = roster.map(
     ([gamertag, jerseyNumber, position]) => ({
         gamertag,
         jerseyNumber,
         position,
         ...zeroSkater,
+        ...scorerStats[gamertag],
     })
 );
 
@@ -176,14 +272,29 @@ const goalieRoster: [string, number][] = [
     ["Ligoween", 50],
 ];
 
+const goalieStats: Record<string, Partial<GoalieStat>> = {
+    "O1L3R5": {
+        games: 2, starts: 2, wins: 2, losses: 0, overtimeLosses: 0,
+        shutouts: 0, saves: 39, shotsAgainst: 42, goalsAgainst: 3,
+        savePercentage: 0.929, goalsAgainstAverage: 1.50,
+    },
+    "Ligoween": {
+        games: 2, starts: 2, wins: 2, losses: 0, overtimeLosses: 0,
+        shutouts: 0, saves: 35, shotsAgainst: 38, goalsAgainst: 3,
+        savePercentage: 0.921, goalsAgainstAverage: 1.50,
+    },
+};
+
 export const teamGoalies: GoalieStat[] = goalieRoster.map(
     ([gamertag, jerseyNumber]) => ({
         gamertag,
         jerseyNumber,
         position: "TW",
         ...zeroGoalie,
+        ...goalieStats[gamertag],
     })
 );
+
 
 const schedule: [
     number,
@@ -194,90 +305,102 @@ const schedule: [
     number | null,
     boolean?
 ][] = [
-    [1, "30.09.2026", "Colorado Avalanche", "Los Angeles BloodyArmy", null, null, false],
-    [2, "03.10.2026", "San Jose Sharks", "Los Angeles BloodyArmy", null, null, false],
-    [3, "06.10.2026", "Los Angeles BloodyArmy", "Florida Panthers", null, null, false],
-    [4, "10.10.2026", "Vegas Golden Knights", "Los Angeles BloodyArmy", null, null, false],
-    [5, "13.10.2026", "Los Angeles BloodyArmy", "Edmonton Oilers", null, null, false],
-    [6, "17.10.2026", "Los Angeles BloodyArmy", "Boston Bruins", null, null, false],
-    [7, "20.10.2026", "Washington Capitals", "Los Angeles BloodyArmy", null, null, false],
-    [8, "22.10.2026", "New York Islanders", "Los Angeles BloodyArmy", null, null, false],
-    [9, "24.10.2026", "New Jersey Devils", "Los Angeles BloodyArmy", null, null, false],
-    [10, "26.10.2026", "New York Rangers", "Los Angeles BloodyArmy", null, null, false],
-    [11, "27.10.2026", "Chicago Blackhawks", "Los Angeles BloodyArmy", null, null, false],
-    [12, "29.10.2026", "Los Angeles BloodyArmy", "Ottawa Senators", null, null, false],
-    [13, "31.10.2026", "Los Angeles BloodyArmy", "Buffalo Sabres", null, null, false],
-    [14, "04.11.2026", "Los Angeles BloodyArmy", "San Jose Sharks", null, null, false],
-    [15, "07.11.2026", "Los Angeles BloodyArmy", "Pittsburgh Penguins", null, null, false],
-    [16, "10.11.2026", "Los Angeles BloodyArmy", "Nashville Predators", null, null, false],
-    [17, "12.11.2026", "Los Angeles BloodyArmy", "New York Islanders", null, null, false],
-    [18, "14.11.2026", "Los Angeles BloodyArmy", "Calgary Flames", null, null, false],
-    [19, "17.11.2026", "Boston Bruins", "Los Angeles BloodyArmy", null, null, false],
-    [20, "19.11.2026", "Toronto Maple Leafs", "Los Angeles BloodyArmy", null, null, false],
-    [21, "21.11.2026", "Ottawa Senators", "Los Angeles BloodyArmy", null, null, false],
-    [22, "23.11.2026", "Montreal Canadiens", "Los Angeles BloodyArmy", null, null, false],
-    [23, "27.11.2026", "Anaheim Ducks", "Los Angeles BloodyArmy", null, null, false],
-    [24, "28.11.2026", "Los Angeles BloodyArmy", "Anaheim Ducks", null, null, false],
-    [25, "01.12.2026", "Los Angeles BloodyArmy", "Vegas Golden Knights", null, null, false],
-    [26, "03.12.2026", "Los Angeles BloodyArmy", "Minnesota Wild", null, null, false],
-    [27, "05.12.2026", "Los Angeles BloodyArmy", "Utah Mammoth", null, null, false],
-    [28, "09.12.2026", "Los Angeles BloodyArmy", "San Jose Sharks", null, null, false],
-    [29, "11.12.2026", "San Jose Sharks", "Los Angeles BloodyArmy", null, null, false],
-    [30, "12.12.2026", "Los Angeles BloodyArmy", "Vancouver Canucks", null, null, false],
-    [31, "15.12.2026", "Detroit Red Wings", "Los Angeles BloodyArmy", null, null, false],
-    [32, "17.12.2026", "Pittsburgh Penguins", "Los Angeles BloodyArmy", null, null, false],
-    [33, "19.12.2026", "Columbus Blue Jackets", "Los Angeles BloodyArmy", null, null, false],
-    [34, "20.12.2026", "Buffalo Sabres", "Los Angeles BloodyArmy", null, null, false],
-    [35, "22.12.2026", "Minnesota Wild", "Los Angeles BloodyArmy", null, null, false],
-    [36, "26.12.2026", "Los Angeles BloodyArmy", "Utah Mammoth", null, null, false],
-    [37, "28.12.2026", "Vancouver Canucks", "Los Angeles BloodyArmy", null, null, false],
-    [38, "30.12.2026", "Los Angeles BloodyArmy", "Toronto Maple Leafs", null, null, false],
-    [39, "02.01.2027", "Los Angeles BloodyArmy", "New Jersey Devils", null, null, false],
-    [40, "04.01.2027", "Los Angeles BloodyArmy", "Philadelphia Flyers", null, null, false],
-    [41, "06.01.2027", "Los Angeles BloodyArmy", "Washington Capitals", null, null, false],
-    [42, "09.01.2027", "Los Angeles BloodyArmy", "Dallas Stars", null, null, false],
-    [43, "11.01.2027", "Los Angeles BloodyArmy", "New York Rangers", null, null, false],
-    [44, "13.01.2027", "Los Angeles BloodyArmy", "St. Louis Blues", null, null, false],
-    [45, "15.01.2027", "Utah Mammoth", "Los Angeles BloodyArmy", null, null, false],
-    [46, "16.01.2027", "Calgary Flames", "Los Angeles BloodyArmy", null, null, false],
-    [47, "19.01.2027", "Los Angeles BloodyArmy", "Seattle Kraken", null, null, false],
-    [48, "21.01.2027", "Los Angeles BloodyArmy", "Edmonton Oilers", null, null, false],
-    [49, "23.01.2027", "Nashville Predators", "Los Angeles BloodyArmy", null, null, false],
-    [50, "24.01.2027", "Florida Panthers", "Los Angeles BloodyArmy", null, null, false],
-    [51, "26.01.2027", "Tampa Bay Lightning", "Los Angeles BloodyArmy", null, null, false],
-    [52, "28.01.2027", "Philadelphia Flyers", "Los Angeles BloodyArmy", null, null, false],
-    [53, "30.01.2027", "Carolina Hurricanes", "Los Angeles BloodyArmy", null, null, false],
-    [54, "08.02.2027", "Dallas Stars", "Los Angeles BloodyArmy", null, null, false],
-    [55, "09.02.2027", "St. Louis Blues", "Los Angeles BloodyArmy", null, null, false],
-    [56, "11.02.2027", "Los Angeles BloodyArmy", "Detroit Red Wings", null, null, false],
-    [57, "13.02.2027", "Los Angeles BloodyArmy", "Chicago Blackhawks", null, null, false],
-    [58, "15.02.2027", "Los Angeles BloodyArmy", "Calgary Flames", null, null, false],
-    [59, "17.02.2027", "Winnipeg Jets", "Los Angeles BloodyArmy", null, null, false],
-    [60, "18.02.2027", "Minnesota Wild", "Los Angeles BloodyArmy", null, null, false],
-    [61, "20.02.2027", "Los Angeles BloodyArmy", "Seattle Kraken", null, null, false],
-    [62, "24.02.2027", "Los Angeles BloodyArmy", "Montreal Canadiens", null, null, false],
-    [63, "26.02.2027", "Chicago Blackhawks", "Los Angeles BloodyArmy", null, null, false],
-    [64, "27.02.2027", "Nashville Predators", "Los Angeles BloodyArmy", null, null, false],
-    [65, "01.03.2027", "Los Angeles BloodyArmy", "Anaheim Ducks", null, null, false],
-    [66, "03.03.2027", "Los Angeles BloodyArmy", "Tampa Bay Lightning", null, null, false],
-    [67, "05.03.2027", "Los Angeles BloodyArmy", "Columbus Blue Jackets", null, null, false],
-    [68, "07.03.2027", "Los Angeles BloodyArmy", "Colorado Avalanche", null, null, false],
-    [69, "09.03.2027", "Edmonton Oilers", "Los Angeles BloodyArmy", null, null, false],
-    [70, "11.03.2027", "Seattle Kraken", "Los Angeles BloodyArmy", null, null, false],
-    [71, "13.03.2027", "Los Angeles BloodyArmy", "Dallas Stars", null, null, false],
-    [72, "16.03.2027", "Los Angeles BloodyArmy", "Winnipeg Jets", null, null, false],
-    [73, "18.03.2027", "Los Angeles BloodyArmy", "Carolina Hurricanes", null, null, false],
-    [74, "21.03.2027", "Seattle Kraken", "Los Angeles BloodyArmy", null, null, false],
-    [75, "23.03.2027", "Vancouver Canucks", "Los Angeles BloodyArmy", null, null, false],
-    [76, "25.03.2027", "Calgary Flames", "Los Angeles BloodyArmy", null, null, false],
-    [77, "27.03.2027", "Edmonton Oilers", "Los Angeles BloodyArmy", null, null, false],
-    [78, "29.03.2027", "Los Angeles BloodyArmy", "Vancouver Canucks", null, null, false],
-    [79, "31.03.2027", "Los Angeles BloodyArmy", "Winnipeg Jets", null, null, false],
-    [80, "02.04.2027", "Colorado Avalanche", "Los Angeles BloodyArmy", null, null, false],
-    [81, "03.04.2027", "Los Angeles BloodyArmy", "St. Louis Blues", null, null, false],
-    [82, "06.04.2027", "Anaheim Ducks", "Los Angeles BloodyArmy", null, null, false],
-    [83, "08.04.2027", "Los Angeles BloodyArmy", "Vegas Golden Knights", null, null, false],
-    [84, "10.04.2027", "Vegas Golden Knights", "Los Angeles BloodyArmy", null, null, false],
+    // OKTOBER 2026
+    [1, "02.10.2026", "Los Angeles BloodyArmy", "San Jose Sharks", 4, 1, false],
+    [2, "04.10.2026", "Los Angeles BloodyArmy", "Florida Panthers", 3, 1, false],
+    [3, "07.10.2026", "Dallas Stars", "Los Angeles BloodyArmy", 2, 4, false],
+    [4, "09.10.2026", "Seattle Kraken", "Los Angeles BloodyArmy", 2, 4, false],
+    [5, "11.10.2026", "Los Angeles BloodyArmy", "Pittsburgh Penguins", null, null, false],
+    [6, "13.10.2026", "Los Angeles BloodyArmy", "Dallas Stars", null, null, false],
+    [7, "15.10.2026", "Los Angeles BloodyArmy", "New Jersey Devils", null, null, false],
+    [8, "17.10.2026", "Pittsburgh Penguins", "Los Angeles BloodyArmy", null, null, false],
+    [9, "19.10.2026", "Dallas Stars", "Los Angeles BloodyArmy", null, null, false],
+    [10, "22.10.2026", "Los Angeles BloodyArmy", "Washington Capitals", null, null, false],
+    [11, "23.10.2026", "Los Angeles BloodyArmy", "Buffalo Sabres", null, null, false],
+    [12, "26.10.2026", "Florida Panthers", "Los Angeles BloodyArmy", null, null, false],
+    [13, "29.10.2026", "Los Angeles BloodyArmy", "Edmonton Oilers", null, null, false],
+
+    // NOVEMBER 2026
+    [14, "03.11.2026", "Los Angeles BloodyArmy", "San Jose Sharks", null, null, false],
+    [15, "06.11.2026", "Edmonton Oilers", "Los Angeles BloodyArmy", null, null, false],
+    [16, "08.11.2026", "San Jose Sharks", "Los Angeles BloodyArmy", null, null, false],
+    [17, "12.11.2026", "Los Angeles BloodyArmy", "Boston Bruins", null, null, false],
+    [18, "16.11.2026", "Seattle Kraken", "Los Angeles BloodyArmy", null, null, false],
+    [19, "18.11.2026", "Montreal Canadiens", "Los Angeles BloodyArmy", null, null, false],
+    [20, "21.11.2026", "Los Angeles BloodyArmy", "Utah Mammoth", null, null, false],
+    [21, "24.11.2026", "San Jose Sharks", "Los Angeles BloodyArmy", null, null, false],
+    [22, "26.11.2026", "St. Louis Blues", "Los Angeles BloodyArmy", null, null, false],
+    [23, "28.11.2026", "Utah Mammoth", "Los Angeles BloodyArmy", null, null, false],
+    [24, "30.11.2026", "Los Angeles BloodyArmy", "Columbus Blue Jackets", null, null, false],
+
+    // DEZEMBER 2026
+    [25, "02.12.2026", "Los Angeles BloodyArmy", "Montreal Canadiens", null, null, false],
+    [26, "03.12.2026", "Los Angeles BloodyArmy", "Vegas Golden Knights", null, null, false],
+    [27, "05.12.2026", "Los Angeles BloodyArmy", "Vegas Golden Knights", null, null, false],
+    [28, "08.12.2026", "Columbus Blue Jackets", "Los Angeles BloodyArmy", null, null, false],
+    [29, "10.12.2026", "Vegas Golden Knights", "Los Angeles BloodyArmy", null, null, false],
+    [30, "12.12.2026", "New York Islanders", "Los Angeles BloodyArmy", null, null, false],
+    [31, "15.12.2026", "Los Angeles BloodyArmy", "Chicago Blackhawks", null, null, false],
+    [32, "16.12.2026", "Los Angeles BloodyArmy", "Carolina Hurricanes", null, null, false],
+    [33, "18.12.2026", "Los Angeles BloodyArmy", "Minnesota Wild", null, null, false],
+    [34, "19.12.2026", "Los Angeles BloodyArmy", "Tampa Bay Lightning", null, null, false],
+    [35, "21.12.2026", "Toronto Maple Leafs", "Los Angeles BloodyArmy", null, null, false],
+    [36, "23.12.2026", "Philadelphia Flyers", "Los Angeles BloodyArmy", null, null, false],
+    [37, "28.12.2026", "Vegas Golden Knights", "Los Angeles BloodyArmy", null, null, false],
+    [38, "30.12.2026", "Los Angeles BloodyArmy", "Nashville Predators", null, null, false],
+
+    // JANUAR 2027
+    [39, "02.01.2027", "Los Angeles BloodyArmy", "Philadelphia Flyers", null, null, false],
+    [40, "04.01.2027", "Los Angeles BloodyArmy", "New York Islanders", null, null, false],
+    [41, "06.01.2027", "Vancouver Canucks", "Los Angeles BloodyArmy", null, null, false],
+    [42, "07.01.2027", "Colorado Avalanche", "Los Angeles BloodyArmy", null, null, false],
+    [43, "09.01.2027", "Ottawa Senators", "Los Angeles BloodyArmy", null, null, false],
+    [44, "15.01.2027", "Los Angeles BloodyArmy", "Vancouver Canucks", null, null, false],
+    [45, "16.01.2027", "Los Angeles BloodyArmy", "Colorado Avalanche", null, null, false],
+    [46, "18.01.2027", "Los Angeles BloodyArmy", "Winnipeg Jets", null, null, false],
+    [47, "21.01.2027", "Washington Capitals", "Los Angeles BloodyArmy", null, null, false],
+    [48, "23.01.2027", "Winnipeg Jets", "Los Angeles BloodyArmy", null, null, false],
+    [49, "25.01.2027", "Vancouver Canucks", "Los Angeles BloodyArmy", null, null, false],
+    [50, "27.01.2027", "Nashville Predators", "Los Angeles BloodyArmy", null, null, false],
+    [51, "29.01.2027", "New York Rangers", "Los Angeles BloodyArmy", null, null, false],
+
+    // FEBRUAR 2027
+    [52, "02.02.2027", "Los Angeles BloodyArmy", "Toronto Maple Leafs", null, null, false],
+    [53, "05.02.2027", "Calgary Flames", "Los Angeles BloodyArmy", null, null, false],
+    [54, "07.02.2027", "Tampa Bay Lightning", "Los Angeles BloodyArmy", null, null, false],
+    [55, "10.02.2027", "Los Angeles BloodyArmy", "Edmonton Oilers", null, null, false],
+    [56, "11.02.2027", "Los Angeles BloodyArmy", "Calgary Flames", null, null, false],
+    [57, "15.02.2027", "Utah Mammoth", "Los Angeles BloodyArmy", null, null, false],
+    [58, "17.02.2027", "Chicago Blackhawks", "Los Angeles BloodyArmy", null, null, false],
+    [59, "19.02.2027", "Los Angeles BloodyArmy", "Anaheim Ducks", null, null, false],
+    [60, "25.02.2027", "Boston Bruins", "Los Angeles BloodyArmy", null, null, false],
+    [61, "27.02.2027", "Detroit Red Wings", "Los Angeles BloodyArmy", null, null, false],
+
+    // MÄRZ 2027
+    [62, "01.03.2027", "Los Angeles BloodyArmy", "Utah Mammoth", null, null, false],
+    [63, "02.03.2027", "Los Angeles BloodyArmy", "Ottawa Senators", null, null, false],
+    [64, "04.03.2027", "Los Angeles BloodyArmy", "New York Rangers", null, null, false],
+    [65, "05.03.2027", "Los Angeles BloodyArmy", "Vancouver Canucks", null, null, false],
+    [66, "07.03.2027", "Anaheim Ducks", "Los Angeles BloodyArmy", null, null, false],
+    [67, "09.03.2027", "Nashville Predators", "Los Angeles BloodyArmy", null, null, false],
+    [68, "12.03.2027", "Los Angeles BloodyArmy", "Chicago Blackhawks", null, null, false],
+    [69, "13.03.2027", "Los Angeles BloodyArmy", "Edmonton Oilers", null, null, false],
+    [70, "15.03.2027", "Los Angeles BloodyArmy", "Anaheim Ducks", null, null, false],
+    [71, "17.03.2027", "Buffalo Sabres", "Los Angeles BloodyArmy", null, null, false],
+    [72, "19.03.2027", "Los Angeles BloodyArmy", "Detroit Red Wings", null, null, false],
+    [73, "20.03.2027", "Los Angeles BloodyArmy", "Seattle Kraken", null, null, false],
+    [74, "22.03.2027", "New Jersey Devils", "Los Angeles BloodyArmy", null, null, false],
+    [75, "24.03.2027", "Calgary Flames", "Los Angeles BloodyArmy", null, null, false],
+    [76, "26.03.2027", "Los Angeles BloodyArmy", "Calgary Flames", null, null, false],
+    [77, "28.03.2027", "Los Angeles BloodyArmy", "St. Louis Blues", null, null, false],
+    [78, "30.03.2027", "Minnesota Wild", "Los Angeles BloodyArmy", null, null, false],
+
+    // APRIL 2027
+    [79, "01.04.2027", "Anaheim Ducks", "Los Angeles BloodyArmy", null, null, false],
+    [80, "04.04.2027", "Carolina Hurricanes", "Los Angeles BloodyArmy", null, null, false],
+    [81, "06.04.2027", "Chicago Blackhawks", "Los Angeles BloodyArmy", null, null, false],
+    [82, "09.04.2027", "Los Angeles BloodyArmy", "Colorado Avalanche", null, null, false],
+    [83, "11.04.2027", "Los Angeles BloodyArmy", "St. Louis Blues", null, null, false],
 ];
 
 export const teamGames: TeamGame[] = schedule.map(

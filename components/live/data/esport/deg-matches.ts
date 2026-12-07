@@ -87,11 +87,11 @@ export const degTeam = {
 export const upcomingMatch: UpcomingMatch = {
     date: "TBD",
 
-    league: "ECL",
+    league: "ECL PRO - WINTER SEASON",
 
     // Erstes Spiel: GCL 13 – Spieltag 8
     opponent: "TBD",
-    opponentLogo: "/images/esport/logos/ecl2.png",
+    opponentLogo: "/images/esport/logos/eclpro.png",
 };
 
 
