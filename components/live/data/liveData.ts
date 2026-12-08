@@ -42,6 +42,13 @@ export const liveData = {
             {
         day: "DI",
         date: "08. DEZ",
+        time: "20:50 Uhr",
+        title: "DEG eSports - Spieltag 1",
+      },
+
+      {
+        day: "MI",
+        date: "09. DEZ",
         time: "19:30 Uhr",
         title: "EA FC 27 - Spielerkarriere",
       },
@@ -53,7 +60,7 @@ export const liveData = {
         title: "NHL 27 - Be A Pro",
       },
 
-      {
+            {
         day: "SA",
         date: "12. DEZ",
         time: "12:00 Uhr",
