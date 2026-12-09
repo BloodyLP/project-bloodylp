@@ -142,7 +142,7 @@ export const degForwards: DegPlayer[] = [
   },
   {
     number: 97,
-    gamerTag: "GPT_DirtyDangIer",
+    gamerTag: "CPT_DirtyDangIer",
     name: "L. Knoll",
     nationality: "/images/esport/flags/de.png",
     flag: "/images/esport/flags/de.png",

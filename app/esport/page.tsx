@@ -230,7 +230,7 @@ export default function EsportPage() {
                     <article className={styles.statCard}>
 
                         <span className={styles.statValue}>
-                            926
+                            928
                         </span>
 
                         <span className={styles.statLabel}>
@@ -256,7 +256,7 @@ export default function EsportPage() {
                     <article className={styles.statCard}>
 
                         <span className={styles.statValue}>
-                            425
+                            427
                         </span>
 
                         <span className={styles.statLabel}>
@@ -490,7 +490,7 @@ export default function EsportPage() {
                     {/* ===================================== */}
 
                     <Link
-                        href="https://sportsgamer.gg"
+                        href="https://sportsgamer.gg/leagues/541/standings"
                         target="_blank"
                         rel="noopener noreferrer"
                         className={styles.worldCard}
@@ -507,7 +507,7 @@ export default function EsportPage() {
                             />
 
                             <Image
-                                src="/images/esport/logos/ecl2.png"
+                                src="/images/esport/logos/eclpro.png"
                                 alt="ECL"
                                 width={72}
                                 height={72}

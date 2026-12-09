@@ -39,13 +39,6 @@ export const liveData = {
 
     events: [  
 
-            {
-        day: "DI",
-        date: "08. DEZ",
-        time: "20:50 Uhr",
-        title: "DEG eSports - Spieltag 1",
-      },
-
       {
         day: "MI",
         date: "09. DEZ",
@@ -63,8 +56,15 @@ export const liveData = {
             {
         day: "SA",
         date: "12. DEZ",
-        time: "12:00 Uhr",
+        time: "14:00 Uhr",
         title: "10 JAHRE TWITCH - Special",
+      },
+
+                  {
+        day: "MO",
+        date: "14. DEZ",
+        time: "19:30 Uhr",
+        title: "NHL 27 - DEL Saison",
       },
       
       

@@ -1,5 +1,5 @@
 
-/*
+/**
  * =========================================
  * BloodyLP
  *
@@ -19,10 +19,9 @@ export type PlayerPosition =
     | "defense"
     | "forward";
 
-
-/* =========================================
- * FELDSPIELER-STATS
- * ========================================= */
+// =========================================
+// FELDSPIELER-STATS
+// =========================================
 
 export type SkaterStats = {
     games: number;
@@ -40,10 +39,9 @@ export type SkaterStats = {
     faceoffWinPercentage: number;
 };
 
-
-/* =========================================
- * GOALIE-STATS
- * ========================================= */
+// =========================================
+// GOALIE-STATS
+// =========================================
 
 export type GoalieStats = {
     games: number;
@@ -57,10 +55,9 @@ export type GoalieStats = {
     shutouts: number;
 };
 
-
-/* =========================================
- * SPIELERTYPEN
- * ========================================= */
+// =========================================
+// SPIELERTYPEN
+// =========================================
 
 type BasePlayer = {
     number: number;
@@ -83,10 +80,9 @@ export type PlayerStat =
     | SkaterPlayer
     | GoaliePlayer;
 
-
-/* =========================================
- * LEERE STATISTIKEN
- * ========================================= */
+// =========================================
+// LEERE STATISTIKEN
+// =========================================
 
 const emptySkaterStats: SkaterStats = {
     games: 0,
@@ -116,10 +112,9 @@ const emptyGoalieStats: GoalieStats = {
     shutouts: 0,
 };
 
-
-/* =========================================
- * GOALIES
- * ========================================= */
+// =========================================
+// GOALIES
+// =========================================
 
 export const goalieStats: GoaliePlayer[] = [
     {
@@ -128,7 +123,17 @@ export const goalieStats: GoaliePlayer[] = [
         name: "M. Houdelet",
         position: "goalie",
         image: "/images/esport/players/houddel_26.png",
-        stats: { ...emptyGoalieStats },
+        stats: {
+            games: 2,
+            wins: 0,
+            losses: 2,
+            overtimeLosses: 0,
+            saves: 18,
+            goalsAgainst: 9,
+            savePercentage: 66.67,
+            goalsAgainstAverage: 4.5,
+            shutouts: 0,
+        },
     },
     {
         number: 39,
@@ -148,10 +153,9 @@ export const goalieStats: GoaliePlayer[] = [
     },
 ];
 
-
-/* =========================================
- * VERTEIDIGER
- * ========================================= */
+// =========================================
+// VERTEIDIGER
+// =========================================
 
 export const defenseStats: SkaterPlayer[] = [
     {
@@ -160,7 +164,21 @@ export const defenseStats: SkaterPlayer[] = [
         name: "A. Rindå",
         position: "defense",
         image: "/images/esport/players/FellyKnight.png",
-        stats: { ...emptySkaterStats },
+        stats: {
+            games: 2,
+            goals: 0,
+            assists: 1,
+            points: 1,
+            plusMinus: -1,
+            pim: 2,
+            powerplayGoals: 0,
+            shorthandedGoals: 0,
+            gameWinningGoals: 0,
+            shots: 0,
+            shootingPercentage: 0,
+            hits: 4,
+            faceoffWinPercentage: 0,
+        },
     },
     {
         number: 9,
@@ -168,7 +186,21 @@ export const defenseStats: SkaterPlayer[] = [
         name: "L. Fedra",
         position: "defense",
         image: "/images/esport/players/PantherOnSkates.png",
-        stats: { ...emptySkaterStats },
+        stats: {
+            games: 2,
+            goals: 2,
+            assists: 1,
+            points: 3,
+            plusMinus: -1,
+            pim: 0,
+            powerplayGoals: 0,
+            shorthandedGoals: 0,
+            gameWinningGoals: 0,
+            shots: 4,
+            shootingPercentage: 50,
+            hits: 0,
+            faceoffWinPercentage: 66.7,
+        },
     },
     {
         number: 17,
@@ -176,7 +208,21 @@ export const defenseStats: SkaterPlayer[] = [
         name: "P. Schultz",
         position: "defense",
         image: "/images/esport/players/Pasq86ualePS.png",
-        stats: { ...emptySkaterStats },
+        stats: {
+            games: 2,
+            goals: 0,
+            assists: 1,
+            points: 1,
+            plusMinus: -1,
+            pim: 0,
+            powerplayGoals: 0,
+            shorthandedGoals: 0,
+            gameWinningGoals: 0,
+            shots: 3,
+            shootingPercentage: 0,
+            hits: 1,
+            faceoffWinPercentage: 0,
+        },
     },
     {
         number: 97,
@@ -188,10 +234,9 @@ export const defenseStats: SkaterPlayer[] = [
     },
 ];
 
-
-/* =========================================
- * STÜRMER
- * ========================================= */
+// =========================================
+// STÜRMER
+// =========================================
 
 export const forwardStats: SkaterPlayer[] = [
     {
@@ -200,7 +245,21 @@ export const forwardStats: SkaterPlayer[] = [
         name: "A. Isik",
         position: "forward",
         image: "/images/esport/players/akin_penta.png",
-        stats: { ...emptySkaterStats },
+        stats: {
+            games: 2,
+            goals: 2,
+            assists: 2,
+            points: 4,
+            plusMinus: -1,
+            pim: 4,
+            powerplayGoals: 0,
+            shorthandedGoals: 0,
+            gameWinningGoals: 0,
+            shots: 9,
+            shootingPercentage: 22.2,
+            hits: 0,
+            faceoffWinPercentage: 54,
+        },
     },
     {
         number: 91,
@@ -208,11 +267,25 @@ export const forwardStats: SkaterPlayer[] = [
         name: "L. Hansen",
         position: "forward",
         image: "/images/esport/players/TooEzXx.png",
-        stats: { ...emptySkaterStats },
+        stats: {
+            games: 2,
+            goals: 2,
+            assists: 3,
+            points: 5,
+            plusMinus: -1,
+            pim: 0,
+            powerplayGoals: 0,
+            shorthandedGoals: 0,
+            gameWinningGoals: 0,
+            shots: 5,
+            shootingPercentage: 40,
+            hits: 3,
+            faceoffWinPercentage: 0,
+        },
     },
     {
         number: 97,
-        gamerTag: "GPT_DirtyDangler",
+        gamerTag: "CPT_DirtyDangler",
         name: "L. Knoll",
         position: "forward",
         image: "/images/esport/players/GPT_DirtyDangler.png",
@@ -220,47 +293,12 @@ export const forwardStats: SkaterPlayer[] = [
     },
 ];
 
-
-/* =========================================
- * ALLE SPIELER – REGULAR SEASON
- * ========================================= */
+// =========================================
+// ALLE SPIELER – REGULAR SEASON
+// =========================================
 
 export const playerStats: PlayerStat[] = [
     ...goalieStats,
     ...defenseStats,
     ...forwardStats,
-];
-
-
-/* =========================================
- * PLAYOFFS – GOALIES
- * ========================================= */
-
-export const playoffGoalieStats: GoaliePlayer[] =
-    goalieStats.map((player) => ({
-        ...player,
-        stats: { ...emptyGoalieStats },
-    }));
-
-
-/* =========================================
- * PLAYOFFS – FELDSPIELER
- * ========================================= */
-
-export const playoffSkaterStats: SkaterPlayer[] = [
-    ...defenseStats,
-    ...forwardStats,
-].map((player) => ({
-    ...player,
-    stats: { ...emptySkaterStats },
-}));
-
-
-/* =========================================
- * PLAYOFFS – ALLE SPIELER
- * ========================================= */
-
-export const playoffPlayerStats: PlayerStat[] = [
-    ...playoffGoalieStats,
-    ...playoffSkaterStats,
 ];

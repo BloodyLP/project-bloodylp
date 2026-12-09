@@ -85,13 +85,13 @@ export const degTeam = {
 /* ============================================ */
 
 export const upcomingMatch: UpcomingMatch = {
-    date: "TBD",
+    date: "10. Dezember 2026, 20.50 Uhr",
 
-    league: "ECL PRO - WINTER SEASON",
+    league: "ECL PRO - WINTER SEASON 2. Spieltag",
 
     // Erstes Spiel: GCL 13 – Spieltag 8
-    opponent: "TBD",
-    opponentLogo: "/images/esport/logos/eclpro.png",
+    opponent: "VALOR",
+    opponentLogo: "/images/esport/ecl27-winter/valor.png",
 };
 
 
@@ -118,8 +118,57 @@ export const degMatches: DegMatch[] = [
     /* ======================================== */
     /* MATCH 01                                  */
     /* ======================================== */
-    /* DEG verliert nach Verlängerung            */
-    /* Ergebnis: 2:3 n.V.                       */
+
+    {
+        date: "08. Dezember 2026",
+
+        league: "ECL 27'Winter - PRO - 1. Spieltag",
+
+        opponent: "Bladerunners HC",
+
+        opponentLogo:
+            "/images/esport/ecl27-winter/bladerunners-hc.png",
+
+        degScore: 3,
+
+        opponentScore: 4,
+
+        overtime: false,
+
+        shootout: false,
+
+        home: true,
+    },
+
+
+    /* ======================================== */
+    /* MATCH 02                                  */
+    /* ======================================== */
+
+    {
+        date: "08. Dezember 2026",
+
+        league: "ECL 27'Winter - PRO - 1. Spieltag",
+
+        opponent: "Bladerunners HC",
+
+        opponentLogo:
+            "/images/esport/ecl27-winter/bladerunners-hc.png",
+
+        degScore: 3,
+
+        opponentScore: 4,
+
+        overtime: false,
+
+        shootout: false,
+
+        home: false,
+    },
+
+
+    /* ======================================== */
+    /* MATCH 03                                  */
     /* ======================================== */
 
     {
@@ -137,64 +186,6 @@ export const degMatches: DegMatch[] = [
         opponentScore: 1,
 
         overtime: false,
-
-        shootout: false,
-
-        home: true,
-    },
-
-
-    /* ======================================== */
-    /* MATCH 02                                  */
-    /* ======================================== */
-    /* DEG gewinnt regulär                       */
-    /* Ergebnis: 3:2                            */
-    /* ======================================== */
-
-    {
-        date: "18. November 2026",
-
-        league: "GCL 13 - PLAYOFFS - FINALE",
-
-        opponent: "REH Gaming",
-
-        opponentLogo:
-            "/images/esport/gcl13/reh-gaming.png",
-
-        degScore: 1,
-
-        opponentScore: 0,
-
-        overtime: false,
-
-        shootout: false,
-
-        home: false,
-    },
-
-
-    /* ======================================== */
-    /* MATCH 03                                  */
-    /* ======================================== */
-    /* DEG gewinnt regulär                       */
-    /* Ergebnis: 7:0                            */
-    /* ======================================== */
-
-    {
-        date: "18. November 2026",
-
-        league: "GCL 13 - PLAYOFFS - FINALE",
-
-        opponent: "REH Gaming",
-
-        opponentLogo:
-            "/images/esport/gcl13/reh-gaming.png",
-
-        degScore: 3,
-
-        opponentScore: 4,
-
-        overtime: true,
 
         shootout: false,
 
