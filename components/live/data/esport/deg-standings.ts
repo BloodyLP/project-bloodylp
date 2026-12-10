@@ -10,6 +10,7 @@
  *
  * Description:
  * DEG eSports – ECL 27 Winter Season PRO
+ * Group B
  * ============================================
  */
 
@@ -93,9 +94,31 @@ const logoPath = "/images/esport/ecl27-winter/";
 
 export const degStandings: DegStanding[] = [
 
-    // 1. Deadly Phantoms
+    // 1. Mystery HC
     createTeam(
         1,
+        "Mystery HC",
+        `${logoPath}mystery-hc2.png`,
+        {
+            gamesPlayed: 4,
+            wins: 3,
+            losses: 1,
+            goalsFor: 16,
+            goalsAgainst: 5,
+            points: 9,
+            powerplayPercentage: null,
+            penaltyKillPercentage: 83.33,
+            pim: 12,
+            shots: 73,
+            faceoffPercentage: 45.36,
+            hits: 35,
+            last10: "3-1-0",
+        }
+    ),
+
+    // 2. Deadly Phantoms
+    createTeam(
+        2,
         "Deadly Phantoms",
         `${logoPath}deadly-phantoms.png`,
         {
@@ -117,9 +140,9 @@ export const degStandings: DegStanding[] = [
         }
     ),
 
-    // 2. VALOR
+    // 3. VALOR
     createTeam(
-        2,
+        3,
         "VALOR",
         `${logoPath}valor.png`,
         {
@@ -138,9 +161,9 @@ export const degStandings: DegStanding[] = [
         }
     ),
 
-    // 3. Bladerunners HC
+    // 4. Bladerunners HC
     createTeam(
-        3,
+        4,
         "Bladerunners HC",
         `${logoPath}bladerunners-hc.png`,
         {
@@ -159,9 +182,97 @@ export const degStandings: DegStanding[] = [
         }
     ),
 
-    // 4. Unique
+    // 5. PENTA
     createTeam(
-        4,
+        5,
+        "PENTA",
+        `${logoPath}penta.png`,
+        {
+            gamesPlayed: 2,
+            wins: 2,
+            goalsFor: 11,
+            goalsAgainst: 9,
+            points: 6,
+            powerplayPercentage: 40,
+            penaltyKillPercentage: null,
+            pim: 0,
+            shots: 26,
+            faceoffPercentage: 52.17,
+            hits: 17,
+            last10: "2-0-0",
+        }
+    ),
+
+    // 6. HK Poprad Esports
+    createTeam(
+        6,
+        "HK Poprad Esports",
+        `${logoPath}hk-poprad-esports.png`,
+        {
+            gamesPlayed: 4,
+            wins: 2,
+            losses: 2,
+            goalsFor: 18,
+            goalsAgainst: 17,
+            points: 6,
+            powerplayPercentage: 33.33,
+            penaltyKillPercentage: 100,
+            pim: 6,
+            shots: 66,
+            faceoffPercentage: 66.99,
+            hits: 25,
+            last10: "2-2-0",
+        }
+    ),
+
+    // 7. Wida
+    createTeam(
+        7,
+        "Wida",
+        `${logoPath}wida.png`,
+        {
+            gamesPlayed: 4,
+            wins: 1,
+            overtimeWins: 1,
+            losses: 2,
+            goalsFor: 12,
+            goalsAgainst: 11,
+            points: 5,
+            powerplayPercentage: 28.57,
+            penaltyKillPercentage: 66.67,
+            pim: 6,
+            shots: 54,
+            faceoffPercentage: 52.13,
+            hits: 13,
+            last10: "2-2-0",
+        }
+    ),
+
+    // 8. Almost Famous
+    createTeam(
+        8,
+        "Almost Famous",
+        `${logoPath}almost-famous.png`,
+        {
+            gamesPlayed: 2,
+            wins: 1,
+            losses: 1,
+            goalsFor: 6,
+            goalsAgainst: 7,
+            points: 3,
+            powerplayPercentage: null,
+            penaltyKillPercentage: 50,
+            pim: 4,
+            shots: 29,
+            faceoffPercentage: 54.55,
+            hits: 13,
+            last10: "1-1-0",
+        }
+    ),
+
+    // 9. Unique
+    createTeam(
+        9,
         "Unique",
         `${logoPath}unique.png`,
         {
@@ -181,102 +292,74 @@ export const degStandings: DegStanding[] = [
         }
     ),
 
-    // 5. Wida
+    // 10. HC Kasapallo
     createTeam(
-        5,
-        "Wida",
-        `${logoPath}wida.png`,
+        10,
+        "HC Kasapallo",
+        `${logoPath}hc-kasapallo.png`,
         {
             gamesPlayed: 2,
-            wins: 0,
-            overtimeWins: 1,
+            wins: 1,
             losses: 1,
-            goalsFor: 5,
-            goalsAgainst: 5,
-            points: 2,
-            powerplayPercentage: 20,
-            penaltyKillPercentage: 50,
-            pim: 4,
+            goalsFor: 11,
+            goalsAgainst: 15,
+            points: 3,
+            powerplayPercentage: null,
+            penaltyKillPercentage: 75,
+            pim: 8,
             shots: 26,
-            faceoffPercentage: 58,
-            hits: 4,
+            faceoffPercentage: 30.19,
+            hits: 26,
             last10: "1-1-0",
         }
     ),
 
-    // 6. Almost Famous
+    // 11. Refuse Too Lose
     createTeam(
-        6,
-        "Almost Famous",
-        `${logoPath}almost-famous.png`
-    ),
-
-    // 7. HC Kasapallo
-    createTeam(
-        7,
-        "HC Kasapallo",
-        `${logoPath}hc-kasapallo.png`
-    ),
-
-    // 8. Refuse Too Lose
-    createTeam(
-        8,
+        11,
         "Refuse Too Lose",
         `${logoPath}refuse-too-lose.png`
     ),
 
-    // 9. Traitors
+    // 12. Cityboys
     createTeam(
-        9,
-        "Traitors",
-        `${logoPath}traitors.png`
-    ),
-
-    // 10. PENTA
-    createTeam(
-        10,
-        "PENTA",
-        `${logoPath}penta.png`
-    ),
-
-    // 11. Cityboys
-    createTeam(
-        11,
+        12,
         "Cityboys",
         `${logoPath}cityboys.png`
     ),
 
-    // 12. HK Poprad Esports
-    createTeam(
-        12,
-        "HK Poprad Esports",
-        `${logoPath}hk-poprad-esports.png`
-    ),
-
-    // 13. Turun Gasellit
+    // 13. Puck Over Glass
     createTeam(
         13,
-        "Turun Gasellit",
-        `${logoPath}turun-gasellit.png`
-    ),
-
-    // 14. Mystery HC
-    createTeam(
-        14,
-        "Mystery HC",
-        `${logoPath}mystery-hc.png`
-    ),
-
-    // 15. Puck Over Glass
-    createTeam(
-        15,
         "Puck Over Glass",
         `${logoPath}puck-over-glass.png`
     ),
 
-    // 16. DEG eSports
+    // 14. Traitors
     createTeam(
-        16,
+        14,
+        "Traitors",
+        `${logoPath}traitors.png`,
+        {
+            gamesPlayed: 2,
+            wins: 0,
+            losses: 2,
+            goalsFor: 9,
+            goalsAgainst: 11,
+            points: 0,
+            powerplayPercentage: null,
+            penaltyKillPercentage: 60,
+            pim: 10,
+            shots: 28,
+            faceoffPercentage: 47.83,
+            hits: 9,
+            last10: "0-2-0",
+        }
+    ),
+
+    // 15. DEG eSports
+    createTeam(
+        15,
         "DEG eSports",
         `${logoPath}deg-esports.png`,
         {
@@ -297,6 +380,28 @@ export const degStandings: DegStanding[] = [
             last10: "0-2-0",
         },
         true
+    ),
+
+    // 16. Turun Gasellit
+    createTeam(
+        16,
+        "Turun Gasellit",
+        `${logoPath}turun-gasellit.png`,
+        {
+            gamesPlayed: 2,
+            wins: 0,
+            losses: 2,
+            goalsFor: 2,
+            goalsAgainst: 10,
+            points: 0,
+            powerplayPercentage: null,
+            penaltyKillPercentage: 100,
+            pim: 6,
+            shots: 16,
+            faceoffPercentage: 44.68,
+            hits: 2,
+            last10: "0-2-0",
+        }
     ),
 
 ];
