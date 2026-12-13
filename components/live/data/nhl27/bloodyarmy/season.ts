@@ -1,6 +1,6 @@
 /**
  * NHL 27 – Los Angeles BloodyArmy
- * Pacific Division | 20 Spieler der Aufstellung
+ * Pacific Division | 20 Spieler der Aufstellung – aktualisierte Statistiken
  * 18 Feldspieler + 2 Torhüter
  */
 
@@ -92,27 +92,18 @@ const zeroGoalie = {
 };
 
 const standingsRows: [
-    number,
-    string,
-    number,
-    number,
-    number,
-    number,
-    number,
-    number,
-    number,
-    number
+    number, string, number, number, number, number, number, number, number, number
 ][] = [
-    // Stand Pacific Division – Stand 10.10.2026
+    // Pacific Division – aktualisierte Werte aus dem Screenshot
     // [Platz, Team, Spiele, Punkte, Siege, Niederlagen, OT-Siege, OT-Niederlagen, Tore, Gegentore]
-    [1, "Los Angeles BloodyArmy", 4, 8, 4, 0, 0, 0, 15, 6],
-    [2, "San Jose Sharks", 5, 8, 4, 1, 0, 0, 17, 12],
-    [3, "Anaheim Ducks", 3, 4, 2, 1, 0, 0, 14, 7],
-    [4, "Calgary Flames", 3, 4, 2, 1, 0, 0, 11, 9],
-    [5, "Vegas Golden Knights", 3, 2, 1, 2, 0, 0, 8, 11],
-    [6, "Edmonton Oilers", 4, 2, 1, 3, 0, 0, 8, 14],
-    [7, "Seattle Kraken", 5, 2, 1, 4, 0, 0, 13, 17],
-    [8, "Vancouver Canucks", 4, 1, 0, 3, 0, 1, 10, 18],
+    [1, "Los Angeles BloodyArmy", 8, 14, 7, 1, 0, 0, 28, 13],
+    [2, "San Jose Sharks", 7, 12, 6, 1, 0, 0, 23, 18],
+    [3, "Vegas Golden Knights", 9, 11, 5, 3, 0, 1, 24, 25],
+    [4, "Anaheim Ducks", 8, 10, 5, 3, 0, 0, 28, 22],
+    [5, "Calgary Flames", 7, 9, 4, 2, 0, 1, 25, 21],
+    [6, "Edmonton Oilers", 8, 5, 2, 5, 0, 1, 19, 29],
+    [7, "Vancouver Canucks", 7, 3, 1, 5, 0, 1, 18, 28],
+    [8, "Seattle Kraken", 8, 3, 1, 6, 0, 1, 19, 32],
 ];
 
 export const divisionStandings: DivisionStanding[] =
@@ -166,94 +157,94 @@ const roster: [string, number, PlayerPosition][] = [
 
 const scorerStats: Record<string, Partial<PlayerStat>> = {
     "David211197": {
-        games: 4, goals: 2, assists: 0, points: 2, plusMinus: 2,
-        penaltyMinutes: 0, shots: 14, shootingPercentage: 14.3,
-        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+        games: 8, goals: 5, assists: 0, points: 5, plusMinus: 4,
+        penaltyMinutes: 0, shots: 21, shootingPercentage: 23.8,
+        hits: 1, powerPlayGoals: 1, powerPlayPoints: 1,
     },
     "stevethebever": {
-        games: 4, goals: 0, assists: 1, points: 1, plusMinus: 2,
-        penaltyMinutes: 0, shots: 8, shootingPercentage: 0,
-        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+        games: 8, goals: 1, assists: 4, points: 5, plusMinus: 6,
+        penaltyMinutes: 0, shots: 19, shootingPercentage: 5.3,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 1,
     },
     "Kn3cht82": {
-        games: 4, goals: 1, assists: 2, points: 3, plusMinus: 2,
-        penaltyMinutes: 0, shots: 15, shootingPercentage: 6.7,
+        games: 8, goals: 2, assists: 4, points: 6, plusMinus: 3,
+        penaltyMinutes: 0, shots: 22, shootingPercentage: 9.1,
         hits: 1, powerPlayGoals: 0, powerPlayPoints: 0,
     },
     "HightowerSL": {
-        games: 4, goals: 1, assists: 1, points: 2, plusMinus: 1,
-        penaltyMinutes: 0, shots: 7, shootingPercentage: 14.3,
-        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+        games: 8, goals: 3, assists: 1, points: 4, plusMinus: 2,
+        penaltyMinutes: 2, shots: 17, shootingPercentage: 17.6,
+        hits: 0, powerPlayGoals: 1, powerPlayPoints: 1,
     },
     "Surstroemingtyp124": {
-        games: 4, goals: 0, assists: 1, points: 1, plusMinus: 0,
-        penaltyMinutes: 0, shots: 3, shootingPercentage: 0,
+        games: 8, goals: 0, assists: 2, points: 2, plusMinus: 1,
+        penaltyMinutes: 0, shots: 5, shootingPercentage: 0,
         hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
     },
     "dungeon_02": {
-        games: 4, goals: 1, assists: 1, points: 2, plusMinus: 1,
-        penaltyMinutes: 0, shots: 8, shootingPercentage: 12.5,
+        games: 8, goals: 1, assists: 2, points: 3, plusMinus: 2,
+        penaltyMinutes: 0, shots: 15, shootingPercentage: 6.7,
         hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
     },
     "derPolarstern": {
-        games: 4, goals: 0, assists: 3, points: 3, plusMinus: 4,
-        penaltyMinutes: 0, shots: 2, shootingPercentage: 0,
-        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+        games: 8, goals: 0, assists: 7, points: 7, plusMinus: 5,
+        penaltyMinutes: 0, shots: 6, shootingPercentage: 0,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 2,
     },
     "BloodyLP": {
-        games: 4, goals: 2, assists: 2, points: 4, plusMinus: 6,
-        penaltyMinutes: 0, shots: 12, shootingPercentage: 16.7,
-        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+        games: 8, goals: 3, assists: 3, points: 6, plusMinus: 7,
+        penaltyMinutes: 2, shots: 21, shootingPercentage: 14.3,
+        hits: 1, powerPlayGoals: 0, powerPlayPoints: 1,
     },
     "LOLFury37": {
-        games: 4, goals: 4, assists: 1, points: 5, plusMinus: 7,
-        penaltyMinutes: 0, shots: 10, shootingPercentage: 40,
-        hits: 2, powerPlayGoals: 0, powerPlayPoints: 0,
+        games: 8, goals: 5, assists: 2, points: 7, plusMinus: 8,
+        penaltyMinutes: 0, shots: 13, shootingPercentage: 38.5,
+        hits: 2, powerPlayGoals: 1, powerPlayPoints: 1,
     },
     "condor1986": {
-        games: 4, goals: 1, assists: 3, points: 4, plusMinus: 6,
-        penaltyMinutes: 0, shots: 3, shootingPercentage: 33.3,
-        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+        games: 8, goals: 1, assists: 5, points: 6, plusMinus: 5,
+        penaltyMinutes: 0, shots: 8, shootingPercentage: 12.5,
+        hits: 0, powerPlayGoals: 0, powerPlayPoints: 1,
     },
     "annihilatorLP97": {
-        games: 4, goals: 0, assists: 2, points: 2, plusMinus: 0,
-        penaltyMinutes: 0, shots: 1, shootingPercentage: 0,
+        games: 8, goals: 0, assists: 2, points: 2, plusMinus: -1,
+        penaltyMinutes: 0, shots: 3, shootingPercentage: 0,
         hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
     },
     "B0bbe1e": {
-        games: 4, goals: 0, assists: 0, points: 0, plusMinus: -4,
-        penaltyMinutes: 0, shots: 2, shootingPercentage: 0,
+        games: 8, goals: 1, assists: 1, points: 2, plusMinus: 5,
+        penaltyMinutes: 0, shots: 6, shootingPercentage: 16.7,
         hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
     },
     "NurSoEinDoggie": {
-        games: 4, goals: 0, assists: 3, points: 3, plusMinus: 4,
-        penaltyMinutes: 0, shots: 4, shootingPercentage: 0,
+        games: 8, goals: 1, assists: 5, points: 6, plusMinus: 5,
+        penaltyMinutes: 2, shots: 6, shootingPercentage: 16.7,
         hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
     },
     "SBC Schmiedli68": {
-        games: 4, goals: 0, assists: 1, points: 1, plusMinus: 6,
-        penaltyMinutes: 0, shots: 1, shootingPercentage: 0,
+        games: 8, goals: 0, assists: 3, points: 3, plusMinus: 7,
+        penaltyMinutes: 0, shots: 5, shootingPercentage: 0,
         hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
     },
     "ZentralratderSchneemänner": {
-        games: 4, goals: 1, assists: 1, points: 2, plusMinus: 0,
-        penaltyMinutes: 0, shots: 4, shootingPercentage: 25,
-        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+        games: 8, goals: 1, assists: 1, points: 2, plusMinus: -2,
+        penaltyMinutes: 0, shots: 7, shootingPercentage: 14.3,
+        hits: 1, powerPlayGoals: 0, powerPlayPoints: 0,
     },
     "hockeyboyaustria20": {
-        games: 4, goals: 0, assists: 1, points: 1, plusMinus: 0,
-        penaltyMinutes: 0, shots: 1, shootingPercentage: 0,
+        games: 8, goals: 1, assists: 1, points: 2, plusMinus: 1,
+        penaltyMinutes: 0, shots: 3, shootingPercentage: 33.3,
         hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
     },
     "sackzefix": {
-        games: 4, goals: 1, assists: 0, points: 1, plusMinus: 0,
-        penaltyMinutes: 0, shots: 1, shootingPercentage: 100,
+        games: 8, goals: 1, assists: 1, points: 2, plusMinus: 1,
+        penaltyMinutes: 0, shots: 4, shootingPercentage: 25.0,
         hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
     },
     "Maddog291201": {
-        games: 4, goals: 1, assists: 1, points: 2, plusMinus: 0,
-        penaltyMinutes: 0, shots: 3, shootingPercentage: 33.3,
-        hits: 0, powerPlayGoals: 0, powerPlayPoints: 0,
+        games: 8, goals: 2, assists: 1, points: 3, plusMinus: -1,
+        penaltyMinutes: 0, shots: 8, shootingPercentage: 25.0,
+        hits: 1, powerPlayGoals: 0, powerPlayPoints: 0,
     },
 };
 
@@ -279,9 +270,9 @@ const goalieStats: Record<string, Partial<GoalieStat>> = {
         savePercentage: 0.929, goalsAgainstAverage: 1.50,
     },
     "Ligoween": {
-        games: 2, starts: 2, wins: 2, losses: 0, overtimeLosses: 0,
-        shutouts: 0, saves: 35, shotsAgainst: 38, goalsAgainst: 3,
-        savePercentage: 0.921, goalsAgainstAverage: 1.50,
+        games: 6, starts: 6, wins: 5, losses: 1, overtimeLosses: 0,
+        shutouts: 0, saves: 109, shotsAgainst: 119, goalsAgainst: 10,
+        savePercentage: 0.916, goalsAgainstAverage: 1.66,
     },
 };
 
@@ -310,10 +301,10 @@ const schedule: [
     [2, "04.10.2026", "Los Angeles BloodyArmy", "Florida Panthers", 3, 1, false],
     [3, "07.10.2026", "Dallas Stars", "Los Angeles BloodyArmy", 2, 4, false],
     [4, "09.10.2026", "Seattle Kraken", "Los Angeles BloodyArmy", 2, 4, false],
-    [5, "11.10.2026", "Los Angeles BloodyArmy", "Pittsburgh Penguins", null, null, false],
-    [6, "13.10.2026", "Los Angeles BloodyArmy", "Dallas Stars", null, null, false],
-    [7, "15.10.2026", "Los Angeles BloodyArmy", "New Jersey Devils", null, null, false],
-    [8, "17.10.2026", "Pittsburgh Penguins", "Los Angeles BloodyArmy", null, null, false],
+    [5, "11.10.2026", "Los Angeles BloodyArmy", "Pittsburgh Penguins", 2, 1, true],
+    [6, "13.10.2026", "Los Angeles BloodyArmy", "Dallas Stars", 4, 1, false],
+    [7, "15.10.2026", "Los Angeles BloodyArmy", "New Jersey Devils", 2, 4, false],
+    [8, "17.10.2026", "Pittsburgh Penguins", "Los Angeles BloodyArmy", 1, 5, false],
     [9, "19.10.2026", "Dallas Stars", "Los Angeles BloodyArmy", null, null, false],
     [10, "22.10.2026", "Los Angeles BloodyArmy", "Washington Capitals", null, null, false],
     [11, "23.10.2026", "Los Angeles BloodyArmy", "Buffalo Sabres", null, null, false],

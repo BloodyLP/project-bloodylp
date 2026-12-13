@@ -85,13 +85,13 @@ export const degTeam = {
 /* ============================================ */
 
 export const upcomingMatch: UpcomingMatch = {
-    date: "10. Dezember 2026, 20.50 Uhr",
+    date: "TBD",
 
-    league: "ECL PRO - WINTER SEASON 2. Spieltag",
+    league: "ECL PRO - WINTER SEASON 3. Spieltag",
 
     // Erstes Spiel: GCL 13 – Spieltag 8
-    opponent: "VALOR",
-    opponentLogo: "/images/esport/ecl27-winter/valor.png",
+    opponent: "TBD",
+    opponentLogo: "/images/esport/logos/eclpro.png",
 };
 
 
@@ -122,16 +122,42 @@ export const degMatches: DegMatch[] = [
     {
         date: "08. Dezember 2026",
 
-        league: "ECL 27'Winter - PRO - 1. Spieltag",
+        league: "ECL 27'Winter - PRO - 2. Spieltag",
 
-        opponent: "Bladerunners HC",
+        opponent: "VALOR",
 
         opponentLogo:
-            "/images/esport/ecl27-winter/bladerunners-hc.png",
+            "/images/esport/ecl27-winter/valor.png",
 
-        degScore: 3,
+        degScore: 0,
 
-        opponentScore: 4,
+        opponentScore: 3,
+
+        overtime: false,
+
+        shootout: false,
+
+        home: false,
+    },
+
+
+    /* ======================================== */
+    /* MATCH 02                                  */
+    /* ======================================== */
+
+    {
+        date: "08. Dezember 2026",
+
+        league: "ECL 27'Winter - PRO - 2. Spieltag",
+
+        opponent: "VALOR",
+
+        opponentLogo:
+            "/images/esport/ecl27-winter/valor.png",
+
+        degScore: 1,
+
+        opponentScore: 2,
 
         overtime: false,
 
@@ -142,7 +168,7 @@ export const degMatches: DegMatch[] = [
 
 
     /* ======================================== */
-    /* MATCH 02                                  */
+    /* MATCH 03                                  */
     /* ======================================== */
 
     {
@@ -164,31 +190,5 @@ export const degMatches: DegMatch[] = [
         shootout: false,
 
         home: false,
-    },
-
-
-    /* ======================================== */
-    /* MATCH 03                                  */
-    /* ======================================== */
-
-    {
-        date: "19. November 2026",
-
-        league: "GCL 13 - PLAYOFFS - FINALE",
-
-        opponent: "REH Gaming",
-
-        opponentLogo:
-            "/images/esport/gcl13/reh-gaming.png",
-
-        degScore: 4,
-
-        opponentScore: 1,
-
-        overtime: false,
-
-        shootout: false,
-
-        home: true,
     },
 ];

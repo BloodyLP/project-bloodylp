@@ -23,11 +23,11 @@ export const careerTeams: CareerTeam[] = [
         league: "NHL",
         logo: "/images/nhl27/toronto-maple-leafs.png",
 
-        games: 0,
-        goals: 0,
-        assists: 0,
-        points: 0,
-        plusMinus: 0,
+        games: 13,
+        goals: 9,
+        assists: 3,
+        points: 12,
+        plusMinus: 7,
         pim: 0,
 
         status: "AKTUELL",

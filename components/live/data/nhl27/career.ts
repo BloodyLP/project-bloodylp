@@ -34,11 +34,11 @@ export const playerCareer: PlayerCareer = {
      */
 
     stats: {
-        games: 155,
-        goals: 113,
-        assists: 55,
-        points: 168,
-        plusMinus: 96,
+        games: 168,
+        goals: 122,
+        assists: 58,
+        points: 180,
+        plusMinus: 103,
         pim: 99,
     },
 

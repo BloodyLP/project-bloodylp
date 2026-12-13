@@ -94,31 +94,76 @@ const logoPath = "/images/esport/ecl27-winter/";
 
 export const degStandings: DegStanding[] = [
 
-    // 1. Mystery HC
+    // 1. VALOR
     createTeam(
         1,
-        "Mystery HC",
-        `${logoPath}mystery-hc2.png`,
+        "VALOR",
+        `${logoPath}valor.png`,
         {
-            gamesPlayed: 4,
-            wins: 3,
+            gamesPlayed: 6,
+            wins: 5,
             losses: 1,
-            goalsFor: 16,
-            goalsAgainst: 5,
-            points: 9,
-            powerplayPercentage: null,
-            penaltyKillPercentage: 83.33,
-            pim: 12,
-            shots: 73,
-            faceoffPercentage: 45.36,
-            hits: 35,
-            last10: "3-1-0",
+            goalsFor: 18,
+            goalsAgainst: 9,
+            points: 15,
+            powerplayPercentage: 50,
+            penaltyKillPercentage: 100,
+            pim: 2,
+            shots: 68,
+            faceoffPercentage: 54.84,
+            hits: 27,
+            last10: "5-1-0",
         }
     ),
 
-    // 2. Deadly Phantoms
+    // 2. Mystery HC
     createTeam(
         2,
+        "Mystery HC",
+        `${logoPath}mystery-hc2.png`,
+        {
+            gamesPlayed: 6,
+            wins: 4,
+            losses: 2,
+            goalsFor: 20,
+            goalsAgainst: 9,
+            points: 12,
+            powerplayPercentage: null,
+            penaltyKillPercentage: 75,
+            pim: 16,
+            shots: 103,
+            faceoffPercentage: 45.26,
+            hits: 44,
+            last10: "4-2-0",
+        }
+    ),
+
+    // 3. Wida
+    createTeam(
+        3,
+        "Wida",
+        `${logoPath}wida.png`,
+        {
+            gamesPlayed: 6,
+            wins: 3,
+            overtimeWins: 1,
+            losses: 2,
+            goalsFor: 24,
+            goalsAgainst: 14,
+            points: 11,
+            powerplayPercentage: 33.33,
+            penaltyKillPercentage: 66.67,
+            pim: 6,
+            shots: 106,
+            faceoffPercentage: 59.6,
+            hits: 21,
+            last10: "4-2-0",
+        }
+    ),
+
+    // 4. Deadly Phantoms
+    createTeam(
+        4,
         "Deadly Phantoms",
         `${logoPath}deadly-phantoms.png`,
         {
@@ -137,48 +182,6 @@ export const degStandings: DegStanding[] = [
             faceoffPercentage: 50,
             hits: 29,
             last10: "2-1-1",
-        }
-    ),
-
-    // 3. VALOR
-    createTeam(
-        3,
-        "VALOR",
-        `${logoPath}valor.png`,
-        {
-            gamesPlayed: 2,
-            wins: 2,
-            goalsFor: 9,
-            goalsAgainst: 4,
-            points: 6,
-            powerplayPercentage: 50,
-            penaltyKillPercentage: null,
-            pim: 0,
-            shots: 19,
-            faceoffPercentage: 54.55,
-            hits: 8,
-            last10: "2-0-0",
-        }
-    ),
-
-    // 4. Bladerunners HC
-    createTeam(
-        4,
-        "Bladerunners HC",
-        `${logoPath}bladerunners-hc.png`,
-        {
-            gamesPlayed: 2,
-            wins: 2,
-            goalsFor: 9,
-            goalsAgainst: 6,
-            points: 6,
-            powerplayPercentage: 66.67,
-            penaltyKillPercentage: 100,
-            pim: 8,
-            shots: 27,
-            faceoffPercentage: 45.28,
-            hits: 15,
-            last10: "2-0-0",
         }
     ),
 
@@ -225,25 +228,24 @@ export const degStandings: DegStanding[] = [
         }
     ),
 
-    // 7. Wida
+    // 7. Bladerunners HC
     createTeam(
         7,
-        "Wida",
-        `${logoPath}wida.png`,
+        "Bladerunners HC",
+        `${logoPath}bladerunners-hc.png`,
         {
             gamesPlayed: 4,
-            wins: 1,
-            overtimeWins: 1,
+            wins: 2,
             losses: 2,
             goalsFor: 12,
-            goalsAgainst: 11,
-            points: 5,
-            powerplayPercentage: 28.57,
-            penaltyKillPercentage: 66.67,
-            pim: 6,
-            shots: 54,
-            faceoffPercentage: 52.13,
-            hits: 13,
+            goalsAgainst: 18,
+            points: 6,
+            powerplayPercentage: 66.67,
+            penaltyKillPercentage: 77.78,
+            pim: 18,
+            shots: 41,
+            faceoffPercentage: 36.36,
+            hits: 37,
             last10: "2-2-0",
         }
     ),
@@ -363,21 +365,19 @@ export const degStandings: DegStanding[] = [
         "DEG eSports",
         `${logoPath}deg-esports.png`,
         {
-            gamesPlayed: 2,
+            gamesPlayed: 4,
             wins: 0,
-            overtimeWins: 0,
-            overtimeLosses: 0,
-            losses: 2,
-            goalsFor: 6,
-            goalsAgainst: 9,
+            losses: 4,
+            goalsFor: 7,
+            goalsAgainst: 14,
             points: 0,
             powerplayPercentage: null,
-            penaltyKillPercentage: 33.33,
-            pim: 6,
-            shots: 26,
-            faceoffPercentage: 54.72,
-            hits: 8,
-            last10: "0-2-0",
+            penaltyKillPercentage: 42.86,
+            pim: 14,
+            shots: 49,
+            faceoffPercentage: 50.54,
+            hits: 17,
+            last10: "0-4-0",
         },
         true
     ),

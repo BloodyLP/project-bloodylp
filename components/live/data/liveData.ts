@@ -40,31 +40,31 @@ export const liveData = {
     events: [  
 
       {
-        day: "DO",
-        date: "10. DEZ",
-        time: "20.50 Uhr",
-        title: "DEG eSports - Spieltag 2",
-      },
-
-            {
-        day: "SA",
-        date: "12. DEZ",
-        time: "14:00 Uhr",
-        title: "10 JAHRE TWITCH - Special",
-      },
-
-                  {
         day: "MO",
         date: "14. DEZ",
         time: "19:30 Uhr",
         title: "NHL 27 - DEL Saison",
       },
 
-                        {
+      {
         day: "MI",
         date: "16. DEZ",
         time: "19:30 Uhr",
         title: "NHL 27 - Be A Pro",
+      },
+
+      {
+        day: "FR",
+        date: "18. DEZ",
+        time: "19:30 Uhr",
+        title: "Zelda: Links Awakening",
+      },
+
+      {
+        day: "SO",
+        date: "20. DEZ",
+        time: "19:30 Uhr",
+        title: "NHL 27 - BloodyArmy",
       },
       
       

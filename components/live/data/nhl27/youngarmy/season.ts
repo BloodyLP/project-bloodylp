@@ -2,7 +2,7 @@
  * NHL 27 • Ontario YoungArmy
  * AHL Pacific Division
  *
- * Tabellenstand und Spielerstatistiken nach den Screenshots vom 10.10.2026.
+ * Tabellenstand und Spielerstatistiken nach den Screenshots vom 19.10.2026.
  * Spielplan und bereits eingetragene Ergebnisse bleiben erhalten.
  */
 
@@ -70,170 +70,129 @@ export interface TeamGame {
 
 const TEAM_NAME = "Ontario YoungArmy";
 
-const zeroSkater = {
-    games: 0,
-    goals: 0,
-    assists: 0,
-    points: 0,
-    plusMinus: 0,
-    penaltyMinutes: 0,
-    shots: 0,
-    shootingPercentage: 0,
-    hits: 0,
-    powerPlayGoals: 0,
-    powerPlayPoints: 0,
-};
-
-const zeroGoalie = {
-    games: 0,
-    starts: 0,
-    wins: 0,
-    losses: 0,
-    overtimeLosses: 0,
-    shutouts: 0,
-    saves: 0,
-    shotsAgainst: 0,
-    goalsAgainst: 0,
-    savePercentage: 0,
-    goalsAgainstAverage: 0,
-};
-
 /* ========================================================= */
-/* AHL PACIFIC DIVISION – STAND 10.10.2026                   */
-/* Werte aus der aktuellen Ingame-Tabelle                    */
+/* AHL PACIFIC DIVISION – STAND 19.10.2026                    */
 /* ========================================================= */
 
 const standingsRows: DivisionStanding[] = [
-    { rank: 1, team: "Grand Rapids Griffins", games: 4, points: 8, wins: 4, losses: 0, overtimeWins: 0, overtimeLosses: 0, regulationWins: 3, regulationAndOvertimeWins: 4, goalsFor: 16, goalsAgainst: 10 },
-    { rank: 2, team: "Providence Bruins", games: 3, points: 6, wins: 3, losses: 0, overtimeWins: 0, overtimeLosses: 0, regulationWins: 2, regulationAndOvertimeWins: 3, goalsFor: 8, goalsAgainst: 3 },
-    { rank: 3, team: "Texas Stars", games: 3, points: 6, wins: 3, losses: 0, overtimeWins: 0, overtimeLosses: 0, regulationWins: 2, regulationAndOvertimeWins: 2, goalsFor: 9, goalsAgainst: 4 },
-    { rank: 4, team: TEAM_NAME, games: 3, points: 4, wins: 2, losses: 1, overtimeWins: 0, overtimeLosses: 0, regulationWins: 2, regulationAndOvertimeWins: 2, goalsFor: 7, goalsAgainst: 7 },
-    { rank: 5, team: "Toronto Marlies", games: 4, points: 4, wins: 2, losses: 2, overtimeWins: 0, overtimeLosses: 0, regulationWins: 2, regulationAndOvertimeWins: 2, goalsFor: 11, goalsAgainst: 11 },
-    { rank: 6, team: "Rockford IceHogs", games: 4, points: 4, wins: 2, losses: 2, overtimeWins: 0, overtimeLosses: 0, regulationWins: 0, regulationAndOvertimeWins: 1, goalsFor: 11, goalsAgainst: 13 },
-    { rank: 7, team: "Laval Rocket", games: 1, points: 0, wins: 0, losses: 1, overtimeWins: 0, overtimeLosses: 0, regulationWins: 0, regulationAndOvertimeWins: 0, goalsFor: 2, goalsAgainst: 3 },
-    { rank: 8, team: "Hartford Wolf Pack", games: 3, points: 0, wins: 0, losses: 3, overtimeWins: 0, overtimeLosses: 0, regulationWins: 0, regulationAndOvertimeWins: 0, goalsFor: 4, goalsAgainst: 13 },
+    { rank: 1, team: "Grand Rapids Griffins", games: 8, points: 16, wins: 8, losses: 0, overtimeWins: 0, overtimeLosses: 0, regulationWins: 5, regulationAndOvertimeWins: 6, goalsFor: 26, goalsAgainst: 16 },
+    { rank: 2, team: "Texas Stars", games: 7, points: 11, wins: 5, losses: 1, overtimeWins: 1, overtimeLosses: 1, regulationWins: 3, regulationAndOvertimeWins: 3, goalsFor: 19, goalsAgainst: 18 },
+    { rank: 3, team: TEAM_NAME, games: 7, points: 10, wins: 5, losses: 2, overtimeWins: 0, overtimeLosses: 0, regulationWins: 5, regulationAndOvertimeWins: 5, goalsFor: 23, goalsAgainst: 17 },
+    { rank: 4, team: "Rockford IceHogs", games: 7, points: 10, wins: 5, losses: 2, overtimeWins: 0, overtimeLosses: 0, regulationWins: 2, regulationAndOvertimeWins: 3, goalsFor: 23, goalsAgainst: 23 },
+    { rank: 5, team: "Providence Bruins", games: 7, points: 9, wins: 4, losses: 2, overtimeWins: 1, overtimeLosses: 1, regulationWins: 3, regulationAndOvertimeWins: 4, goalsFor: 14, goalsAgainst: 11 },
+    { rank: 6, team: "Toronto Marlies", games: 7, points: 6, wins: 3, losses: 4, overtimeWins: 0, overtimeLosses: 0, regulationWins: 3, regulationAndOvertimeWins: 3, goalsFor: 22, goalsAgainst: 23 },
+    { rank: 7, team: "Hartford Wolf Pack", games: 7, points: 5, wins: 2, losses: 4, overtimeWins: 1, overtimeLosses: 1, regulationWins: 2, regulationAndOvertimeWins: 2, goalsFor: 19, goalsAgainst: 21 },
+    { rank: 8, team: "Laval Rocket", games: 5, points: 2, wins: 1, losses: 4, overtimeWins: 0, overtimeLosses: 0, regulationWins: 1, regulationAndOvertimeWins: 1, goalsFor: 13, goalsAgainst: 26 },
 ];
 
 export const divisionStandings: DivisionStanding[] = standingsRows;
 
 /* ========================================================= */
-/* FELDSPIELER – AKTUELLE KADER- UND SPIELERWERTE             */
-/* Werte aus den Spielerstatistik-Screenshots                */
+/* 26 FELDSPIELER – STATISTIKEN STAND 19.10.2026             */
 /* ========================================================= */
 
 const roster: [string, number | null, PlayerPosition][] = [
-    ["Tonska98", 2, "LA"],
-    ["Lost_Edyvil", 11, "C"],
-    ["FlorianH1999", 65, "RA"],
-    ["Mister_Rioes", 66, "RV"],
-    ["Hanns Scheinwerfer", 40, "C"],
-    ["Thellmfurter", 91, "LA"],
-    ["katzenpfote_1", 25, "RA"],
-    ["JaQueTraktiv", 62, "C"],
-    ["Mayla the Bloodylinchen", 8, "C"],
+    // Ergänzte Kaderspieler – in den aktuellen Screenshots gelistet,
+    // aber in der vorherigen Datei versehentlich nicht enthalten.
+    ["hitzi_canada57", 57, "RV"],
+    ["Adripey169", 26, "LV"],
     ["Harry Gersack", 13, "RA"],
     ["Reiner G. Znich", 81, "RA"],
+    ["BradyDerEchte", 12, "RV"],
+    ["Don R. Wetter", 77, "RV"],
+    ["Tonska98", 2, "LA"],
+    ["Mausefinger", 70, "LA"],
+    ["Lost_Edyvil", 11, "C"],
+    ["Hanns Scheinwerfer", 40, "C"],
+    ["katzenpfote_1", 25, "RA"],
+    ["Thellmfurter", 91, "LA"],
+    ["FlorianH1999", 65, "RA"],
+    ["DaCosjiro", 98, "LA"],
+    ["Kklopapierre_", 77, "C"],
+    ["MisterPMF", 19, "LV"],
+    ["Mister_Rioes", 66, "RV"],
+    ["Sprayer", 34, "LV"],
+    ["Vita", 46, "C"],
+    ["WesternStyle", 22, "RA"],
+    ["JaQueTraktiv", 62, "C"],
     ["adriangross0602", 9, "RV"],
     ["WandaLismus", 55, "LA"],
-    ["Don R. Wetter", 77, "RV"],
+    ["Mayla the Bloodylinchen", 8, "C"],
     ["adlermannheimfan95", 95, "LV"],
-    ["hitzi_canada57", 57, "RV"],
-    ["DaCosjiro", null, "LA"],
-    ["Kklopapierre_", 77, "C"],
-    ["WesternStyle", 22, "RA"],
+    ["DonPaco", 7, "C"],
 ];
 
 const playerStatsByGamertag: Record<string, Omit<PlayerStat, "gamertag" | "jerseyNumber" | "position">> = {
-    "Tonska98": { games: 3, goals: 2, assists: 1, points: 3, plusMinus: 2, penaltyMinutes: 0, shots: 5, shootingPercentage: 40.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
-    "Lost_Edyvil": { games: 3, goals: 2, assists: 0, points: 2, plusMinus: -2, penaltyMinutes: 0, shots: 4, shootingPercentage: 50.0, hits: 2, powerPlayGoals: 0, powerPlayPoints: 0 },
-    "FlorianH1999": { games: 3, goals: 1, assists: 1, points: 2, plusMinus: 1, penaltyMinutes: 0, shots: 4, shootingPercentage: 25.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
-    "Mister_Rioes": { games: 3, goals: 1, assists: 1, points: 2, plusMinus: -1, penaltyMinutes: 0, shots: 1, shootingPercentage: 100.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
-    "Hanns Scheinwerfer": { games: 3, goals: 0, assists: 2, points: 2, plusMinus: 2, penaltyMinutes: 0, shots: 5, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
-    "Thellmfurter": { games: 2, goals: 1, assists: 0, points: 1, plusMinus: 0, penaltyMinutes: 0, shots: 1, shootingPercentage: 100.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
-    "katzenpfote_1": { games: 3, goals: 0, assists: 1, points: 1, plusMinus: -1, penaltyMinutes: 0, shots: 4, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
-    "JaQueTraktiv": { games: 3, goals: 0, assists: 1, points: 1, plusMinus: 0, penaltyMinutes: 0, shots: 1, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
-    "Mayla the Bloodylinchen": { games: 1, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 4, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    // Ergänzte Spielerwerte aus den Screenshots vom 19.10.2026.
+    "hitzi_canada57": { games: 3, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 3, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Adripey169": { games: 1, goals: 0, assists: 0, points: 0, plusMinus: 1, penaltyMinutes: 0, shots: 0, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
     "Harry Gersack": { games: 1, goals: 0, assists: 0, points: 0, plusMinus: 1, penaltyMinutes: 0, shots: 0, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
     "Reiner G. Znich": { games: 1, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 0, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
-    "adriangross0602": { games: 1, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 0, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
-    "WandaLismus": { games: 1, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 1, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "BradyDerEchte": { games: 1, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 0, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
     "Don R. Wetter": { games: 2, goals: 0, assists: 0, points: 0, plusMinus: 1, penaltyMinutes: 0, shots: 1, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Tonska98": { games: 7, goals: 3, assists: 3, points: 6, plusMinus: 4, penaltyMinutes: 0, shots: 10, shootingPercentage: 30.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Mausefinger": { games: 7, goals: 2, assists: 1, points: 3, plusMinus: 1, penaltyMinutes: 0, shots: 9, shootingPercentage: 22.2, hits: 1, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Lost_Edyvil": { games: 7, goals: 5, assists: 0, points: 5, plusMinus: 1, penaltyMinutes: 0, shots: 11, shootingPercentage: 45.5, hits: 2, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Hanns Scheinwerfer": { games: 7, goals: 1, assists: 3, points: 4, plusMinus: 4, penaltyMinutes: 0, shots: 12, shootingPercentage: 8.3, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "katzenpfote_1": { games: 7, goals: 1, assists: 3, points: 4, plusMinus: 2, penaltyMinutes: 0, shots: 7, shootingPercentage: 14.3, hits: 0, powerPlayGoals: 0, powerPlayPoints: 1 },
+    "Thellmfurter": { games: 4, goals: 2, assists: 0, points: 2, plusMinus: 2, penaltyMinutes: 0, shots: 2, shootingPercentage: 100.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "FlorianH1999": { games: 7, goals: 2, assists: 1, points: 3, plusMinus: 3, penaltyMinutes: 0, shots: 11, shootingPercentage: 18.2, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "DaCosjiro": { games: 7, goals: 2, assists: 1, points: 3, plusMinus: -3, penaltyMinutes: 0, shots: 10, shootingPercentage: 20.0, hits: 1, powerPlayGoals: 1, powerPlayPoints: 1 },
+    "Kklopapierre_": { games: 7, goals: 2, assists: 1, points: 3, plusMinus: -1, penaltyMinutes: 0, shots: 7, shootingPercentage: 28.6, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "MisterPMF": { games: 3, goals: 1, assists: 2, points: 3, plusMinus: 3, penaltyMinutes: 0, shots: 3, shootingPercentage: 33.3, hits: 1, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Mister_Rioes": { games: 7, goals: 1, assists: 2, points: 3, plusMinus: 2, penaltyMinutes: 0, shots: 2, shootingPercentage: 50.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Sprayer": { games: 7, goals: 0, assists: 3, points: 3, plusMinus: 3, penaltyMinutes: 0, shots: 1, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Vita": { games: 1, goals: 1, assists: 1, points: 2, plusMinus: -1, penaltyMinutes: 0, shots: 1, shootingPercentage: 100.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 1 },
+    "WesternStyle": { games: 7, goals: 0, assists: 2, points: 2, plusMinus: -1, penaltyMinutes: 0, shots: 3, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "JaQueTraktiv": { games: 3, goals: 0, assists: 1, points: 1, plusMinus: 0, penaltyMinutes: 0, shots: 1, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "adriangross0602": { games: 3, goals: 0, assists: 1, points: 1, plusMinus: 2, penaltyMinutes: 0, shots: 1, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "WandaLismus": { games: 3, goals: 0, assists: 1, points: 1, plusMinus: 0, penaltyMinutes: 0, shots: 2, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "Mayla the Bloodylinchen": { games: 5, goals: 0, assists: 1, points: 1, plusMinus: 1, penaltyMinutes: 0, shots: 5, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
     "adlermannheimfan95": { games: 3, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 0, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
-    "hitzi_canada57": { games: 3, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 3, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
-    "DaCosjiro": { games: 3, goals: 0, assists: 0, points: 0, plusMinus: -1, penaltyMinutes: 0, shots: 3, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
-    "Kklopapierre_": { games: 3, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 1, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
-    "WesternStyle": { games: 3, goals: 0, assists: 0, points: 0, plusMinus: 0, penaltyMinutes: 0, shots: 2, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
+    "DonPaco": { games: 3, goals: 0, assists: 0, points: 0, plusMinus: 1, penaltyMinutes: 0, shots: 6, shootingPercentage: 0.0, hits: 0, powerPlayGoals: 0, powerPlayPoints: 0 },
 };
 
-export const teamScorers: PlayerStat[] = roster.map(
-    ([gamertag, jerseyNumber, position]) => ({
-        gamertag,
-        jerseyNumber,
-        position,
-        ...playerStatsByGamertag[gamertag],
-    })
-);
+export const teamScorers: PlayerStat[] = roster.map(([gamertag, jerseyNumber, position]) => ({
+    gamertag,
+    jerseyNumber,
+    position,
+    ...playerStatsByGamertag[gamertag],
+}));
+
+// Kontrollwert: 26 Feldspieler im Kader (Torhüter separat geführt).
+export const skaterRosterCount = teamScorers.length;
 
 /* ========================================================= */
-/* GOALIES – STAND 10.10.2026                                 */
+/* GOALIES – STAND 19.10.2026                                 */
 /* ========================================================= */
 
 export const teamGoalies: GoalieStat[] = [
     {
-        gamertag: "KleinerHans",
-        jerseyNumber: 5,
-        position: "TW",
-        games: 1,
-        starts: 1,
-        wins: 0,
-        losses: 1,
-        overtimeLosses: 0,
-        shutouts: 0,
-        saves: 7,
-        shotsAgainst: 10,
-        goalsAgainst: 3,
-        savePercentage: 0.700,
-        goalsAgainstAverage: 3.00,
+        gamertag: "ArschanLadde", jerseyNumber: 99, position: "TW",
+        games: 4, starts: 4, wins: 4, losses: 0, overtimeLosses: 0,
+        shutouts: 1, saves: 55, shotsAgainst: 61, goalsAgainst: 6,
+        savePercentage: 0.902, goalsAgainstAverage: 1.50,
     },
     {
-        gamertag: "ArschanLadde",
-        jerseyNumber: 99,
-        position: "TW",
-        games: 2,
-        starts: 2,
-        wins: 2,
-        losses: 0,
-        overtimeLosses: 0,
-        shutouts: 0,
-        saves: 32,
-        shotsAgainst: 36,
-        goalsAgainst: 4,
-        savePercentage: 0.889,
-        goalsAgainstAverage: 2.00,
+        gamertag: "KleinerHans", jerseyNumber: 5, position: "TW",
+        games: 3, starts: 3, wins: 1, losses: 2, overtimeLosses: 0,
+        shutouts: 0, saves: 42, shotsAgainst: 53, goalsAgainst: 11,
+        savePercentage: 0.792, goalsAgainstAverage: 3.67,
     },
 ];
 
 /* ========================================================= */
 /* SPIELPLAN 2026/27                                          */
-/* Nach den Franchise-Modus-Kalender-Screenshots aktualisiert */
-/* Ergebnisse aus Sicht von Ontario YoungArmy eingetragen.    */
-/* homeScore / awayScore bleiben immer Heimteam : Auswärtsteam */
+/* Bestehende Termine und Ergebnisse unverändert übernommen. */
+/* homeScore / awayScore = Heimteam : Auswärtsteam             */
 /* ========================================================= */
 
-const schedule: [
-    string,
-    string,
-    string,
-    number | null,
-    number | null,
-    boolean?
-][] = [
+const schedule: [string, string, string, number | null, number | null, boolean?][] = [
     // OKTOBER 2026
-    // [Datum, Heimteam, Auswärtsteam, Heimtore, Auswärtstore, Overtime]
     ["02.10.2026", "Providence Bruins", TEAM_NAME, 3, 0, false],
     ["04.10.2026", "Hartford Wolf Pack", TEAM_NAME, 1, 3, false],
     ["08.10.2026", TEAM_NAME, "Belleville Senators", 4, 3, false],
-    ["10.10.2026", TEAM_NAME, "Hershey Bears", null, null, false],
+    ["10.10.2026", TEAM_NAME, "Hershey Bears", 4, 6, false],
     ["26.10.2026", TEAM_NAME, "Henderson Silver Knights", null, null, false],
     ["27.10.2026", TEAM_NAME, "Providence Bruins", null, null, false],
 
