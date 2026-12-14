@@ -80,19 +80,25 @@ export const degTeam = {
 };
 
 
-/* ============================================ */
-/* NEXT MATCH                                  */
-/* ============================================ */
+
+/* ============================================
+ * NEXT MATCH
+ * ============================================ */
 
 export const upcomingMatch: UpcomingMatch = {
-    date: "TBD",
+    date: "Mittwoch, 16. Dezember 2026 ab 20.50 Uhr",
 
-    league: "ECL PRO - WINTER SEASON 3. Spieltag",
+    league: "ECL PRO - WINTER SEASON 3. & 4. Spieltag",
 
-    // Erstes Spiel: GCL 13 – Spieltag 8
-    opponent: "TBD",
-    opponentLogo: "/images/esport/logos/eclpro.png",
+    // Gegner 1
+    opponent: "HC Kasapallo",
+    opponentLogo: "/images/esport/ecl27-winter/hc-kasapallo.png",
+
+    // Gegner 2
+    opponent2: "Cityboys",
+    opponentLogo2: "/images/esport/ecl27-winter/cityboys.png",
 };
+
 
 
 /* ============================================ */

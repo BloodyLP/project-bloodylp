@@ -33,10 +33,10 @@ const projects = [
         number: "03",
         type: "ADVENTURE • CLASSIC",
         title: "THE LEGEND OF ZELDA",
-        highlight: "OCARINA OF TIME",
+        highlight: "LINKS AWAKENING",
         description:
-            "Ein zeitloses Abenteuer kehrt zurück: Hyrule, Link und eine Reise durch zwei Zeitalter. Ein Klassiker neu interpretiert für die Nintendo Switch 2.",
-        image: "/content-creator/images/zelda.jpg",
+            "In The Legend of Zelda: Link’s Awakening strandet Link nach einem Schiffbruch auf der geheimnisvollen Insel Cocolint und muss den schlafenden Windfisch aufwecken, um wieder nach Hause zu kommen",
+        image: "/content-creator/images/zelda_links_awakening.png",
         icon: Shield,
         featured: false,
     },

@@ -4,16 +4,16 @@ export const nextCommentary = {
   league: "DEL2",
   matchday: "25. Spieltag",
 
-  date: "13.12.2026",
-  time: "18:30 Uhr",
+  date: "05.01.2027",
+  time: "19:10 Uhr",
 
-  role: "Kommentator",
+  role: "Moderator",
 
   homeTeam: "EHC Freiburg",
-  awayTeam: "Eispiraten Crimmitschau",
+  awayTeam: "Starbulls Rosenheim",
 
   homeLogo: "/teams/del2/ehc_freiburg.png",
-  awayLogo: "/teams/del2/eispiraten_crimmitschau.png",
+  awayLogo: "/teams/del2/starbulls_rosenheim.png",
 
-  streamUrl: "https://sporteurope.tv/ehc-freiburg/ehc-freiburg-vs-eispiraten-crimmitschau",
+  streamUrl: "https://sporteurope.tv/ehc-freiburg/ehc-freiburg-vs-starbulls-rosenheim-0",
 };
