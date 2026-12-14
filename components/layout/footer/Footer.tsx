@@ -296,7 +296,7 @@ export default function Footer() {
                                         text-white
                                     "
                                 >
-                                    November 2026
+                                    Dezember 2026
                                 </p>
                             </div>
                         </div>
