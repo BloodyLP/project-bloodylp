@@ -43,188 +43,20 @@ import styles from "./page.module.css";
 
 
 const pennyDelStandings = [
-    {
-        rank: 1,
-        team: "Kölner Haie",
-        games: 18,
-        points: 37,
-        wins: 11,
-        losses: 5,
-        otWins: 2,
-        otLosses: 0,
-        percentage: "68,5 %",
-        goalsFor: 72,
-        goalsAgainst: 47,
-    },
-    {
-        rank: 2,
-        team: "Fischtown Pinguins Bremerhaven",
-        games: 17,
-        points: 32,
-        wins: 9,
-        losses: 5,
-        otWins: 2,
-        otLosses: 1,
-        percentage: "62,7 %",
-        goalsFor: 52,
-        goalsAgainst: 45,
-    },
-    {
-        rank: 3,
-        team: "EHC Red Bull München",
-        games: 17,
-        points: 32,
-        wins: 10,
-        losses: 5,
-        otWins: 0,
-        otLosses: 2,
-        percentage: "62,7 %",
-        goalsFor: 59,
-        goalsAgainst: 42,
-    },
-    {
-        rank: 4,
-        team: "Nürnberg Ice Tigers",
-        games: 18,
-        points: 31,
-        wins: 10,
-        losses: 7,
-        otWins: 0,
-        otLosses: 1,
-        percentage: "57,4 %",
-        goalsFor: 55,
-        goalsAgainst: 51,
-    },
-    {
-        rank: 5,
-        team: "Krefeld Pinguine",
-        games: 18,
-        points: 28,
-        wins: 6,
-        losses: 7,
-        otWins: 5,
-        otLosses: 0,
-        percentage: "51,9 %",
-        goalsFor: 42,
-        goalsAgainst: 47,
-    },
-    {
-        rank: 6,
-        team: "Löwen Frankfurt",
-        games: 17,
-        points: 27,
-        wins: 8,
-        losses: 7,
-        otWins: 1,
-        otLosses: 1,
-        percentage: "52,9 %",
-        goalsFor: 60,
-        goalsAgainst: 49,
-    },
-    {
-        rank: 7,
-        team: "Adler Mannheim",
-        games: 18,
-        points: 27,
-        wins: 8,
-        losses: 8,
-        otWins: 1,
-        otLosses: 1,
-        percentage: "50,0 %",
-        goalsFor: 49,
-        goalsAgainst: 54,
-    },
-    {
-        rank: 8,
-        team: "Eisbären Berlin",
-        games: 17,
-        points: 26,
-        wins: 6,
-        losses: 6,
-        otWins: 3,
-        otLosses: 2,
-        percentage: "51,0 %",
-        goalsFor: 47,
-        goalsAgainst: 36,
-    },
-    {
-        rank: 9,
-        team: "Schwenninger Wild Wings",
-        games: 19,
-        points: 26,
-        wins: 7,
-        losses: 9,
-        otWins: 2,
-        otLosses: 1,
-        percentage: "45,6 %",
-        goalsFor: 51,
-        goalsAgainst: 63,
-    },
-    {
-        rank: 10,
-        team: "Augsburger Panther",
-        games: 17,
-        points: 25,
-        wins: 6,
-        losses: 7,
-        otWins: 3,
-        otLosses: 1,
-        percentage: "49,0 %",
-        goalsFor: 47,
-        goalsAgainst: 60,
-    },
-    {
-        rank: 11,
-        team: "Grizzlys Wolfsburg",
-        games: 18,
-        points: 22,
-        wins: 5,
-        losses: 7,
-        otWins: 1,
-        otLosses: 5,
-        percentage: "40,7 %",
-        goalsFor: 42,
-        goalsAgainst: 54,
-    },
-    {
-        rank: 12,
-        team: "Straubing Tigers",
-        games: 17,
-        points: 21,
-        wins: 6,
-        losses: 8,
-        otWins: 0,
-        otLosses: 3,
-        percentage: "41,2 %",
-        goalsFor: 43,
-        goalsAgainst: 49,
-    },
-    {
-        rank: 13,
-        team: "ERC Ingolstadt",
-        games: 18,
-        points: 21,
-        wins: 6,
-        losses: 10,
-        otWins: 1,
-        otLosses: 1,
-        percentage: "38,9 %",
-        goalsFor: 53,
-        goalsAgainst: 60,
-    },
-    {
-        rank: 14,
-        team: "Iserlohn Roosters",
-        games: 17,
-        points: 14,
-        wins: 4,
-        losses: 11,
-        otWins: 0,
-        otLosses: 2,
-        percentage: "27,5 %",
-        goalsFor: 38,
-        goalsAgainst: 53,
-    },
+    { rank: 1, team: "Kölner Haie", games: 24, points: 50, wins: 15, losses: 6, otWins: 2, otLosses: 1, percentage: "69,4 %", goalsFor: 92, goalsForPerGame: "3,83", goalsAgainst: 60, goalsAgainstPerGame: "2,50" },
+    { rank: 2, team: "EHC Red Bull München", games: 23, points: 41, wins: 12, losses: 7, otWins: 1, otLosses: 3, percentage: "59,4 %", goalsFor: 71, goalsForPerGame: "3,09", goalsAgainst: 54, goalsAgainstPerGame: "2,35" },
+    { rank: 3, team: "Krefeld Pinguine", games: 24, points: 41, wins: 9, losses: 8, otWins: 7, otLosses: 0, percentage: "56,9 %", goalsFor: 64, goalsForPerGame: "2,67", goalsAgainst: 60, goalsAgainstPerGame: "2,50" },
+    { rank: 4, team: "Fischtown Pinguins Bremerhaven", games: 23, points: 40, wins: 11, losses: 8, otWins: 3, otLosses: 1, percentage: "58,0 %", goalsFor: 69, goalsForPerGame: "3,00", goalsAgainst: 60, goalsAgainstPerGame: "2,61" },
+    { rank: 5, team: "Löwen Frankfurt", games: 23, points: 36, wins: 10, losses: 9, otWins: 2, otLosses: 2, percentage: "52,2 %", goalsFor: 73, goalsForPerGame: "3,17", goalsAgainst: 63, goalsAgainstPerGame: "2,74" },
+    { rank: 6, team: "Schwenninger Wild Wings", games: 25, points: 36, wins: 10, losses: 11, otWins: 2, otLosses: 2, percentage: "48,0 %", goalsFor: 64, goalsForPerGame: "2,56", goalsAgainst: 79, goalsAgainstPerGame: "3,16" },
+    { rank: 7, team: "Eisbären Berlin", games: 23, points: 35, wins: 9, losses: 9, otWins: 3, otLosses: 2, percentage: "50,7 %", goalsFor: 66, goalsForPerGame: "2,87", goalsAgainst: 55, goalsAgainstPerGame: "2,39" },
+    { rank: 8, team: "Nürnberg Ice Tigers", games: 24, points: 35, wins: 11, losses: 11, otWins: 0, otLosses: 2, percentage: "48,6 %", goalsFor: 66, goalsForPerGame: "2,75", goalsAgainst: 67, goalsAgainstPerGame: "2,79" },
+    { rank: 9, team: "Adler Mannheim", games: 24, points: 34, wins: 9, losses: 10, otWins: 2, otLosses: 3, percentage: "47,2 %", goalsFor: 61, goalsForPerGame: "2,54", goalsAgainst: 71, goalsAgainstPerGame: "2,96" },
+    { rank: 10, team: "Augsburger Panther", games: 23, points: 33, wins: 8, losses: 10, otWins: 4, otLosses: 1, percentage: "47,8 %", goalsFor: 69, goalsForPerGame: "3,00", goalsAgainst: 81, goalsAgainstPerGame: "3,52" },
+    { rank: 11, team: "ERC Ingolstadt", games: 24, points: 33, wins: 9, losses: 11, otWins: 2, otLosses: 2, percentage: "45,8 %", goalsFor: 70, goalsForPerGame: "2,92", goalsAgainst: 74, goalsAgainstPerGame: "3,08" },
+    { rank: 12, team: "Grizzlys Wolfsburg", games: 24, points: 32, wins: 8, losses: 9, otWins: 1, otLosses: 6, percentage: "44,4 %", goalsFor: 60, goalsForPerGame: "2,50", goalsAgainst: 71, goalsAgainstPerGame: "2,96" },
+    { rank: 13, team: "Straubing Tigers", games: 23, points: 27, wins: 8, losses: 12, otWins: 0, otLosses: 3, percentage: "39,1 %", goalsFor: 61, goalsForPerGame: "2,65", goalsAgainst: 73, goalsAgainstPerGame: "3,17" },
+    { rank: 14, team: "Iserlohn Roosters", games: 23, points: 22, wins: 6, losses: 14, otWins: 1, otLosses: 2, percentage: "31,9 %", goalsFor: 49, goalsForPerGame: "2,13", goalsAgainst: 67, goalsAgainstPerGame: "2,91" },
 ];
 
 
@@ -663,6 +495,79 @@ const krefeldGames = [
 
 export default function NHL27Page() {
     const [activeProject, setActiveProject] = useState<"be-a-pro" | "pennydel" | "bloodyarmy" | "youngarmy">("be-a-pro");
+    const [skaterSort, setSkaterSort] = useState<{ key: string; direction: "asc" | "desc" }>({
+        key: "points",
+        direction: "desc",
+    });
+    const [goalieSort, setGoalieSort] = useState<{ key: string; direction: "asc" | "desc" }>({
+        key: "wins",
+        direction: "desc",
+    });
+
+    const sortStatRows = <T extends object>(
+        rows: T[],
+        sort: { key: string; direction: "asc" | "desc" },
+    ): T[] => {
+        return [...rows].sort((a, b) => {
+            const aValue = (a as Record<string, unknown>)[sort.key];
+            const bValue = (b as Record<string, unknown>)[sort.key];
+
+            const toComparable = (value: unknown): number | string => {
+                if (typeof value === "number") return value;
+                if (typeof value === "string") {
+                    const normalized = value.trim().replace(/\s|%/g, "").replace(",", ".");
+                    if (normalized !== "" && /^-?\d+(\.\d+)?$/.test(normalized)) {
+                        return Number(normalized);
+                    }
+                    return value.toLocaleLowerCase("de-DE");
+                }
+                return "";
+            };
+
+            const left = toComparable(aValue);
+            const right = toComparable(bValue);
+            let comparison = 0;
+
+            if (typeof left === "number" && typeof right === "number") {
+                comparison = left - right;
+            } else {
+                comparison = String(left).localeCompare(String(right), "de-DE");
+            }
+
+            return sort.direction === "asc" ? comparison : -comparison;
+        });
+    };
+
+    const toggleStatSort = (
+        key: string,
+        current: { key: string; direction: "asc" | "desc" },
+        setSort: (value: { key: string; direction: "asc" | "desc" }) => void,
+    ) => {
+        setSort({
+            key,
+            direction: current.key === key && current.direction === "desc" ? "asc" : "desc",
+        });
+    };
+
+    const sortHeading = (
+        label: string,
+        key: string,
+        current: { key: string; direction: "asc" | "desc" },
+        setSort: (value: { key: string; direction: "asc" | "desc" }) => void,
+    ) => (
+        <button
+            type="button"
+            className={styles.statSortButton}
+            onClick={() => toggleStatSort(key, current, setSort)}
+            aria-label={`${label} sortieren`}
+            aria-pressed={current.key === key}
+        >
+            {label}
+            <span className={current.key === key ? styles.statSortActive : styles.statSortIcon}>
+                {current.key === key ? (current.direction === "desc" ? "▼" : "▲") : "↕"}
+            </span>
+        </button>
+    );
 
     return (
         <main className={styles.page}>
@@ -1537,7 +1442,7 @@ className={`${styles.projectTab} ${styles.youngArmyTab} ${activeProject === "you
                         <div className={styles.standingsScroller}>
                             <table className={styles.standingsTable}>
                                 <thead>
-                                    <tr><th>Pl.</th><th>Team</th><th>SP</th><th>PKT</th><th>S</th><th>N</th><th>OTS</th><th>OTN</th><th>P %</th><th>T</th><th>GT</th><th>Diff.</th></tr>
+                                    <tr><th>Platz</th><th>Teams</th><th>SP</th><th>PKT</th><th>S</th><th>N</th><th>OTS</th><th>OTN</th><th>P %</th><th>T</th><th>T/SP</th><th>GT</th><th>GT/SP</th></tr>
                                 </thead>
                                 <tbody>
                                     {pennyDelStandings.map((team) => {
@@ -1556,7 +1461,7 @@ className={`${styles.projectTab} ${styles.youngArmyTab} ${activeProject === "you
                                                 <td className={styles.standingsTeamCell}>
                                                     <span>{team.team}</span>
                                                 </td>
-                                                <td>{team.games}</td><td className={styles.standingsPoints}>{team.points}</td><td>{team.wins}</td><td>{team.losses}</td><td>{team.otWins}</td><td>{team.otLosses}</td><td>{team.percentage}</td><td>{team.goalsFor}</td><td>{team.goalsAgainst}</td><td>{team.goalsFor - team.goalsAgainst > 0 ? "+" : ""}{team.goalsFor - team.goalsAgainst}</td>
+                                                <td>{team.games}</td><td className={styles.standingsPoints}>{team.points}</td><td>{team.wins}</td><td>{team.losses}</td><td>{team.otWins}</td><td>{team.otLosses}</td><td>{team.percentage}</td><td>{team.goalsFor}</td><td>{team.goalsForPerGame}</td><td>{team.goalsAgainst}</td><td>{team.goalsAgainstPerGame}</td>
                                             </tr>
                                         );
                                     })}
@@ -1595,6 +1500,7 @@ className={`${styles.projectTab} ${styles.youngArmyTab} ${activeProject === "you
         <div>
             <span className={styles.tableEyebrow}>SAISONÜBERSICHT</span>
             <h3>Scorerliste</h3>
+            <p className={styles.statSortHint}>Spaltenüberschrift anklicken, um die Liste zu sortieren · Standard: Punkte</p>
         </div>
     </div>
 
@@ -1602,48 +1508,41 @@ className={`${styles.projectTab} ${styles.youngArmyTab} ${activeProject === "you
         <table className={styles.standingsTable}>
             <thead>
                 <tr>
-                    <th>Pos.</th>
-                    <th>Spieler</th>
-                    <th>SP</th>
-                    <th>T</th>
-                    <th>A</th>
-                    <th>P</th>
-                    <th>+/-</th>
-                    <th>STM</th>
-                    <th>S</th>
-                    <th>S %</th>
-                    <th>SGT</th>
-                    <th>PPT</th>
-                    <th>PPP</th>
+                    <th>{sortHeading("Pos.", "position", skaterSort, setSkaterSort)}</th>
+                    <th>{sortHeading("Spieler", "name", skaterSort, setSkaterSort)}</th>
+                    <th>{sortHeading("SP", "games", skaterSort, setSkaterSort)}</th>
+                    <th>{sortHeading("T", "goals", skaterSort, setSkaterSort)}</th>
+                    <th>{sortHeading("A", "assists", skaterSort, setSkaterSort)}</th>
+                    <th>{sortHeading("P", "points", skaterSort, setSkaterSort)}</th>
+                    <th>{sortHeading("+/-", "plusMinus", skaterSort, setSkaterSort)}</th>
+                    <th>{sortHeading("STM", "pim", skaterSort, setSkaterSort)}</th>
+                    <th>{sortHeading("S", "shots", skaterSort, setSkaterSort)}</th>
+                    <th>{sortHeading("S %", "shootingPercentage", skaterSort, setSkaterSort)}</th>
+                    <th>{sortHeading("SGT", "hits", skaterSort, setSkaterSort)}</th>
+                    <th>{sortHeading("PPT", "powerPlayGoals", skaterSort, setSkaterSort)}</th>
+                    <th>{sortHeading("PPP", "powerPlayPoints", skaterSort, setSkaterSort)}</th>
                 </tr>
             </thead>
             <tbody>
-                {[...krefeldSkaterStats]
-                    .sort((a, b) => b.points - a.points || b.goals - a.goals)
-                    .map((player) => (
-                        <tr key={player.name}>
-                            <td>{player.position}</td>
-                            <td className={styles.standingsTeamCell}>
-                                <span>{player.name}</span>
-                            </td>
-                            <td>{player.games}</td>
-                            <td>{player.goals}</td>
-                            <td>{player.assists}</td>
-                            <td className={styles.standingsPoints}>
-                                {player.points}
-                            </td>
-                            <td>
-                                {player.plusMinus > 0 ? "+" : ""}
-                                {player.plusMinus}
-                            </td>
-                            <td>{player.pim}</td>
-                            <td>{player.shots}</td>
-                            <td>{player.shootingPercentage}</td>
-                            <td>{player.hits}</td>
-                            <td>{player.powerPlayGoals}</td>
-                            <td>{player.powerPlayPoints}</td>
-                        </tr>
-                    ))}
+                {sortStatRows(krefeldSkaterStats, skaterSort).map((player) => (
+                    <tr key={player.name}>
+                        <td>{player.position}</td>
+                        <td className={styles.standingsTeamCell}>
+                            <span>{player.name}</span>
+                        </td>
+                        <td>{player.games}</td>
+                        <td>{player.goals}</td>
+                        <td>{player.assists}</td>
+                        <td className={styles.standingsPoints}>{player.points}</td>
+                        <td>{player.plusMinus > 0 ? "+" : ""}{player.plusMinus}</td>
+                        <td>{player.pim}</td>
+                        <td>{player.shots}</td>
+                        <td>{player.shootingPercentage}</td>
+                        <td>{player.hits}</td>
+                        <td>{player.powerPlayGoals}</td>
+                        <td>{player.powerPlayPoints}</td>
+                    </tr>
+                ))}
             </tbody>
         </table>
     </div>
@@ -1660,6 +1559,7 @@ className={`${styles.projectTab} ${styles.youngArmyTab} ${activeProject === "you
         <div>
             <span className={styles.tableEyebrow}>SAISONÜBERSICHT</span>
             <h3>Torhüterstatistiken</h3>
+            <p className={styles.statSortHint}>Spaltenüberschrift anklicken, um die Liste zu sortieren · Standard: Siege</p>
         </div>
     </div>
 
@@ -1668,25 +1568,23 @@ className={`${styles.projectTab} ${styles.youngArmyTab} ${activeProject === "you
             <thead>
                 <tr>
                     <th>Pos.</th>
-                    <th>Goalie</th>
-                    <th>SP</th>
-                    <th>S</th>
-                    <th>N</th>
-                    <th>OTN</th>
-                    <th>SO</th>
-                    <th>FQ</th>
-                    <th>GGS</th>
-                    <th>Schüsse</th>
-                    <th>GT</th>
+                    <th>{sortHeading("Goalie", "name", goalieSort, setGoalieSort)}</th>
+                    <th>{sortHeading("SP", "games", goalieSort, setGoalieSort)}</th>
+                    <th>{sortHeading("S", "wins", goalieSort, setGoalieSort)}</th>
+                    <th>{sortHeading("N", "losses", goalieSort, setGoalieSort)}</th>
+                    <th>{sortHeading("OTN", "otLosses", goalieSort, setGoalieSort)}</th>
+                    <th>{sortHeading("SO", "shutouts", goalieSort, setGoalieSort)}</th>
+                    <th>{sortHeading("FQ", "savePercentage", goalieSort, setGoalieSort)}</th>
+                    <th>{sortHeading("GGS", "goalsAgainstAverage", goalieSort, setGoalieSort)}</th>
+                    <th>{sortHeading("Schüsse", "shotsAgainst", goalieSort, setGoalieSort)}</th>
+                    <th>{sortHeading("GT", "goalsAgainst", goalieSort, setGoalieSort)}</th>
                 </tr>
             </thead>
             <tbody>
-                {krefeldGoalieStats.map((goalie) => (
+                {sortStatRows(krefeldGoalieStats, goalieSort).map((goalie) => (
                     <tr key={goalie.name}>
                         <td>G</td>
-                        <td className={styles.standingsTeamCell}>
-                            <span>{goalie.name}</span>
-                        </td>
+                        <td className={styles.standingsTeamCell}><span>{goalie.name}</span></td>
                         <td>{goalie.games}</td>
                         <td>{goalie.wins}</td>
                         <td>{goalie.losses}</td>
@@ -1702,7 +1600,6 @@ className={`${styles.projectTab} ${styles.youngArmyTab} ${activeProject === "you
         </table>
     </div>
 </div>
-
 
                     <div className={styles.subHeader}>
                         <span>SPIELTAGE</span>

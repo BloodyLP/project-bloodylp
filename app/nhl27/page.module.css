@@ -3476,3 +3476,71 @@
         inset 0 0 35px rgba(200, 16, 46, 0.018);
 }
 
+
+
+/* ============================================================= */
+/* NHL 27 • SORTIERBARE SPIELERSTATISTIKEN */
+/* ============================================================= */
+
+.statSortButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 7px;
+    width: 100%;
+    padding: 2px 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-weight: inherit;
+    letter-spacing: inherit;
+    text-transform: inherit;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color 0.18s ease;
+}
+
+.statSortButton:hover,
+.statSortButton:focus-visible {
+    color: var(--lime);
+    outline: none;
+}
+
+.statSortButton:focus-visible {
+    border-radius: 4px;
+    box-shadow: 0 0 0 2px rgba(163, 230, 53, 0.45);
+}
+
+.statSortIcon,
+.statSortActive {
+    display: inline-block;
+    min-width: 10px;
+    font-size: 0.62em;
+}
+
+.statSortIcon {
+    color: rgba(255, 255, 255, 0.28);
+}
+
+.statSortActive {
+    color: var(--lime);
+}
+
+.statSortHint {
+    margin: 8px 0 0;
+    color: rgba(255, 255, 255, 0.42);
+    font-size: 0.72rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+    .statSortButton {
+        gap: 4px;
+        font-size: 0.9em;
+    }
+
+    .statSortHint {
+        max-width: 100%;
+    }
+}
