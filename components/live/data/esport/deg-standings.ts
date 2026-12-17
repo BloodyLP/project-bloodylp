@@ -94,114 +94,120 @@ const logoPath = "/images/esport/ecl27-winter/";
 
 export const degStandings: DegStanding[] = [
 
-    // 1. Mystery HC
+    // 1. VALOR
     createTeam(
         1,
-        "Mystery HC",
-        `${logoPath}mystery-hc2.png`,
-        {
-            gamesPlayed: 8,
-            wins: 6,
-            losses: 2,
-            goalsFor: 27,
-            goalsAgainst: 11,
-            points: 18,
-            powerplayPercentage: null,
-            penaltyKillPercentage: 77.78,
-            pim: 18,
-            shots: 131,
-            faceoffPercentage: 46.15,
-            hits: 56,
-            last10: "6-2-0",
-        }
-    ),
-
-    // 2. VALOR
-    createTeam(
-        2,
         "VALOR",
         `${logoPath}valor.png`,
         {
-            gamesPlayed: 7,
-            wins: 6,
-            losses: 1,
-            goalsFor: 20,
-            goalsAgainst: 9,
-            points: 18,
-            powerplayPercentage: 50,
-            penaltyKillPercentage: 100,
-            pim: 4,
-            shots: 77,
-            faceoffPercentage: 55.41,
-            hits: 33,
-            last10: "6-1-0",
-        }
-    ),
-
-    // 3. Deadly Phantoms
-    createTeam(
-        3,
-        "Deadly Phantoms",
-        `${logoPath}deadly-phantoms.png`,
-        {
-            gamesPlayed: 6,
-            wins: 4,
+            gamesPlayed: 10,
+            wins: 7,
+            overtimeWins: 1,
             overtimeLosses: 1,
             losses: 1,
-            goalsFor: 16,
-            goalsAgainst: 13,
-            points: 13,
-            powerplayPercentage: 28.57,
-            penaltyKillPercentage: 87.5,
-            pim: 16,
-            shots: 73,
-            faceoffPercentage: 50,
-            hits: 44,
-            last10: "4-1-1",
+            goalsFor: 29,
+            goalsAgainst: 16,
+            points: 24,
+            powerplayPercentage: 33.33,
+            penaltyKillPercentage: 100,
+            pim: 8,
+            shots: 126,
+            faceoffPercentage: 51.14,
+            hits: 47,
+            last10: "8-1-1",
         }
     ),
 
-    // 4. Wida
+    // 2. Wida
     createTeam(
-        4,
+        2,
         "Wida",
         `${logoPath}wida.png`,
         {
-            gamesPlayed: 6,
-            wins: 3,
+            gamesPlayed: 10,
+            wins: 7,
             overtimeWins: 1,
             losses: 2,
-            goalsFor: 24,
-            goalsAgainst: 14,
-            points: 11,
-            powerplayPercentage: 33.33,
-            penaltyKillPercentage: 66.67,
-            pim: 6,
-            shots: 106,
-            faceoffPercentage: 59.6,
-            hits: 21,
-            last10: "4-2-0",
+            goalsFor: 49,
+            goalsAgainst: 22,
+            points: 23,
+            powerplayPercentage: 37.5,
+            penaltyKillPercentage: 87.5,
+            pim: 16,
+            shots: 178,
+            faceoffPercentage: 52.63,
+            hits: 38,
+            last10: "8-2-0",
         }
     ),
 
-    // 5. PENTA
+    // 3. Mystery HC
+    createTeam(
+        3,
+        "Mystery HC",
+        `${logoPath}mystery-hc2.png`,
+        {
+            gamesPlayed: 10,
+            wins: 7,
+            overtimeWins: 1,
+            losses: 2,
+            goalsFor: 35,
+            goalsAgainst: 16,
+            points: 23,
+            powerplayPercentage: null,
+            penaltyKillPercentage: 66.67,
+            pim: 24,
+            shots: 160,
+            faceoffPercentage: 44.7,
+            hits: 62,
+            last10: "8-2-0",
+        }
+    ),
+
+    // 4. Deadly Phantoms
+    createTeam(
+        4,
+        "Deadly Phantoms",
+        `${logoPath}deadly-phantoms.png`,
+        {
+            gamesPlayed: 10,
+            wins: 6,
+            overtimeLosses: 2,
+            losses: 2,
+            goalsFor: 24,
+            goalsAgainst: 22,
+            points: 20,
+            powerplayPercentage: 18.18,
+            penaltyKillPercentage: 88.89,
+            pim: 18,
+            shots: 143,
+            faceoffPercentage: 48.74,
+            hits: 92,
+            last10: "6-2-2",
+        }
+    ),
+
+    // 5. Unique
     createTeam(
         5,
-        "PENTA",
-        `${logoPath}penta.png`,
+        "Unique",
+        `${logoPath}unique.png`,
         {
-            gamesPlayed: 2,
-            wins: 2,
-            goalsFor: 11,
-            goalsAgainst: 9,
-            points: 6,
-            powerplayPercentage: 40,
-            penaltyKillPercentage: null,
-            pim: 0,
-            shots: 26,
-            faceoffPercentage: 52.17,
-            hits: 17,
-            last10: "2-0-0",
+            gamesPlayed: 12,
+            wins: 4,
+            overtimeWins: 1,
+            overtimeLosses: 2,
+            losses: 5,
+            goalsFor: 33,
+            goalsAgainst: 36,
+            points: 16,
+            powerplayPercentage: 22.22,
+            penaltyKillPercentage: 87.5,
+            pim: 16,
+            shots: 187,
+            faceoffPercentage: 46.25,
+            hits: 115,
+            last10: "5-3-2",
         }
     ),
 
@@ -211,107 +217,109 @@ export const degStandings: DegStanding[] = [
         "HK Poprad Esports",
         `${logoPath}hk-poprad-esports.png`,
         {
-            gamesPlayed: 4,
-            wins: 2,
-            losses: 2,
-            goalsFor: 18,
-            goalsAgainst: 17,
-            points: 6,
-            powerplayPercentage: 33.33,
-            penaltyKillPercentage: 100,
-            pim: 6,
-            shots: 66,
-            faceoffPercentage: 66.99,
-            hits: 25,
-            last10: "2-2-0",
+            gamesPlayed: 16,
+            wins: 5,
+            overtimeLosses: 1,
+            losses: 10,
+            goalsFor: 48,
+            goalsAgainst: 64,
+            points: 16,
+            powerplayPercentage: 17.65,
+            penaltyKillPercentage: 81.25,
+            pim: 32,
+            shots: 219,
+            faceoffPercentage: 60.78,
+            hits: 104,
+            last10: "3-6-1",
         }
     ),
 
-    // 7. Bladerunners HC
+    // 7. Cityboys
     createTeam(
         7,
-        "Bladerunners HC",
-        `${logoPath}bladerunners-hc.png`,
-        {
-            gamesPlayed: 4,
-            wins: 2,
-            losses: 2,
-            goalsFor: 12,
-            goalsAgainst: 18,
-            points: 6,
-            powerplayPercentage: 66.67,
-            penaltyKillPercentage: 77.78,
-            pim: 18,
-            shots: 41,
-            faceoffPercentage: 36.36,
-            hits: 37,
-            last10: "2-2-0",
-        }
-    ),
-
-    // 8. Cityboys
-    createTeam(
-        8,
         "Cityboys",
         `${logoPath}cityboys.png`,
         {
-            gamesPlayed: 2,
-            wins: 1,
-            overtimeLosses: 1,
-            goalsFor: 5,
-            goalsAgainst: 4,
-            points: 4,
-            powerplayPercentage: null,
-            penaltyKillPercentage: 100,
-            pim: 6,
-            shots: 15,
-            faceoffPercentage: 63.33,
-            hits: 8,
-            last10: "1-0-1",
+            gamesPlayed: 8,
+            wins: 4,
+            overtimeLosses: 2,
+            losses: 2,
+            goalsFor: 27,
+            goalsAgainst: 28,
+            points: 14,
+            powerplayPercentage: 16.67,
+            penaltyKillPercentage: 80,
+            pim: 20,
+            shots: 86,
+            faceoffPercentage: 51.57,
+            hits: 42,
+            last10: "4-2-2",
         }
     ),
 
-    // 9. Unique
+    // 8. PENTA
     createTeam(
-        9,
-        "Unique",
-        `${logoPath}unique.png`,
+        8,
+        "PENTA",
+        `${logoPath}penta.png`,
         {
             gamesPlayed: 4,
-            wins: 1,
-            losses: 3,
-            goalsFor: 11,
-            goalsAgainst: 14,
-            points: 3,
-            powerplayPercentage: null,
-            penaltyKillPercentage: 66.67,
-            pim: 6,
-            shots: 47,
-            faceoffPercentage: 42.68,
-            hits: 40,
-            last10: "1-3-0",
+            wins: 4,
+            goalsFor: 18,
+            goalsAgainst: 12,
+            points: 12,
+            powerplayPercentage: 42.86,
+            penaltyKillPercentage: null,
+            pim: 2,
+            shots: 53,
+            faceoffPercentage: 50.56,
+            hits: 24,
+            last10: "4-0-0",
         }
     ),
 
-    // 10. HC Kasapallo
+    // 9. HC Kasapallo
     createTeam(
-        10,
+        9,
         "HC Kasapallo",
         `${logoPath}hc-kasapallo.png`,
         {
-            gamesPlayed: 2,
-            wins: 1,
+            gamesPlayed: 4,
+            wins: 2,
+            overtimeLosses: 1,
             losses: 1,
-            goalsFor: 11,
-            goalsAgainst: 15,
-            points: 3,
-            powerplayPercentage: null,
+            goalsFor: 18,
+            goalsAgainst: 22,
+            points: 7,
+            powerplayPercentage: 25,
             penaltyKillPercentage: 75,
             pim: 8,
-            shots: 26,
-            faceoffPercentage: 30.19,
-            hits: 26,
-            last10: "1-1-0",
+            shots: 49,
+            faceoffPercentage: 45.74,
+            hits: 41,
+            last10: "2-1-1",
+        }
+    ),
+
+    // 10. Bladerunners HC
+    createTeam(
+        10,
+        "Bladerunners HC",
+        `${logoPath}bladerunners-hc.png`,
+        {
+            gamesPlayed: 6,
+            wins: 2,
+            losses: 4,
+            goalsFor: 15,
+            goalsAgainst: 25,
+            points: 6,
+            powerplayPercentage: 75,
+            penaltyKillPercentage: 72.73,
+            pim: 22,
+            shots: 69,
+            faceoffPercentage: 40.52,
+            hits: 56,
+            last10: "2-4-0",
         }
     ),
 
@@ -321,25 +329,94 @@ export const degStandings: DegStanding[] = [
         "Almost Famous",
         `${logoPath}almost-famous.png`,
         {
-            gamesPlayed: 5,
+            gamesPlayed: 6,
             wins: 1,
+            overtimeWins: 1,
             losses: 4,
-            goalsFor: 7,
-            goalsAgainst: 15,
-            points: 3,
+            goalsFor: 10,
+            goalsAgainst: 17,
+            points: 5,
             powerplayPercentage: null,
-            penaltyKillPercentage: 66.67,
-            pim: 12,
-            shots: 53,
-            faceoffPercentage: 50,
-            hits: 26,
-            last10: "1-4-0",
+            penaltyKillPercentage: 80,
+            pim: 20,
+            shots: 68,
+            faceoffPercentage: 52.35,
+            hits: 27,
+            last10: "2-4-0",
         }
     ),
 
-    // 12. Traitors
+    // 12. Puck Over Glass
     createTeam(
         12,
+        "Puck Over Glass",
+        `${logoPath}puck-over-glass.png`,
+        {
+            gamesPlayed: 4,
+            overtimeWins: 2,
+            losses: 2,
+            goalsFor: 4,
+            goalsAgainst: 5,
+            points: 4,
+            powerplayPercentage: null,
+            penaltyKillPercentage: 100,
+            pim: 6,
+            shots: 25,
+            faceoffPercentage: 55.1,
+            hits: 27,
+            last10: "2-2-0",
+        }
+    ),
+
+    // 13. DEG eSports
+    createTeam(
+        13,
+        "DEG eSports",
+        `${logoPath}deg-esports.png`,
+        {
+            gamesPlayed: 8,
+            overtimeWins: 2,
+            losses: 6,
+            goalsFor: 19,
+            goalsAgainst: 27,
+            points: 4,
+            powerplayPercentage: null,
+            penaltyKillPercentage: 54.55,
+            pim: 22,
+            shots: 109,
+            faceoffPercentage: 48.57,
+            hits: 52,
+            last10: "2-6-0",
+        },
+        true
+    ),
+
+    // 14. Refuse Too Lose
+    createTeam(
+        14,
+        "Refuse Too Lose",
+        `${logoPath}refuse-too-lose.png`,
+        {
+            gamesPlayed: 4,
+            wins: 1,
+            overtimeLosses: 1,
+            losses: 2,
+            goalsFor: 9,
+            goalsAgainst: 10,
+            points: 4,
+            powerplayPercentage: null,
+            penaltyKillPercentage: 83.33,
+            pim: 12,
+            shots: 45,
+            faceoffPercentage: 43.42,
+            hits: 27,
+            last10: "1-2-1",
+        }
+    ),
+
+    // 15. Traitors
+    createTeam(
+        15,
         "Traitors",
         `${logoPath}traitors.png`,
         {
@@ -349,7 +426,7 @@ export const degStandings: DegStanding[] = [
             goalsFor: 15,
             goalsAgainst: 23,
             points: 2,
-            powerplayPercentage: null,
+            powerplayPercentage: 25,
             penaltyKillPercentage: 71.43,
             pim: 14,
             shots: 69,
@@ -357,42 +434,6 @@ export const degStandings: DegStanding[] = [
             hits: 22,
             last10: "1-5-0",
         }
-    ),
-
-    // 13. Refuse Too Lose
-    createTeam(
-        13,
-        "Refuse Too Lose",
-        `${logoPath}refuse-too-lose.png`
-    ),
-
-    // 14. Puck Over Glass
-    createTeam(
-        14,
-        "Puck Over Glass",
-        `${logoPath}puck-over-glass.png`
-    ),
-
-    // 15. DEG eSports
-    createTeam(
-        15,
-        "DEG eSports",
-        `${logoPath}deg-esports.png`,
-        {
-            gamesPlayed: 4,
-            losses: 4,
-            goalsFor: 7,
-            goalsAgainst: 14,
-            points: 0,
-            powerplayPercentage: null,
-            penaltyKillPercentage: 42.86,
-            pim: 14,
-            shots: 49,
-            faceoffPercentage: 50.54,
-            hits: 17,
-            last10: "0-4-0",
-        },
-        true
     ),
 
     // 16. Turun Gasellit

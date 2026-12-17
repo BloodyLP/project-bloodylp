@@ -40,13 +40,6 @@ export const liveData = {
     events: [  
 
       {
-        day: "MI",
-        date: "16. DEZ",
-        time: "19:30 Uhr",
-        title: "DEG eSports",
-      },
-
-      {
         day: "DO",
         date: "17. DEZ",
         time: "19:30 Uhr",
@@ -65,6 +58,13 @@ export const liveData = {
         date: "20. DEZ",
         time: "19:30 Uhr",
         title: "NHL 27 - BloodyArmy",
+      },
+
+        {
+        day: "DI",
+        date: "222. DEZ",
+        time: "19:30 Uhr",
+        title: "EA FC 27 - Spielerkarriere",
       },
       
       
