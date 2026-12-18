@@ -40,20 +40,6 @@ export const liveData = {
     events: [  
 
       {
-        day: "DO",
-        date: "17. DEZ",
-        time: "19:30 Uhr",
-        title: "DEG eSports",
-      },
-
-      {
-        day: "FR",
-        date: "18. DEZ",
-        time: "19:30 Uhr",
-        title: "Zelda: Link's Awakening",
-      },
-
-      {
         day: "SO",
         date: "20. DEZ",
         time: "19:30 Uhr",
@@ -62,9 +48,23 @@ export const liveData = {
 
         {
         day: "DI",
-        date: "222. DEZ",
+        date: "22. DEZ",
         time: "19:30 Uhr",
         title: "EA FC 27 - Spielerkarriere",
+      },
+
+      {
+        day: "MI",
+        date: "23. DEZ",
+        time: "19:30 Uhr",
+        title: "WEIHNACHTSSTREAM BIS OPEN END",
+      },
+
+      {
+        day: "FR",
+        date: "25. DEZ",
+        time: "19:30 Uhr",
+        title: "1. WEIHNACHTSFEIERTAGSSTREAM BIS OPEN END",
       },
       
       

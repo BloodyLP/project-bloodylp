@@ -230,7 +230,7 @@ export default function EsportPage() {
                     <article className={styles.statCard}>
 
                         <span className={styles.statValue}>
-                            934
+                            935
                         </span>
 
                         <span className={styles.statLabel}>
@@ -269,7 +269,7 @@ export default function EsportPage() {
                     <article className={styles.statCard}>
 
                         <span className={styles.statValue}>
-                            79
+                            80
                         </span>
 
                         <span className={styles.statLabel}>

@@ -86,13 +86,13 @@ export const degTeam = {
  * ============================================ */
 
 export const upcomingMatch: UpcomingMatch = {
-    date: "Donnerstag, 17. Dezember 2026 ab 20.50 Uhr",
+    date: "TBD",
 
-    league: "ECL PRO - WINTER SEASON 5. Spieltag",
+    league: "ECL PRO - WINTER SEASON 6. Spieltag",
 
     // Gegner 1
-    opponent: "Mystery HC",
-    opponentLogo: "/images/esport/ecl27-winter/mystery-hc2.png",
+    opponent: "TBD",
+    opponentLogo: "/images/esport/logos/eclpro.png",
 };
 
 
@@ -122,6 +122,58 @@ export const degMatches: DegMatch[] = [
     /* ======================================== */
 
     {
+        date: "17. Dezember 2026",
+
+        league: "ECL 27'Winter - PRO - 5. Spieltag",
+
+        opponent: "Mystery HC",
+
+        opponentLogo:
+            "/images/esport/ecl27-winter/mystery-hc2.png",
+
+        degScore: 3,
+
+        opponentScore: 4,
+
+        overtime: true,
+
+        shootout: false,
+
+        home: true,
+    },
+
+
+    /* ======================================== */
+    /* MATCH 02                                  */
+    /* ======================================== */
+
+    {
+        date: "17. Dezember 2026",
+
+        league: "ECL 27'Winter - PRO - 5. Spieltag",
+
+        opponent: "Mystery HC",
+
+        opponentLogo:
+            "/images/esport/ecl27-winter/mystery-hc2.png",
+
+        degScore: 2,
+
+        opponentScore: 3,
+
+        overtime: false,
+
+        shootout: false,
+
+        home: false,
+    },
+
+
+    /* ======================================== */
+    /* MATCH 03                                  */
+    /* ======================================== */
+
+    {
         date: "16. Dezember 2026",
 
         league: "ECL 27'Winter - PRO - 4. Spieltag",
@@ -140,57 +192,5 @@ export const degMatches: DegMatch[] = [
         shootout: false,
 
         home: true,
-    },
-
-
-    /* ======================================== */
-    /* MATCH 02                                  */
-    /* ======================================== */
-
-    {
-        date: "16. Dezember 2026",
-
-        league: "ECL 27'Winter - PRO - 4. Spieltag",
-
-        opponent: "Cityboys",
-
-        opponentLogo:
-            "/images/esport/ecl27-winter/cityboys.png",
-
-        degScore: 2,
-
-        opponentScore: 1,
-
-        overtime: true,
-
-        shootout: false,
-
-        home: false,
-    },
-
-
-    /* ======================================== */
-    /* MATCH 03                                  */
-    /* ======================================== */
-
-    {
-        date: "16. Dezember 2026",
-
-        league: "ECL 27'Winter - PRO - 4. Spieltag",
-
-        opponent: "HC Kasapallo",
-
-        opponentLogo:
-            "/images/esport/ecl27-winter/hc-kasapallo.png",
-
-        degScore: 4,
-
-        opponentScore: 3,
-
-        overtime: true,
-
-        shootout: false,
-
-        home: false,
     },
 ];
