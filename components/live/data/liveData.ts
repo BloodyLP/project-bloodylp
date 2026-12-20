@@ -40,17 +40,17 @@ export const liveData = {
     events: [  
 
       {
-        day: "SO",
-        date: "20. DEZ",
+        day: "MO",
+        date: "21. DEZ",
         time: "19:30 Uhr",
-        title: "NHL 27 - BloodyArmy",
+        title: "SEED oder EA FC 27",
       },
 
         {
         day: "DI",
         date: "22. DEZ",
         time: "19:30 Uhr",
-        title: "EA FC 27 - Spielerkarriere",
+        title: "DEG eSports",
       },
 
       {

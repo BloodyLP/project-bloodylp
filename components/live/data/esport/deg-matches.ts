@@ -86,13 +86,13 @@ export const degTeam = {
  * ============================================ */
 
 export const upcomingMatch: UpcomingMatch = {
-    date: "TBD",
+    date: "Dienstag, 22. Dezember 2026 ab 20.50 Uhr",
 
     league: "ECL PRO - WINTER SEASON 6. Spieltag",
 
     // Gegner 1
-    opponent: "TBD",
-    opponentLogo: "/images/esport/logos/eclpro.png",
+    opponent: "Puck Over Glass",
+    opponentLogo: "/images/esport/ecl27-winter/puck-over-glass.png",
 };
 
 
