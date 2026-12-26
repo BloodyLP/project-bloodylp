@@ -39,32 +39,32 @@ export const liveData = {
 
     events: [  
 
-        {
-        day: "DI",
-        date: "22. DEZ",
+      {
+        day: "MO",
+        date: "28. DEZ",
         time: "19:30 Uhr",
-        title: "DEG eSports",
+        title: "Zelda: Links Awakening",
       },
 
       {
         day: "MI",
-        date: "23. DEZ",
+        date: "30. DEZ",
         time: "19:30 Uhr",
-        title: "WEIHNACHTSSTREAM BIS OPEN END",
+        title: "JAHRESABSCHLUSSSTREAM BIS OPEN END",
       },
 
       {
         day: "FR",
-        date: "25. DEZ",
+        date: "01. JAN",
         time: "19:30 Uhr",
-        title: "1. WEIHNACHTSFEIERTAGSSTREAM BIS OPEN END",
+        title: "NEUJAHRSSTREAM BIS OPEN END",
       },
 
       {
         day: "SO",
-        date: "27. DEZ",
+        date: "03. JAN",
         time: "19:30 Uhr",
-        title: "Zelda: Links Awakening",
+        title: "EA FC 27",
       },
       
       
