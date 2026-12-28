@@ -40,13 +40,6 @@ export const liveData = {
     events: [  
 
       {
-        day: "MO",
-        date: "28. DEZ",
-        time: "19:30 Uhr",
-        title: "Zelda: Links Awakening",
-      },
-
-      {
         day: "MI",
         date: "30. DEZ",
         time: "19:30 Uhr",
@@ -65,6 +58,13 @@ export const liveData = {
         date: "03. JAN",
         time: "19:30 Uhr",
         title: "EA FC 27",
+      },
+
+      {
+        day: "DI",
+        date: "05. JAN",
+        time: "19:30 Uhr",
+        title: "NHL 27 - Be A Pro",
       },
       
       
