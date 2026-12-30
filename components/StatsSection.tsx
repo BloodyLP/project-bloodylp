@@ -46,7 +46,7 @@ export default function StatsSection() {
         />
 
         <StatCard
-          number="9+"
+          number="10+"
           title="Jahre Streaming"
           delay={0.15}
         />
