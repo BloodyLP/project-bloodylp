@@ -40,13 +40,6 @@ export const liveData = {
     events: [  
 
       {
-        day: "MI",
-        date: "30. DEZ",
-        time: "19:30 Uhr",
-        title: "JAHRESABSCHLUSSSTREAM BIS OPEN END",
-      },
-
-      {
         day: "FR",
         date: "01. JAN",
         time: "19:30 Uhr",
@@ -61,10 +54,17 @@ export const liveData = {
       },
 
       {
-        day: "DI",
-        date: "05. JAN",
+        day: "MI",
+        date: "06. JAN",
         time: "19:30 Uhr",
         title: "NHL 27 - Be A Pro",
+      },
+
+      {
+        day: "FR",
+        date: "06. JAN",
+        time: "19:30 Uhr",
+        title: "NHL 27 - DEL Saison",
       },
       
       
