@@ -2,7 +2,7 @@ export const nextCommentary = {
   platform: "SportEurope.TV",
 
   league: "DEL2",
-  matchday: "25. Spieltag",
+  matchday: "33. Spieltag",
 
   date: "05.01.2027",
   time: "19:10 Uhr",
